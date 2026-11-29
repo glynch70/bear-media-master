@@ -22,7 +22,7 @@ const pageUrl = 'https://bear-media.com/website-design-west-lothian'
 export const metadata: Metadata = {
   title: 'Website Design West Lothian & Edinburgh | Bear Media',
   description:
-    'I design mobile-first websites for businesses of every size in Livingston, Broxburn, West Lothian and Edinburgh, with personal support, copy, photography and video.',
+    'I design mobile-first websites for businesses in Livingston, Broxburn, West Lothian and Edinburgh, with personal support, copy, photography and video.',
   openGraph: {
     title: 'Website Design West Lothian & Edinburgh | Bear Media',
     description:
