@@ -1,6 +1,7 @@
 import WebsiteDemoPromo from '@/components/website-demo-promo'
 import { websiteProjects as websites } from '@/lib/website-projects'
 import type { Metadata } from 'next'
+import type { ReactNode } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowDown, ArrowUpRight } from 'lucide-react'
@@ -75,7 +76,7 @@ function ServiceHeading({
   id: string
   number: string
   title: string
-  copy: string
+  copy: ReactNode
 }) {
   return (
     <div data-reveal="text" className={styles.serviceHeading}>
@@ -198,7 +199,14 @@ export default function RedesignServicesPage() {
             id="drone-service"
             number="03"
             title="Drone"
-            copy="A different point of view for businesses, places and projects."
+            copy={
+              <>
+                Aerial photography and video for businesses, places and projects.{' '}
+                <Link href="/drone-photography-west-lothian#drone-footage-licensing" className="font-semibold underline underline-offset-4">
+                  Drone footage licensing
+                </Link>
+              </>
+            }
           />
           <div data-reveal="image" className={styles.droneServiceMedia}>
             <Image

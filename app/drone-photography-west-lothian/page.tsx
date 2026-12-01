@@ -6,12 +6,16 @@ import Navigation from '@/components/navigation'
 import Footer from '@/components/footer'
 import { FAQPageSchema, ServiceSchema } from '@/components/structured-data'
 
+const title = 'Drone Photography West Lothian & Footage Licensing | Bear Media'
+const description = 'Drone photography and video across West Lothian and Edinburgh. Licence archive drone footage for documentaries and productions, or commission new aerial filming.'
+const footageEnquiry = `mailto:info@bear-media.com?subject=${encodeURIComponent('Drone footage enquiry')}&body=${encodeURIComponent('Hi Garry,\r\n\r\nI’m looking for drone footage.\r\n\r\nLocation and shots needed:\r\nDeadline:\r\nIntended use (project and where it will be shown):\r\n\r\nThanks,\r\n')}`
+
 export const metadata: Metadata = {
-  title: 'Drone Photography West Lothian | Bear Media',
-  description: 'Drone photography from £200 or photos and video from £300, with no VAT added. Aerial marketing imagery across West Lothian and Edinburgh.',
+  title,
+  description,
   openGraph: {
-    title: 'Drone Photography West Lothian | Bear Media',
-    description: 'Drone photography and aerial video for West Lothian properties, events and businesses.',
+    title,
+    description,
     url: 'https://bear-media.com/drone-photography-west-lothian',
     siteName: 'Bear Media',
     images: [{ url: 'https://bear-media.com/brand/bear-media-social-share.jpg', width: 1200, height: 630, alt: 'Drone Photography in West Lothian', type: 'image/jpeg' }],
@@ -20,8 +24,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Drone Photography West Lothian | Bear Media',
-    description: 'Drone photography and aerial video for West Lothian businesses.',
+    title,
+    description,
     images: ['https://bear-media.com/brand/bear-media-social-share.jpg'],
   },
   alternates: {
@@ -63,9 +67,9 @@ export default function DronePhotographyWestLothian() {
       <main className={`flex-1 ${desktop.standardPage} ${desktop.dronePage} ${desktop.servicePage}`}>
         <ServiceSchema
           name="Drone Photography West Lothian"
-          description="Aerial photography and drone video for properties, construction projects, events and businesses across West Lothian."
-          serviceType="Drone photography and video"
-          areaServed="West Lothian"
+          description={description}
+          serviceType="Drone photography, video and footage licensing"
+          areaServed={['West Lothian', 'Edinburgh', 'Midlothian', 'East Lothian']}
           provider="Bear Media"
           url="https://bear-media.com/drone-photography-west-lothian"
           subjectOf={[
@@ -81,9 +85,14 @@ export default function DronePhotographyWestLothian() {
               I capture considered aerial perspectives of your West Lothian property, event or business, with photography and video shaped around where you plan to use the finished content.
             </p>
             <p className="mb-5 font-semibold">Photography from £200 · photos and video from £300 · no VAT added</p>
-            <a href="#packages" className="inline-block bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity">
-              See drone packages
-            </a>
+            <div className="col-start-1 flex flex-wrap items-center gap-x-5 gap-y-3">
+              <a href="#packages" className="inline-block bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity">
+                See drone packages
+              </a>
+              <a href="#drone-footage-licensing" className="font-semibold underline underline-offset-4">
+                Drone footage licensing
+              </a>
+            </div>
             <figure className="mt-12 overflow-hidden rounded-3xl bg-muted shadow-sm">
               <Image
                 src="/assets/client-work/bear-media/kelpies-miniature-aerial.jpg"
@@ -99,6 +108,29 @@ export default function DronePhotographyWestLothian() {
                 The Kelpies, Falkirk · aerial photography by Bear Media
               </figcaption>
             </figure>
+          </div>
+        </section>
+
+        <section
+          id="drone-footage-licensing"
+          aria-labelledby="drone-footage-title"
+          className="scroll-mt-28 border-b border-border bg-background px-4 py-12 md:px-6 md:py-16"
+        >
+          <div className="mx-auto max-w-4xl">
+            <h2 id="drone-footage-title" className="mb-4 text-3xl font-bold text-balance">
+              Drone footage licensing
+            </h2>
+            <div className="max-w-2xl space-y-4 text-lg text-muted-foreground">
+              <p>
+                Looking for drone footage for sale in Edinburgh or the Lothians? I’m based in Broxburn and can check my archive for aerial clips to license for documentaries, event films and other productions.
+              </p>
+              <p>
+                Send me the location, shots you need, deadline and intended use. I’ll confirm what’s available, share previews where I have a match and quote for the usage you need. I can also film new drone footage to brief.
+              </p>
+            </div>
+            <a href={footageEnquiry} className="mt-6 inline-flex rounded-lg bg-primary px-6 py-3 font-semibold text-primary-foreground transition-opacity hover:opacity-90">
+              Request footage previews
+            </a>
           </div>
         </section>
 
