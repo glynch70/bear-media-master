@@ -1,3 +1,4 @@
+import { DroneFootageExamples } from './drone-footage-examples'
 import { ProductionPackages } from '@/components/services/production-packages'
 import desktop from '@/components/desktop-refresh.module.css'
 import type { Metadata } from 'next'
@@ -133,6 +134,8 @@ export default function DronePhotographyWestLothian() {
             </a>
           </div>
         </section>
+
+        <DroneFootageExamples />
 
         <ProductionPackages kind="drone" />
 
