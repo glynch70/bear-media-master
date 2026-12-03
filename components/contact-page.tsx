@@ -17,13 +17,21 @@ import { enquiryServices, enquiryServiceLabel } from "@/lib/enquiry-services";
 import { productionPackageFor } from "@/lib/production-packages";
 import { rememberCampaign } from "@/lib/campaign-attribution";
 import { trainingCampaign } from "@/lib/training-attribution";
-import { Phone, Mail, MapPin, Linkedin } from "lucide-react";
+import { Phone, Mail, MapPin } from "lucide-react";
 import Turnstile from "react-turnstile";
 import type { BoundTurnstileObject } from "react-turnstile";
 import { measureTrainingLead } from "@/lib/openai-measurement";
 import { trackConversion } from "@/components/analytics/conversion-tracker";
 // Note: Metadata for client components must be set via metadata export in layout or through Head component
 // This page uses 'use client' so metadata is handled by route groups or must be moved to a layout
+
+function LinkedInIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+      <path d="M20.45 2H3.55A1.55 1.55 0 0 0 2 3.55v16.9A1.55 1.55 0 0 0 3.55 22h16.9A1.55 1.55 0 0 0 22 20.45V3.55A1.55 1.55 0 0 0 20.45 2ZM8 19H5V9h3v10ZM6.5 7.7a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5ZM19 19h-3v-5.3c0-1.3-.5-2-1.5-2-1.2 0-1.8.8-1.8 2V19h-3V9h2.9v1.4A3.3 3.3 0 0 1 15.5 9c2.3 0 3.5 1.4 3.5 4.1V19Z" />
+    </svg>
+  );
+}
 
 const subscribeToSearch = () => () => {};
 const getSearch = () => window.location.search;
@@ -263,7 +271,7 @@ export default function ContactPage({
       href: "mailto:info@bear-media.com",
     },
     {
-      icon: Linkedin,
+      icon: LinkedInIcon,
       label: "LinkedIn",
       value: "Connect with me",
       href: "https://www.linkedin.com/in/garrylynch70/",
