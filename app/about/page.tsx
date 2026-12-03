@@ -172,6 +172,9 @@ export default function AboutPage() {
                     Photography, video production, website design, content creation, social media
                     and client relationships.
                   </p>
+                  <a href="https://www.linkedin.com/in/garrylynch70/" target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-foreground underline underline-offset-4 hover:text-accent">
+                    Connect with me on LinkedIn <span aria-hidden="true">↗</span>
+                  </a>
                 </div>
               </div>
 
