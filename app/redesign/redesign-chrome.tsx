@@ -40,6 +40,7 @@ export function RedesignFooter() {
       <IcoRegistration />
       <Link href="/privacy">Privacy Policy</Link>
       <Link href="/terms-and-conditions">Terms &amp; Conditions</Link>
+      <a href="https://www.linkedin.com/in/garrylynch70/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
       <div className={styles.desktopFooterLinks}>
         <nav aria-label="Explore Bear Media">
           <strong>Explore</strong>
