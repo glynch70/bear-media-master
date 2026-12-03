@@ -3,6 +3,8 @@ import { createMetadata } from '@/lib/seo'
 import { schemaIds } from '@/lib/schema'
 import { WebPageSchema } from '@/components/structured-data'
 import RedesignPage from './redesign/page'
+import Mobile2027 from '@/components/mobile-2027'
+import { IcoRegistration } from '@/components/ico-registration'
 
 export const metadata: Metadata = {
   ...createMetadata({
@@ -21,7 +23,8 @@ export default function Home() {
         url="/"
         mainEntityId={schemaIds.business}
       />
-      <RedesignPage />
+      <div className="hidden md:block"><RedesignPage /></div>
+      <Mobile2027 ico={<IcoRegistration />} />
     </>
   )
 }
