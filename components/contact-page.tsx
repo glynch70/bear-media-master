@@ -17,7 +17,7 @@ import { enquiryServices, enquiryServiceLabel } from "@/lib/enquiry-services";
 import { productionPackageFor } from "@/lib/production-packages";
 import { rememberCampaign } from "@/lib/campaign-attribution";
 import { trainingCampaign } from "@/lib/training-attribution";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail, MapPin, Linkedin } from "lucide-react";
 import Turnstile from "react-turnstile";
 import type { BoundTurnstileObject } from "react-turnstile";
 import { measureTrainingLead } from "@/lib/openai-measurement";
@@ -261,6 +261,12 @@ export default function ContactPage({
       label: "Email",
       value: "info@bear-media.com",
       href: "mailto:info@bear-media.com",
+    },
+    {
+      icon: Linkedin,
+      label: "LinkedIn",
+      value: "Connect with me",
+      href: "https://www.linkedin.com/in/garrylynch70/",
     },
     {
       icon: MapPin,
@@ -663,18 +669,20 @@ export default function ContactPage({
             <h2 className="font-heading text-3xl md:text-4xl font-medium text-foreground mb-8">
               Get In Touch
             </h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
               {contactOptions.map((option) => {
                 const Icon = option.icon;
                 return (
                   <a
                     key={option.label}
                     href={option.href}
+                    target={option.label === "LinkedIn" ? "_blank" : undefined}
+                    rel={option.label === "LinkedIn" ? "noopener noreferrer" : undefined}
                     className="group flex flex-col items-start p-6 rounded-2xl border border-foreground/10 bg-background hover:border-accent transition-colors"
                   >
                     <div className="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent/20 transition-colors">
                       <Icon
-                        className="w-6 h-6 text-accent"
+                        className={option.label === "LinkedIn" ? "w-6 h-6 text-[#0A66C2]" : "w-6 h-6 text-accent"}
                         aria-hidden="true"
                       />
                     </div>
