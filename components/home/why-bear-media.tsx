@@ -30,6 +30,14 @@ function WhyBearMedia({ redesign = false }: { redesign?: boolean }) {
         {features.map((feature) => <li key={feature.title}><feature.icon aria-hidden="true" /><h3>{feature.title}</h3></li>)}
       </ul>
       <Link href="/services" className={styles.sectionMore}>Explore all creative services →</Link>
+      <div className="mt-5">
+        <a href="https://www.linkedin.com/in/garrylynch70/" target="_blank" rel="noopener noreferrer" className={styles.sectionMore}>
+          <span className="inline-flex items-center gap-2">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="#0A66C2"><path d="M20.45 2H3.55A1.55 1.55 0 0 0 2 3.55v16.9A1.55 1.55 0 0 0 3.55 22h16.9A1.55 1.55 0 0 0 22 20.45V3.55A1.55 1.55 0 0 0 20.45 2ZM8 19H5V9h3v10ZM6.5 7.7a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5ZM19 19h-3v-5.3c0-1.3-.5-2-1.5-2-1.2 0-1.8.8-1.8 2V19h-3V9h2.9v1.4A3.3 3.3 0 0 1 15.5 9c2.3 0 3.5 1.4 3.5 4.1V19Z" /></svg>
+            Connect with me on LinkedIn →
+          </span>
+        </a>
+      </div>
     </section>
   )
 
