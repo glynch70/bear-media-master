@@ -44,3 +44,26 @@
 .mobile{overflow:clip}
 @media(prefers-reduced-motion:no-preference){.cta,.controls button,.menu summary{transition:transform .18s,background .18s}.cta:active,.controls button:active{transform:scale(.97)}}
 }
+
+@keyframes bmRise{from{opacity:.35;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+@keyframes bmMenu{from{opacity:0;transform:translateY(-8px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes bmLight{from{opacity:.78;transform:scale(1.025)}to{opacity:1;transform:scale(1)}}
+@media(max-width:767px) and (prefers-reduced-motion:no-preference){
+.heroCopy>p,.heroCopy>h1,.heroCopy>a{animation:bmRise .65s cubic-bezier(.2,.75,.25,1) both}
+.heroCopy>h1{animation-delay:.08s}
+.heroCopy>p:not(.eyebrow){animation-delay:.16s}
+.heroCopy>a{animation-delay:.23s}
+.heroBg{animation:bmLight 1.15s ease-out both}
+.arrived{animation:bmRise .55s cubic-bezier(.2,.75,.25,1) both}
+.folders>.arrived:nth-child(2){animation-delay:.06s}
+.folders>.arrived:nth-child(3){animation-delay:.12s}
+.folders>.arrived:nth-child(4){animation-delay:.18s}
+.menu[open] nav{animation:bmMenu .24s ease-out both;transform-origin:top right}
+.cta svg,.textLink svg,.folder>svg:last-child,.footer summary svg,.menu nav svg{transition:transform .22s ease}
+.cta:active svg,.textLink:active svg,.folder:active>svg:last-child{transform:translateX(4px)}
+.folder,.card,.social a,.blackButton{transition:transform .2s ease,filter .2s ease}
+.folder:active,.card:active,.social a:active,.blackButton:active{filter:brightness(.96)}
+.play span{transition:transform .2s ease}
+.play:active span{transform:translate(-50%,-50%) scale(.92)}
+}
+@media(max-width:767px) and (prefers-reduced-motion:reduce){.mobile *,.mobile *::before,.mobile *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
