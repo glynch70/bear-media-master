@@ -1,6 +1,6 @@
 'use client'
 import Image from 'next/image'
-import { useRef, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Camera, Laptop, House, Sparkles, Handshake, Award, MapPin, ArrowRight, ArrowLeft, ArrowUpRight, ChevronRight, ChevronDown, Menu, Phone, Mail, X } from 'lucide-react'
 import s from './mobile-2027.module.css'
 
@@ -61,7 +61,17 @@ return <div><div className={s.rail} ref={ref} tabIndex={0} aria-label={label} on
 function Heading({num,label,title,desc}:{num:string;label:string;title:string;desc?:string}){return <header className={s.heading}><p className={s.eyebrow}>{num} / 09 · {label}</p><h2>{title}</h2>{desc&&<p>{desc}</p>}</header>}
 function CTA({href,children}:{href:string;children:ReactNode}){return <a className={s.cta} href={href}>{children} <ArrowRight aria-hidden="true" size={19}/></a>}
 function Video({id,title,category}:{id:string;title:string;category:string}){const [play,setPlay]=useState(false);return <article className={s.card}><div className={s.video}>{play?<iframe src={'https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1'} title={title} allow="autoplay; encrypted-media; picture-in-picture" allowFullScreen/>:<button className={s.play} aria-label={'Play '+title} onClick={()=>setPlay(true)}><img src={'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg'} alt="" loading="lazy"/><span>▶</span></button>}</div><div className={s.meta}><span className={s.tag}>{category}</span><h3>{title}</h3><a href={'https://youtube.com/shorts/'+id} target="_blank" rel="noopener noreferrer">Watch on YouTube <ArrowUpRight size={18} aria-hidden="true"/></a></div></article>}
-export default function Mobile2027({ico}:{ico?:ReactNode}){return <main className={s.mobile}>
+export default function Mobile2027({ico}:{ico?:ReactNode}){
+const root=useRef<HTMLElement>(null)
+useEffect(()=>{
+ const el=root.current
+ if(!el||!window.matchMedia('(max-width:767px) and (prefers-reduced-motion:no-preference)').matches||!('IntersectionObserver' in window))return
+ const targets=Array.from(el.querySelectorAll<HTMLElement>(`.${s.heading},.${s.folders} > a,.${s.portrait},.${s.benefits} > div,.${s.contactCopy}`))
+ const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){entry.target.classList.add(s.arrived);observer.unobserve(entry.target)}}},{threshold:0.12})
+ targets.forEach(target=>observer.observe(target))
+ return ()=>observer.disconnect()
+},[])
+return <main ref={root} className={s.mobile}>
 <a className={s.skip} href="#bm-intro">Skip to content</a>
 <header className={s.nav}><a href="/" aria-label="Bear Media home"><Image src="/06-CONTACT/bear media logo white on black.webp" alt="Bear Media" width={150} height={48} className={s.logo}/></a><details className={s.menu}><summary aria-label="Open navigation"><Menu className={s.menuOpen} aria-hidden="true"/><X className={s.menuClose} aria-hidden="true"/></summary><nav>{[['Home','#bm-intro'],['Work','/projects'],['Services','/services'],['Property','/property'],['Training','/training'],['About','/about'],['Contact','/contact']].map(([label,href])=><a key={href} href={href}>{label}<ChevronRight aria-hidden="true" size={18}/></a>)}</nav></details></header>
 <section id="bm-intro" className={s.hero}><div className={s.heroBg}><Pic src="/assets/hero/mobile-collage/03-edinburgh-light-trails.jpg" alt="" priority/></div><div className={s.heroCopy}><p className={s.eyebrow}>Creative media · Scotland</p><h1>Your business has evolved.<br/><em>Has your brand?</em></h1><p>Websites, photography, video and creative content for established Scottish businesses ready to refresh their digital presence.</p><CTA href="/contact">Start a project</CTA><a className={s.textLink} href="#bm-projects">Explore my work <ArrowRight size={18} aria-hidden="true"/></a></div><div className={s.heroRail}><Rail label="services" count={services.length}>{services.map(([title,desc,src,href])=><a key={title} className={s.card} href={href}><div className={title.startsWith("AI") ? `${s.media} ${s.trainingCrop}` : s.media}><Pic src={src} alt={title}/><div className={s.overlay}><h3>{title}</h3><p>{desc}</p></div></div></a>)}</Rail></div></section>
