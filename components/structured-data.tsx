@@ -104,6 +104,8 @@ type WebPageDetails = {
   name: string
   description?: string
   url: string
+  datePublished?: string
+  dateModified?: string
   type?: 'WebPage' | 'ProfilePage' | 'ContactPage' | 'CollectionPage'
   mainEntityId?: string
   mainEntityType?: 'Person' | 'Organization'
@@ -114,6 +116,8 @@ function webPageData({
   name,
   description,
   url,
+  datePublished,
+  dateModified,
   type = 'WebPage',
   mainEntityId,
   mainEntityType,
@@ -125,6 +129,8 @@ function webPageData({
     url: schemaPageUrl(url),
     name,
     description,
+    datePublished,
+    dateModified,
     isPartOf: { '@id': schemaIds.website },
     publisher: { '@id': schemaIds.business },
     inLanguage: 'en-GB',

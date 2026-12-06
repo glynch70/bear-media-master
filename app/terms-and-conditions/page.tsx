@@ -1,6 +1,7 @@
 import desktop from '@/components/desktop-refresh.module.css'
 import type { Metadata } from 'next'
 import { RedesignFooter, RedesignHeader } from '@/app/redesign/redesign-chrome'
+import { WebPageSchema } from '@/components/structured-data'
 import { createMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = createMetadata({
@@ -21,13 +22,20 @@ const services = [
 export default function TermsAndConditionsPage() {
   return (
     <>
+      <WebPageSchema
+        name="Terms & Conditions | Bear Media"
+        description="Read the terms for Bear Media website, photography, video, drone and social media services, including bookings, payment, deliverables and usage rights."
+        url="/terms-and-conditions"
+        datePublished="2026-08-09"
+        dateModified="2026-10-31"
+      />
       <RedesignHeader surface />
       <main className={`w-full bg-background ${desktop.standardPage} ${desktop.legalPage}`}>
         <section className="border-b border-foreground/10 px-6 pb-16 pt-16 md:pb-24 md:pt-24 lg:px-8">
           <div className="mx-auto max-w-4xl">
             <p className="mb-5 text-sm font-medium uppercase tracking-[0.18em] text-accent">Bear Media</p>
             <h1 className="font-heading text-5xl font-medium leading-tight tracking-tight text-foreground md:text-7xl">Terms &amp; Conditions</h1>
-            <p className="mt-6 text-sm text-muted-foreground">Last updated: 31 October 2026</p>
+            <p className="mt-6 text-sm text-muted-foreground">Last updated: <time dateTime="2026-10-31">31 October 2026</time></p>
             <p className="mt-8 max-w-3xl text-xl leading-relaxed text-muted-foreground">These Terms &amp; Conditions apply to services supplied by Bear Media and should be read alongside the relevant quotation, proposal, booking confirmation or statement of work (the “Project Agreement”).</p>
           </div>
         </section>

@@ -32,6 +32,8 @@ export default function WorkspaceSetupJournalPage() {
         description="A look inside the Bear Media workspace setup for content creation, editing, planning and practical AI-assisted production."
         url={`${siteUrl}/journal/workspace-setup`}
         image={`${siteUrl}${imageBase}/bear-media-workspace-desk-setup-night-01.jpg`}
+        datePublished="2026-07-07"
+        dateModified="2026-09-29"
         authorName="Garry Lynch"
         authorUrl={`${siteUrl}/about`}
         serviceUrls={[`${siteUrl}/content-creation-west-lothian`]}
