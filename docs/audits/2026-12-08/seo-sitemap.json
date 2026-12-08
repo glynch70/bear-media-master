@@ -1,0 +1,730 @@
+[
+  {
+    "url": "https://bear-media.com/privacy",
+    "status": 200,
+    "final": "https://bear-media.com/privacy",
+    "canonical": [
+      "https://bear-media.com/privacy"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/property",
+    "status": 200,
+    "final": "https://bear-media.com/property",
+    "canonical": [
+      "https://bear-media.com/property"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "BreadcrumbList"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/training",
+    "status": 200,
+    "final": "https://bear-media.com/training",
+    "canonical": [
+      "https://bear-media.com/training"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/journal/workspace-setup",
+    "status": 200,
+    "final": "https://bear-media.com/journal/workspace-setup",
+    "canonical": [
+      "https://bear-media.com/journal/workspace-setup"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph"
+    ]
+  },
+  {
+    "url": "https://bear-media.com",
+    "status": 200,
+    "final": "https://bear-media.com",
+    "canonical": [
+      "https://bear-media.com"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "WebPage"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/about",
+    "status": 200,
+    "final": "https://bear-media.com/about",
+    "canonical": [
+      "https://bear-media.com/about"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "ProfilePage",
+      "BreadcrumbList"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/projects",
+    "status": 200,
+    "final": "https://bear-media.com/projects",
+    "canonical": [
+      "https://bear-media.com/projects"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/insights",
+    "status": 200,
+    "final": "https://bear-media.com/insights",
+    "canonical": [
+      "https://bear-media.com/insights"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/services",
+    "status": 200,
+    "final": "https://bear-media.com/services",
+    "canonical": [
+      "https://bear-media.com/services"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph",
+      "FAQPage"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/social-media-pricing",
+    "status": 200,
+    "final": "https://bear-media.com/social-media-pricing",
+    "canonical": [
+      "https://bear-media.com/social-media-pricing"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/contact",
+    "status": 200,
+    "final": "https://bear-media.com/contact",
+    "canonical": [
+      "https://bear-media.com/contact"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "ContactPage",
+      "BreadcrumbList"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/terms-and-conditions",
+    "status": 200,
+    "final": "https://bear-media.com/terms-and-conditions",
+    "canonical": [
+      "https://bear-media.com/terms-and-conditions"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "WebPage"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/social-media-west-lothian",
+    "status": 200,
+    "final": "https://bear-media.com/social-media-west-lothian",
+    "canonical": [
+      "https://bear-media.com/social-media-west-lothian"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "FAQPage"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/website-design-west-lothian",
+    "status": 200,
+    "final": "https://bear-media.com/website-design-west-lothian",
+    "canonical": [
+      "https://bear-media.com/website-design-west-lothian"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph",
+      "FAQPage"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/content-creation-west-lothian",
+    "status": 200,
+    "final": "https://bear-media.com/content-creation-west-lothian",
+    "canonical": [
+      "https://bear-media.com/content-creation-west-lothian"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "FAQPage"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/video-production-west-lothian",
+    "status": 200,
+    "final": "https://bear-media.com/video-production-west-lothian",
+    "canonical": [
+      "https://bear-media.com/video-production-west-lothian"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph",
+      "VideoObject",
+      "VideoObject"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/drone-photography-west-lothian",
+    "status": 200,
+    "final": "https://bear-media.com/drone-photography-west-lothian",
+    "canonical": [
+      "https://bear-media.com/drone-photography-west-lothian"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "FAQPage"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/business-photography-west-lothian",
+    "status": 200,
+    "final": "https://bear-media.com/business-photography-west-lothian",
+    "canonical": [
+      "https://bear-media.com/business-photography-west-lothian"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph",
+      "FAQPage"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/property-photography-west-lothian",
+    "status": 200,
+    "final": "https://bear-media.com/property-photography-west-lothian",
+    "canonical": [
+      "https://bear-media.com/property-photography-west-lothian"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/social-media-edinburgh",
+    "status": 200,
+    "final": "https://bear-media.com/social-media-edinburgh",
+    "canonical": [
+      "https://bear-media.com/social-media-edinburgh"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "FAQPage"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/website-design-edinburgh",
+    "status": 200,
+    "final": "https://bear-media.com/website-design-edinburgh",
+    "canonical": [
+      "https://bear-media.com/website-design-edinburgh"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "FAQPage"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/content-creation-edinburgh",
+    "status": 200,
+    "final": "https://bear-media.com/content-creation-edinburgh",
+    "canonical": [
+      "https://bear-media.com/content-creation-edinburgh"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "FAQPage"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/social-media-fife",
+    "status": 200,
+    "final": "https://bear-media.com/social-media-fife",
+    "canonical": [
+      "https://bear-media.com/social-media-fife"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "FAQPage"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/website-design-fife",
+    "status": 200,
+    "final": "https://bear-media.com/website-design-fife",
+    "canonical": [
+      "https://bear-media.com/website-design-fife"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "FAQPage"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/content-creation-fife",
+    "status": 200,
+    "final": "https://bear-media.com/content-creation-fife",
+    "canonical": [
+      "https://bear-media.com/content-creation-fife"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "FAQPage"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/projects/sage-house-therapy",
+    "status": 200,
+    "final": "https://bear-media.com/projects/sage-house-therapy",
+    "canonical": [
+      "https://bear-media.com/projects/sage-house-therapy"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "BreadcrumbList"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/projects/am-medical-aesthetics",
+    "status": 200,
+    "final": "https://bear-media.com/projects/am-medical-aesthetics",
+    "canonical": [
+      "https://bear-media.com/projects/am-medical-aesthetics"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "BreadcrumbList"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/projects/david-todd",
+    "status": 200,
+    "final": "https://bear-media.com/projects/david-todd",
+    "canonical": [
+      "https://bear-media.com/projects/david-todd"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "BreadcrumbList"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/projects/almond-vet-care",
+    "status": 200,
+    "final": "https://bear-media.com/projects/almond-vet-care",
+    "canonical": [
+      "https://bear-media.com/projects/almond-vet-care"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "BreadcrumbList"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/projects/winchburgh-heritage-trail",
+    "status": 200,
+    "final": "https://bear-media.com/projects/winchburgh-heritage-trail",
+    "canonical": [
+      "https://bear-media.com/projects/winchburgh-heritage-trail"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "BreadcrumbList"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/projects/midlothian-wildflowers",
+    "status": 200,
+    "final": "https://bear-media.com/projects/midlothian-wildflowers",
+    "canonical": [
+      "https://bear-media.com/projects/midlothian-wildflowers"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "BreadcrumbList"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/projects/cg-developments",
+    "status": 200,
+    "final": "https://bear-media.com/projects/cg-developments",
+    "canonical": [
+      "https://bear-media.com/projects/cg-developments"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "BreadcrumbList",
+      "VideoObject"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/projects/simply-sheds",
+    "status": 200,
+    "final": "https://bear-media.com/projects/simply-sheds",
+    "canonical": [
+      "https://bear-media.com/projects/simply-sheds"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "BreadcrumbList",
+      "VideoObject"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/projects/seamus-corry",
+    "status": 200,
+    "final": "https://bear-media.com/projects/seamus-corry",
+    "canonical": [
+      "https://bear-media.com/projects/seamus-corry"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "BreadcrumbList"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/projects/mm-compliance",
+    "status": 200,
+    "final": "https://bear-media.com/projects/mm-compliance",
+    "canonical": [
+      "https://bear-media.com/projects/mm-compliance"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "BreadcrumbList"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/projects/colins-canines",
+    "status": 200,
+    "final": "https://bear-media.com/projects/colins-canines",
+    "canonical": [
+      "https://bear-media.com/projects/colins-canines"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "BreadcrumbList"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/projects/herb-soul",
+    "status": 200,
+    "final": "https://bear-media.com/projects/herb-soul",
+    "canonical": [
+      "https://bear-media.com/projects/herb-soul"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "graph",
+      "BreadcrumbList"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/insights/midlothian-wildflowers-community-website",
+    "status": 200,
+    "final": "https://bear-media.com/insights/midlothian-wildflowers-community-website",
+    "canonical": [
+      "https://bear-media.com/insights/midlothian-wildflowers-community-website"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph",
+      "Person"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/insights/recent-property-photography-and-video",
+    "status": 200,
+    "final": "https://bear-media.com/insights/recent-property-photography-and-video",
+    "canonical": [
+      "https://bear-media.com/insights/recent-property-photography-and-video"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph",
+      "Person"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/journal/my-process",
+    "status": 200,
+    "final": "https://bear-media.com/journal/my-process",
+    "canonical": [
+      "https://bear-media.com/journal/my-process"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/journal/client-work",
+    "status": 200,
+    "final": "https://bear-media.com/journal/client-work",
+    "canonical": [
+      "https://bear-media.com/journal/client-work"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/journal/gear-setup",
+    "status": 200,
+    "final": "https://bear-media.com/journal/gear-setup",
+    "canonical": [
+      "https://bear-media.com/journal/gear-setup"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/journal/why-i-do-this",
+    "status": 200,
+    "final": "https://bear-media.com/journal/why-i-do-this",
+    "canonical": [
+      "https://bear-media.com/journal/why-i-do-this"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/insights/how-im-building-websites-with-codex",
+    "status": 200,
+    "final": "https://bear-media.com/insights/how-im-building-websites-with-codex",
+    "canonical": [
+      "https://bear-media.com/insights/how-im-building-websites-with-codex"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph",
+      "Person"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/insights/codex-vs-claude-code",
+    "status": 200,
+    "final": "https://bear-media.com/insights/codex-vs-claude-code",
+    "canonical": [
+      "https://bear-media.com/insights/codex-vs-claude-code"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph",
+      "Person"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/insights/building-better-websites-with-ai",
+    "status": 200,
+    "final": "https://bear-media.com/insights/building-better-websites-with-ai",
+    "canonical": [
+      "https://bear-media.com/insights/building-better-websites-with-ai"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph",
+      "Person"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/insights/why-every-small-business-still-needs-a-website",
+    "status": 200,
+    "final": "https://bear-media.com/insights/why-every-small-business-still-needs-a-website",
+    "canonical": [
+      "https://bear-media.com/insights/why-every-small-business-still-needs-a-website"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph",
+      "Person"
+    ]
+  },
+  {
+    "url": "https://bear-media.com/insights/photography-that-builds-trust",
+    "status": 200,
+    "final": "https://bear-media.com/insights/photography-that-builds-trust",
+    "canonical": [
+      "https://bear-media.com/insights/photography-that-builds-trust"
+    ],
+    "jsonldTypes": [
+      "LocalBusiness",
+      "Person",
+      "WebSite",
+      "BreadcrumbList",
+      "graph",
+      "Person"
+    ]
+  }
+]

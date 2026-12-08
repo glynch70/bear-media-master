@@ -1,0 +1,130 @@
+[
+  {
+    "width": 390,
+    "route": "/",
+    "violations": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": [
+          [
+            ".y_QLnq_logos"
+          ]
+        ]
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/services",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "._r2bQW_photoPair > figure:nth-child(1) > figcaption"
+          ],
+          [
+            "figcaption > a[href$=\"property\"]"
+          ]
+        ]
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/property",
+    "violations": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": [
+          [
+            ".focus-visible\\:outline-4"
+          ]
+        ]
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/website-design-west-lothian",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/video-production-west-lothian",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "route": "/contact",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/",
+    "violations": [
+      {
+        "id": "landmark-unique",
+        "impact": "moderate",
+        "nodes": [
+          [
+            "#social-content"
+          ]
+        ]
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/services",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/property",
+    "violations": [
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": [
+          [
+            ".focus-visible\\:outline-4"
+          ]
+        ]
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/website-design-west-lothian",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/video-production-west-lothian",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "route": "/contact",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "form": "mocked failure then success; no real email or tracking sent"
+  }
+]
