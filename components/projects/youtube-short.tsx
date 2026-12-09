@@ -27,7 +27,7 @@ export function YouTubeShort({ videoId, title, poster, posterAlt = "Bright kitch
         <button
           type="button"
           onClick={() => setLoaded(true)}
-          aria-label={`Allow YouTube and load video: ${title}`}
+          aria-label={`Allow YouTube & load video (may use cookies): ${title}`}
           className="group absolute inset-0 h-full w-full cursor-pointer focus-visible:outline-4 focus-visible:-outline-offset-4 focus-visible:outline-accent"
         >
           <Image

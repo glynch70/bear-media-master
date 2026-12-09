@@ -202,7 +202,7 @@ export default function RedesignPage() {
             <h2 id="social-title">Social content</h2>
             <span>Swipe through genuine campaign work.</span>
           </div>
-          <RedesignGallery label="social content" variant="capability">
+          <RedesignGallery label="Social content gallery" variant="capability">
             {socialContent.map((item) => (
               <Link
                 href="/services#social-service"
