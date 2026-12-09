@@ -123,3 +123,29 @@ QA_TOOLS_DIR=/tmp/bear-audit-tools QA_BEFORE_URL=https://bear-media.com QA_AFTER
 ```
 
 Keep raw traces private until redacted. Browser/route assertions here are Bear Media-specific examples; adapt named controls, form fields and expected assets for each client, retaining the same evidence requirements. Incorporate the checklist into the existing monitoring process. Repeat key-page production measurements and enquiry/analytics monitoring after an approved release, and review sitemap, external dependencies, field performance and accessibility periodically.
+
+## 11. Applying this standard to the next client projects
+
+Use this standard as the release process for **Connor Malcolm**, **Scottish Footage**, and the **proposed pharmacy websites**. Their individual briefs still define the scope, design, copy, integrations and acceptance criteria; this audit does not authorise changes to those projects.
+
+| Project | Apply the standard to |
+| --- | --- |
+| Connor Malcolm | Establish its own production/new-build baseline, approved brand/layout/content, media inventory, enquiry routing and analytics property. Reuse the measurement, accessibility, forms, visual comparison and approval gates with that site's actual routes and controls. |
+| Scottish Footage | Prioritise the existing footage inventory, source quality, portrait/landscape mappings, posters, playback and mobile downloads. Verify any approved licensing/download/enquiry workflows that are in its brief; do not add new workflows merely because this standard mentions them. |
+| Proposed pharmacy websites | Establish a separate approved service-page/navigation/contact baseline for each site. Verify opening-hours/contact links and any booking or external-service links included in the brief. Apply the same accessibility, enquiry delivery, consent, analytics and release/rollback evidence requirements; do not expand the brief into additional clinical or transactional functionality. |
+
+For each project, retain a project-specific release report and evidence register. Identify manual checks by environment: an owner test of production does not establish that a new preview change was manually approved. Repeat necessary tests on the actual release candidate and record whether they are automated, owner-confirmed, blocked or not tested.
+
+## 12. Post-deployment verification record
+
+Production deployment requires a separate explicit approval. Preparation, positive feedback and successful preview checks do not constitute that approval.
+
+After the approved deployment is READY and the production domain serves the release SHA:
+
+1. Confirm the live deployment/SHA, then run fresh mobile and desktop PageSpeed/Lighthouse tests sequentially on the homepage and key service pages. Preserve all runs, settings and raw reports; identify Google PageSpeed service results separately from local Lighthouse runs.
+2. Repeat live navigation, responsive rendering, gallery, selected video source/playback and contact-form checks. Confirm desktop montage exclusions on fresh phone sessions.
+3. Verify consented phone/email and successful-enquiry event receipt in the intended analytics property. Use a labelled authorised enquiry for any real delivery test; avoid repeated unlabelled test messages.
+4. Compare with the recorded preview and pre-release production baseline. Classify an actual functional/SEO/accessibility regression separately from noisy timing variation or optional optimisation.
+5. Append the deployment date, production SHA, exact measurements, provider/mailbox/analytics evidence, owner acceptance and any rollback decision to the project's final report. Until deployment occurs, mark this section **pending deployment**, never complete it with preview results.
+
+For Bear Media PR #40, post-deployment results are pending final approval and deployment. Existing production manual checks and preview audit results are pre-release evidence only.

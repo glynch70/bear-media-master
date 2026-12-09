@@ -2,7 +2,7 @@
 
 9 December 2026 · Draft PR: https://github.com/glynch70/bear-media-master/pull/40
 
-**Recommendation: retain the PR for review and hold merge/production release until the remaining integration checks and lab timing warning are completed or explicitly accepted by the owner.** The implementation is a tested candidate, but GA4 property-side receipt for successful enquiries and unrestricted-network YouTube playback have not been established here. Merging main can automatically deploy to production, so merge is part of the approval gate.
+**Recommendation: the implementation is a release candidate with no confirmed critical code defect outstanding. Keep production unchanged while completing GA4 property-side receipt verification, then request the owner's explicit final deployment approval.** The remaining lab timing variation, optional image/legacy-JS opportunities and this environment's YouTube streaming restriction are monitoring/verification notes, not reasons to redesign or expand the PR. Merging main can automatically deploy, so merge remains part of the approval gate.
 
 Production baseline remains `5511b1a91ac020a267dce204297783d52eadac5d`, deployment `dpl_7XR4tu2nPy5ndEtw9ASAMq4bGgZC`. Runtime implementation tested: `90e7613eafbfa031a0d6eabb0c17800216fe72c8`, preview deployment `dpl_4vPHeEZjyg5rk1JrgtvFFYEZhkhW`:
 
@@ -48,14 +48,29 @@ Services now uses the existing `assets/hero/hero-mobile-new.mp4` (1080×1920, 10
 
 See PERFORMANCE.md for the exact original and final paired run values, medians, ranges, CPU indexes and long-task evidence. The original initial mobile sample rose from 82 to 329ms (rounded Lighthouse display: 80 to 330ms), and the earlier three-run medians were 52 to 132.5ms. Those runs overlapped other work and are retained, not discarded. Final verification uses serial alternating runs after browser/build jobs completed. No library, polyfill or functionality was removed to chase TBT. Report field responsiveness separately from these lab runs.
 
-## Outstanding gates and risks
+## Manual-test environment and repeated preview verification
 
-- Confirm phone_click, email_click, contact_form_submit and generate_lead in the correct GA4 property, correlating the controlled test time, consent and filters. HTTP 204 alone does not establish dashboard visibility or key-event configuration. Do not create a fake lead or enable live preview tracking as a shortcut.
-- Confirm YouTube playback on an unrestricted network on actual iOS/Android and desktop. Native MP4/Mux passed here; YouTube streaming could not be verified through this proxy.
-- Final owner creative review of the portrait Services footage and photography on the preview. Real-device autoplay denial, touch, VoiceOver and full-screen behavior have not been certified by Chromium emulation.
-- Mobile portrait montage is ~8.22 MB at its original quality, larger than the desktop clip. It is deferred until near the section and omitted for reduced motion. Preserve quality; consider an additional derivative only under a separately approved quality/transfer budget.
-- Final serial mobile Speed Index median is 2.131→2.493s (~17% slower); TBT median is 55→54ms. Timings remain variable, so monitor/recheck the Speed Index warning before claiming a speed improvement.
-- The residual image-delivery opportunity and framework legacy-JS estimate remain documented. They are not release blockers by themselves.
+The owner explicitly confirmed that the satisfactory manual photography, video playback and email-delivery checks were on **production at https://bear-media.com**. The supplied email screenshot matches the 01:21:23 UTC production notification and acknowledgement. These checks must not be labelled manual approval of the PR preview.
+
+The relevant automated checks were repeated on the current a63a9bb PR preview: all 18 stable accessibility/layout scans, menus, galleries/zoom/focus, three mocked form failure/retry/success flows, forced thumbnail failure, and the eight-route portrait/landscape/desktop video source/playback matrix passed. Existing separate preview mailbox-delivery and DPR1/2/3 photography evidence remains applicable because the API/media source is unchanged. No additional real messages were needed for that repeat.
+
+## Release gates versus optional improvements
+
+**Outstanding evidence gate:** confirm phone_click, email_click, contact_form_submit and generate_lead in the correct GA4 property, correlated with the controlled test time, consent and filters. Phone/email collection responses were 204 and genuine enquiry delivery is proved, but these do not establish GA4 dashboard receipt. The requested reporting connection is unavailable here and the shared browser cannot start. The owner is checking the mobile GA4 event list. This is an uncompleted verification step, not a diagnosed application defect. Do not fabricate a lead, alter consent or enable live preview tracking to force a result.
+
+**Mandatory release control:** obtain the owner's explicit final approval after the evidence review. Positive feedback/manual production testing is not authorisation to deploy the changed site. PR remains unmerged.
+
+**Non-blocking notes and optional follow-up:**
+
+- Native MP4 and Mux playback pass on preview; the owner confirms production playback is satisfactory. YouTube's preview player loads, but this proxy blocks its video CDN. The provider integration is unchanged. This environment restriction is not established as a site regression; include YouTube in the approved post-release live check.
+- Final mobile TBT median is 55→54ms, within the audit's 200ms working target. Mobile Speed Index median is 2.131→2.493s (~17% slower) with variable individual runs; median performance is 98 on both sides. Record and monitor this timing warning; do not claim an overall speed improvement or change functional/media quality solely to chase it.
+- The selected original portrait montage is ~8.22 MB. It is deferred near the section and omitted for reduced motion. No new derivative or quality reduction is proposed in this PR.
+- Remaining image-delivery savings, AVIF evaluation, legacy JavaScript (~14 KiB) and additional security-policy hardening are optional separate work, not release blockers.
+- Chromium emulation does not certify all physical-device autoplay, VoiceOver or full-screen behavior. Record the owner's manual production checks separately and use the preview for final creative acceptance.
+
+## Approved deployment and post-release checks — pending
+
+No deployment has occurred and no post-release result is claimed. After explicit approval, confirm the production deployment SHA, run fresh mobile/desktop Google PageSpeed results where the service is available and sequential Lighthouse checks on the homepage and key service pages, then repeat navigation, gallery, responsive video, contact delivery and consented analytics checks. Append actual live results to this report and the Website Development Standard's project evidence record. Use the rollback procedure if a material regression is confirmed.
 
 ## Rollback instructions — do not execute during audit
 
