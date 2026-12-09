@@ -47,22 +47,18 @@ const heroServices = [
 const socialContent = [
   {
     src: '/assets/uploads/new-work/cg-outhouses-cover.webp',
-    desktopSrc: '/assets/uploads/new-work/cg-outhouses-cover.webp',
     alt: 'From Outhouses to Highland Living social content created by Bear Media',
   },
   {
     src: '/assets/uploads/new-work/cg-creating-more-space.jpg',
-    desktopSrc: '/assets/uploads/new-work/cg-creating-more-space.jpg',
     alt: 'Creating More Space for Family Life social content created by Bear Media',
   },
   {
     src: '/assets/uploads/new-work/cg-kitchen-extension.jpg',
-    desktopSrc: '/assets/uploads/new-work/cg-kitchen-extension.jpg',
     alt: 'Kitchen Extension progress update social content created by Bear Media',
   },
   {
     src: '/assets/uploads/new-work/simply-sheds-before-after.jpg',
-    desktopSrc: '/assets/uploads/new-work/simply-sheds-before-after.jpg',
     alt: 'Simply Sheds before and after social content created by Bear Media',
   },
 ] as const
@@ -136,7 +132,6 @@ export default function RedesignPage() {
           aria-labelledby="photography-title"
         >
           <picture>
-            <source media="(min-width: 1024px)" srcSet="/images/2026-refresh/property/118-craigentinny-road-edinburgh-conservatory-garden.webp" />
             <Image
               src="/images/2026-refresh/property/118-craigentinny-road-edinburgh-conservatory-garden.webp"
               alt="Open doors leading through the conservatory to the garden at 118 Craigentinny Road, Edinburgh."
@@ -207,7 +202,7 @@ export default function RedesignPage() {
             <h2 id="social-title">Social content</h2>
             <span>Swipe through genuine campaign work.</span>
           </div>
-          <RedesignGallery label="social content" variant="capability">
+          <RedesignGallery label="Social content gallery" variant="capability">
             {socialContent.map((item) => (
               <Link
                 href="/services#social-service"
@@ -217,15 +212,11 @@ export default function RedesignPage() {
               >
                 <div className={styles.journeySocialImage} data-gallery-media>
                   <picture>
-                    {'desktopSrc' in item ? <source media="(min-width: 1024px)" srcSet={item.desktopSrc} /> : null}
-                    {item.src.includes('&') ? (
-                      <source media="(min-width: 1024px)" srcSet={item.src.split('/').map(encodeURIComponent).join('/')} />
-                    ) : null}
                     <Image
                       src={item.src}
                       alt={item.alt}
                       fill
-                      sizes="(max-width: 767px) 78vw, 32vw"
+                      sizes="(max-width: 767px) 78vw, (max-width: 1023px) 32vw, 21vw"
                       quality={75}
                       className={styles.containImage}
                     />

@@ -184,6 +184,8 @@ export default function RedesignServicesPage() {
               className={styles.video}
               poster="/assets/hero/hero-poster.webp"
               src="/assets/hero/hero-desktop.mp4"
+              mobileSrc="/assets/hero/hero-mobile-new.mp4"
+              mobilePoster="/assets/hero/hero-mobile-poster.jpg"
             />
             <div className={styles.videoServiceShade} />
             <div className={styles.videoServiceCopy}>

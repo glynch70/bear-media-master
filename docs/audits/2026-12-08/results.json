@@ -1,0 +1,506 @@
+{
+  "after-home-desktop.report.json": {
+    "url": "https://bearmediamaster-6r6vb3mhy-garrylynch70-gmailcoms-projects.vercel.app/",
+    "timestamp": "2026-12-08T22:44:29.001Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.61,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 536.425,
+      "largest-contentful-paint": 579.6399999999999,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "speed-index": 868.2711380102896,
+      "image-delivery-insight": 427244
+    },
+    "treePass": 1
+  },
+  "after-home-mobile.report.json": {
+    "url": "https://bearmediamaster-6r6vb3mhy-garrylynch70-gmailcoms-projects.vercel.app/",
+    "timestamp": "2026-12-08T22:44:08.126Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 0.91,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 0.61,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 1480.222,
+      "largest-contentful-paint": 2205.112,
+      "total-blocking-time": 329,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2531.734068482364,
+      "image-delivery-insight": 69450
+    },
+    "treePass": 1
+  },
+  "after-property-desktop.report.json": {
+    "url": "https://bearmediamaster-6r6vb3mhy-garrylynch70-gmailcoms-projects.vercel.app/property",
+    "timestamp": "2026-12-08T22:45:08.333Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.61,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 489.73699999999997,
+      "largest-contentful-paint": 799.5695000000001,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "speed-index": 705.0628028199441,
+      "image-delivery-insight": 609808
+    },
+    "treePass": 1
+  },
+  "after-property-mobile.report.json": {
+    "url": "https://bearmediamaster-6r6vb3mhy-garrylynch70-gmailcoms-projects.vercel.app/property",
+    "timestamp": "2026-12-08T22:44:51.448Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 0.99,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.61,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 1426.991,
+      "largest-contentful-paint": 1426.991,
+      "total-blocking-time": 129.5,
+      "cumulative-layout-shift": 0,
+      "speed-index": 1653.9516480000043,
+      "image-delivery-insight": 443442
+    },
+    "treePass": 1
+  },
+  "after-video-production-west-lothian-desktop.report.json": {
+    "url": "https://bearmediamaster-6r6vb3mhy-garrylynch70-gmailcoms-projects.vercel.app/video-production-west-lothian",
+    "timestamp": "2026-12-08T22:46:23.083Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.61,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 484.27799999999996,
+      "largest-contentful-paint": 548.7719999999999,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "speed-index": 696.7907969996799,
+      "image-delivery-insight": 866960
+    },
+    "treePass": 1
+  },
+  "after-video-production-west-lothian-mobile.report.json": {
+    "url": "https://bearmediamaster-6r6vb3mhy-garrylynch70-gmailcoms-projects.vercel.app/video-production-west-lothian",
+    "timestamp": "2026-12-08T22:46:05.331Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 0.97,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.61,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 1574.4875000000002,
+      "largest-contentful-paint": 1574.4875000000002,
+      "total-blocking-time": 170,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2041.8347258634024,
+      "image-delivery-insight": 173965
+    },
+    "treePass": 1
+  },
+  "after-website-design-west-lothian-desktop.report.json": {
+    "url": "https://bearmediamaster-6r6vb3mhy-garrylynch70-gmailcoms-projects.vercel.app/website-design-west-lothian",
+    "timestamp": "2026-12-08T22:45:45.539Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.61,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 507.31600000000003,
+      "largest-contentful-paint": 718.3005,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "speed-index": 864.6351068391782,
+      "image-delivery-insight": 165735
+    },
+    "treePass": 1
+  },
+  "after-website-design-west-lothian-mobile.report.json": {
+    "url": "https://bearmediamaster-6r6vb3mhy-garrylynch70-gmailcoms-projects.vercel.app/website-design-west-lothian",
+    "timestamp": "2026-12-08T22:45:26.896Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 0.99,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.61,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 1432.3865,
+      "largest-contentful-paint": 1432.3865,
+      "total-blocking-time": 98,
+      "cumulative-layout-shift": 0,
+      "speed-index": 1828.9727189597452,
+      "image-delivery-insight": 41285
+    },
+    "treePass": 1
+  },
+  "before-desktop.report.json": {
+    "url": "https://bear-media.com/",
+    "timestamp": "2026-12-08T22:39:16.597Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 556.24,
+      "largest-contentful-paint": 595.24,
+      "total-blocking-time": 3,
+      "cumulative-layout-shift": 0,
+      "speed-index": 869.4461492252337,
+      "image-delivery-insight": 1721126
+    },
+    "treePass": 0
+  },
+  "before-mobile.report.json": {
+    "url": "https://bear-media.com/",
+    "timestamp": "2026-12-08T22:39:16.243Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 0.94,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1,
+      "agentic-browsing": 1
+    },
+    "metrics": {
+      "first-contentful-paint": 1492.5720000000001,
+      "largest-contentful-paint": 2917.572,
+      "total-blocking-time": 82,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2587.6349499854305,
+      "image-delivery-insight": 69450
+    },
+    "treePass": 1
+  },
+  "before-property-desktop.json": {
+    "url": "https://bear-media.com/property",
+    "timestamp": "2026-12-08T22:40:59.891Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1,
+      "agentic-browsing": 1
+    },
+    "metrics": {
+      "first-contentful-paint": 517.4100000000001,
+      "largest-contentful-paint": 774.4100000000001,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "speed-index": 669.2292716666718,
+      "image-delivery-insight": 609808
+    },
+    "treePass": 1
+  },
+  "before-property-mobile.json": {
+    "url": "https://bear-media.com/property",
+    "timestamp": "2026-12-08T22:40:45.760Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1,
+      "agentic-browsing": 1
+    },
+    "metrics": {
+      "first-contentful-paint": 1416.7885,
+      "largest-contentful-paint": 1416.7885,
+      "total-blocking-time": 31.5,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2225.260176000001,
+      "image-delivery-insight": 443442
+    },
+    "treePass": 1
+  },
+  "before-video-production-west-lothian-desktop.json": {
+    "url": "https://bear-media.com/video-production-west-lothian",
+    "timestamp": "2026-12-08T22:42:00.445Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1,
+      "agentic-browsing": 1
+    },
+    "metrics": {
+      "first-contentful-paint": 494.267,
+      "largest-contentful-paint": 554.267,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "speed-index": 654.0116296703973,
+      "image-delivery-insight": 866960
+    },
+    "treePass": 1
+  },
+  "before-video-production-west-lothian-mobile.json": {
+    "url": "https://bear-media.com/video-production-west-lothian",
+    "timestamp": "2026-12-08T22:41:45.870Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1,
+      "agentic-browsing": 1
+    },
+    "metrics": {
+      "first-contentful-paint": 1427.512,
+      "largest-contentful-paint": 1427.512,
+      "total-blocking-time": 36,
+      "cumulative-layout-shift": 0,
+      "speed-index": 1704.0031997376354,
+      "image-delivery-insight": 173965
+    },
+    "treePass": 1
+  },
+  "before-website-design-west-lothian-desktop.json": {
+    "url": "https://bear-media.com/website-design-west-lothian",
+    "timestamp": "2026-12-08T22:41:29.985Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 527.412,
+      "largest-contentful-paint": 731.412,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "speed-index": 812.2430069682036,
+      "image-delivery-insight": 165735
+    },
+    "treePass": 0
+  },
+  "before-website-design-west-lothian-mobile.json": {
+    "url": "https://bear-media.com/website-design-west-lothian",
+    "timestamp": "2026-12-08T22:41:14.171Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 0.98,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 1412.556,
+      "largest-contentful-paint": 1412.556,
+      "total-blocking-time": 154.5,
+      "cumulative-layout-shift": 0,
+      "speed-index": 1866.7639280059775,
+      "image-delivery-insight": 41285
+    },
+    "treePass": 0
+  },
+  "local-after-desktop.json": {
+    "url": "http://localhost:3000/",
+    "timestamp": "2026-12-08T22:49:19.092Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1,
+      "agentic-browsing": 1
+    },
+    "metrics": {
+      "first-contentful-paint": 375.4508,
+      "largest-contentful-paint": 479.3135,
+      "total-blocking-time": 1.5,
+      "cumulative-layout-shift": 0,
+      "speed-index": 473.1575774135506,
+      "image-delivery-insight": 427244
+    },
+    "treePass": 1
+  },
+  "local-after-mobile.json": {
+    "url": "http://localhost:3000/",
+    "timestamp": "2026-12-08T22:49:02.704Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 1,
+      "agentic-browsing": 1
+    },
+    "metrics": {
+      "first-contentful-paint": 1369.0045,
+      "largest-contentful-paint": 3103.50675,
+      "total-blocking-time": 81,
+      "cumulative-layout-shift": 0,
+      "speed-index": 1808.1274383985885,
+      "image-delivery-insight": 69450
+    },
+    "treePass": 1
+  },
+  "recheck-after-mobile-1.json": {
+    "url": "https://bearmediamaster-6r6vb3mhy-garrylynch70-gmailcoms-projects.vercel.app/",
+    "timestamp": "2026-12-08T22:47:24.134Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 0.97,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 0.61,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 1446.253,
+      "largest-contentful-paint": 2196.2529999999997,
+      "total-blocking-time": 132.5,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2071.6326179715893,
+      "image-delivery-insight": 69450
+    },
+    "treePass": 1
+  },
+  "recheck-after-mobile-2.json": {
+    "url": "https://bearmediamaster-6r6vb3mhy-garrylynch70-gmailcoms-projects.vercel.app/",
+    "timestamp": "2026-12-08T22:48:02.102Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 0.99,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 0.61,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 1463.2890000000002,
+      "largest-contentful-paint": 1914.846,
+      "total-blocking-time": 64,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2073.6178046120704,
+      "image-delivery-insight": 69450
+    },
+    "treePass": 1
+  },
+  "recheck-after-mobile-3.json": {
+    "url": "https://bearmediamaster-6r6vb3mhy-garrylynch70-gmailcoms-projects.vercel.app/",
+    "timestamp": "2026-12-08T22:48:40.700Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 0.98,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 0.61,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 1441.902,
+      "largest-contentful-paint": 1891.902,
+      "total-blocking-time": 133,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2219.8896694212526,
+      "image-delivery-insight": 69450
+    },
+    "treePass": 1
+  },
+  "recheck-before-mobile-1.json": {
+    "url": "https://bear-media.com/",
+    "timestamp": "2026-12-08T22:47:04.780Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 0.95,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1,
+      "agentic-browsing": 1
+    },
+    "metrics": {
+      "first-contentful-paint": 1591.8780000000002,
+      "largest-contentful-paint": 2566.878,
+      "total-blocking-time": 121.5,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2376.4457776712366,
+      "image-delivery-insight": 69450
+    },
+    "treePass": 1
+  },
+  "recheck-before-mobile-2.json": {
+    "url": "https://bear-media.com/",
+    "timestamp": "2026-12-08T22:47:45.019Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 0.98,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1,
+      "agentic-browsing": 1
+    },
+    "metrics": {
+      "first-contentful-paint": 1495.517,
+      "largest-contentful-paint": 2170.517,
+      "total-blocking-time": 52,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2180.584566467307,
+      "image-delivery-insight": 69450
+    },
+    "treePass": 1
+  },
+  "recheck-before-mobile-3.json": {
+    "url": "https://bear-media.com/",
+    "timestamp": "2026-12-08T22:48:22.763Z",
+    "lighthouse": "13.7.0",
+    "scores": {
+      "performance": 0.97,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1,
+      "agentic-browsing": 1
+    },
+    "metrics": {
+      "first-contentful-paint": 1411.791,
+      "largest-contentful-paint": 2536.791,
+      "total-blocking-time": 51,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2367.832796286794,
+      "image-delivery-insight": 69450
+    },
+    "treePass": 1
+  }
+}

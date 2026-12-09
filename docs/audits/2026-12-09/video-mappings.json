@@ -1,0 +1,218 @@
+[
+  {
+    "device": "phone",
+    "route": "/",
+    "requests": []
+  },
+  {
+    "device": "phone",
+    "route": "/services",
+    "playback": {
+      "source": "/assets/hero/hero-mobile-new.mp4",
+      "width": 1080,
+      "height": 1920,
+      "time": 0.489947,
+      "muted": true,
+      "inline": true
+    },
+    "endTime": 1.696429
+  },
+  {
+    "device": "phone",
+    "route": "/services",
+    "requests": [
+      "/assets/hero/hero-mobile-new.mp4"
+    ]
+  },
+  {
+    "device": "phone",
+    "route": "/redesign",
+    "requests": []
+  },
+  {
+    "device": "phone",
+    "route": "/redesign/services",
+    "playback": {
+      "source": "/assets/hero/hero-mobile-new.mp4",
+      "width": 1080,
+      "height": 1920,
+      "time": 0.676219,
+      "muted": true,
+      "inline": true
+    },
+    "endTime": 1.898317
+  },
+  {
+    "device": "phone",
+    "route": "/redesign/services",
+    "requests": [
+      "/assets/hero/hero-mobile-new.mp4"
+    ]
+  },
+  {
+    "device": "phone",
+    "route": "/property",
+    "requests": []
+  },
+  {
+    "device": "phone",
+    "route": "/video-production-west-lothian",
+    "requests": []
+  },
+  {
+    "device": "phone",
+    "route": "/training",
+    "requests": []
+  },
+  {
+    "device": "phone",
+    "route": "/projects/david-todd",
+    "requests": []
+  },
+  {
+    "device": "phone-landscape",
+    "route": "/",
+    "requests": []
+  },
+  {
+    "device": "phone-landscape",
+    "route": "/services",
+    "playback": {
+      "source": "/assets/hero/hero-mobile-new.mp4",
+      "width": 1080,
+      "height": 1920,
+      "time": 0.477703,
+      "muted": true,
+      "inline": true
+    },
+    "endTime": 1.689676
+  },
+  {
+    "device": "phone-landscape",
+    "route": "/services",
+    "requests": [
+      "/assets/hero/hero-mobile-new.mp4"
+    ]
+  },
+  {
+    "device": "phone-landscape",
+    "route": "/redesign",
+    "requests": []
+  },
+  {
+    "device": "phone-landscape",
+    "route": "/redesign/services",
+    "playback": {
+      "source": "/assets/hero/hero-mobile-new.mp4",
+      "width": 1080,
+      "height": 1920,
+      "time": 0.120735,
+      "muted": true,
+      "inline": true
+    },
+    "endTime": 1.337714
+  },
+  {
+    "device": "phone-landscape",
+    "route": "/redesign/services",
+    "requests": [
+      "/assets/hero/hero-mobile-new.mp4"
+    ]
+  },
+  {
+    "device": "phone-landscape",
+    "route": "/property",
+    "requests": []
+  },
+  {
+    "device": "phone-landscape",
+    "route": "/video-production-west-lothian",
+    "requests": []
+  },
+  {
+    "device": "phone-landscape",
+    "route": "/training",
+    "requests": []
+  },
+  {
+    "device": "phone-landscape",
+    "route": "/projects/david-todd",
+    "requests": []
+  },
+  {
+    "device": "desktop",
+    "route": "/",
+    "requests": []
+  },
+  {
+    "device": "desktop",
+    "route": "/services",
+    "playback": {
+      "source": "/assets/hero/hero-desktop.mp4",
+      "width": 1600,
+      "height": 900,
+      "time": 2.2411,
+      "muted": true,
+      "inline": true
+    },
+    "endTime": 3.4524
+  },
+  {
+    "device": "desktop",
+    "route": "/services",
+    "requests": [
+      "/assets/hero/hero-desktop.mp4"
+    ]
+  },
+  {
+    "device": "desktop",
+    "route": "/redesign",
+    "requests": []
+  },
+  {
+    "device": "desktop",
+    "route": "/redesign/services",
+    "playback": {
+      "source": "/assets/hero/hero-desktop.mp4",
+      "width": 1600,
+      "height": 900,
+      "time": 2.4645,
+      "muted": true,
+      "inline": true
+    },
+    "endTime": 3.6737
+  },
+  {
+    "device": "desktop",
+    "route": "/redesign/services",
+    "requests": [
+      "/assets/hero/hero-desktop.mp4"
+    ]
+  },
+  {
+    "device": "desktop",
+    "route": "/property",
+    "requests": []
+  },
+  {
+    "device": "desktop",
+    "route": "/video-production-west-lothian",
+    "requests": []
+  },
+  {
+    "device": "desktop",
+    "route": "/training",
+    "requests": []
+  },
+  {
+    "device": "desktop",
+    "route": "/projects/david-todd",
+    "requests": []
+  },
+  {
+    "device": "phone-reduced-motion",
+    "route": "/services",
+    "requests": [],
+    "poster": "/assets/hero/hero-mobile-poster.jpg"
+  }
+]

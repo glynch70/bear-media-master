@@ -1,6 +1,7 @@
 'use client'
 
 import Image from 'next/image'
+import { MOBILE_VIDEO_QUERY } from '@/lib/responsive-video'
 import Link from 'next/link'
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import styles from './redesign.module.css'
@@ -39,7 +40,7 @@ function getPlaybackMode(): PlaybackMode {
 }
 
 function getIsMobileViewport() {
-  return window.matchMedia('(max-width: 767px)').matches
+  return window.matchMedia(MOBILE_VIDEO_QUERY).matches
 }
 
 function subscribeToPlaybackMode(onStoreChange: () => void) {

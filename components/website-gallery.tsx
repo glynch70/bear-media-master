@@ -124,8 +124,8 @@ function ProjectCarousel({ projects, label }: { projects: readonly Project[]; la
         }}>
         <div className={styles.track}>
           {projects.map((project, index) => (
-            <article key={project.name} className={styles.card} role="group" aria-roledescription="slide" aria-label={`${index + 1} of ${projects.length}: ${project.name}`}>
-              <button type="button" className={styles.imageButton} onClick={() => openPreview(index)} aria-label={`Enlarge ${project.name} preview`} aria-haspopup="dialog">
+            <div key={project.name} className={styles.card} role="group" aria-roledescription="slide" aria-label={`${index + 1} of ${projects.length}: ${project.name}`}>
+              <button type="button" className={styles.imageButton} onClick={() => openPreview(index)} aria-label={`Enlarge preview: ${project.name}`} aria-haspopup="dialog">
                 <Image src={project.src} alt={project.alt ?? `${project.name} website designed by Bear Media`} fill sizes="(max-width: 767px) 86vw, (max-width: 1280px) 46vw, 580px" quality={85} className={styles.image} />
                 <span className={styles.enlarge}><Expand aria-hidden="true" /> Enlarge preview</span>
               </button>
@@ -141,7 +141,7 @@ function ProjectCarousel({ projects, label }: { projects: readonly Project[]; la
                   {project.caseStudy ? <Link href={project.caseStudy} className={styles.secondary}>Case study <ArrowRight aria-hidden="true" /></Link> : null}
                 </div>
               </div>
-            </article>
+            </div>
           ))}
         </div>
       </div>

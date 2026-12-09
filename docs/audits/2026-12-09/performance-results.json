@@ -1,0 +1,332 @@
+[
+  {
+    "name": "before-mobile-1",
+    "url": "https://bear-media.com/",
+    "benchmarkIndex": 2835,
+    "scores": {
+      "performance": 0.94,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1,
+      "agentic-browsing": 1
+    },
+    "metrics": {
+      "first-contentful-paint": 1414.597,
+      "largest-contentful-paint": 2989.5969999999998,
+      "total-blocking-time": 85,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2060.0370003054163
+    },
+    "treePass": 1,
+    "longTasks": [
+      {
+        "url": "https://bear-media.com/_next/static/immutable/chunks/14qyf1fn5cj1l.js",
+        "duration": 155,
+        "startTime": 4264.597
+      },
+      {
+        "url": "Unattributable",
+        "duration": 100,
+        "startTime": 1116.597
+      },
+      {
+        "url": "https://bear-media.com/",
+        "duration": 83,
+        "startTime": 1405.597
+      },
+      {
+        "url": "https://bear-media.com/",
+        "duration": 74,
+        "startTime": 1331.597
+      },
+      {
+        "url": "Unattributable",
+        "duration": 71,
+        "startTime": 1216.597
+      },
+      {
+        "url": "https://bear-media.com/_next/static/immutable/chunks/1dtgmc_fym5qs.js",
+        "duration": 67,
+        "startTime": 4419.597
+      }
+    ]
+  },
+  {
+    "name": "after-mobile-1",
+    "url": "https://bearmediamaster-qjhdugu4e-garrylynch70-gmailcoms-projects.vercel.app/",
+    "benchmarkIndex": 2791,
+    "scores": {
+      "performance": 0.98,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 0.61,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 1466.3469999999998,
+      "largest-contentful-paint": 2217.3719999999994,
+      "total-blocking-time": 47,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2233.152486285132
+    },
+    "treePass": 1,
+    "longTasks": [
+      {
+        "url": "https://bearmediamaster-qjhdugu4e-garrylynch70-gmailcoms-projects.vercel.app/_next/static/immutable/chunks/turbopack-3xd-7z66s-4wg.js",
+        "duration": 131,
+        "startTime": 4320.241999999999
+      },
+      {
+        "url": "https://bearmediamaster-qjhdugu4e-garrylynch70-gmailcoms-projects.vercel.app/",
+        "duration": 84,
+        "startTime": 1345.937
+      },
+      {
+        "url": "https://bearmediamaster-qjhdugu4e-garrylynch70-gmailcoms-projects.vercel.app/",
+        "duration": 71,
+        "startTime": 1274.937
+      },
+      {
+        "url": "Unattributable",
+        "duration": 63,
+        "startTime": 1165.937
+      },
+      {
+        "url": "https://bearmediamaster-qjhdugu4e-garrylynch70-gmailcoms-projects.vercel.app/_next/static/immutable/chunks/3ljm9hxl-4yhr.js",
+        "duration": 63,
+        "startTime": 4620.651999999999
+      }
+    ]
+  },
+  {
+    "name": "before-mobile-2",
+    "url": "https://bear-media.com/",
+    "benchmarkIndex": 2782.5,
+    "scores": {
+      "performance": 0.98,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1,
+      "agentic-browsing": 1
+    },
+    "metrics": {
+      "first-contentful-paint": 1538.713,
+      "largest-contentful-paint": 2213.7129999999997,
+      "total-blocking-time": 55,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2407.4797053937245
+    },
+    "treePass": 1,
+    "longTasks": [
+      {
+        "url": "https://bear-media.com/",
+        "duration": 134,
+        "startTime": 1466.713
+      },
+      {
+        "url": "https://bear-media.com/_next/static/immutable/chunks/2v-kdd199ci7c.js",
+        "duration": 123,
+        "startTime": 4088.7129999999997
+      },
+      {
+        "url": "Unattributable",
+        "duration": 113,
+        "startTime": 1239.713
+      },
+      {
+        "url": "Unattributable",
+        "duration": 70,
+        "startTime": 1352.713
+      },
+      {
+        "url": "https://bear-media.com/_next/static/immutable/chunks/1dtgmc_fym5qs.js",
+        "duration": 63,
+        "startTime": 4538.713
+      }
+    ]
+  },
+  {
+    "name": "after-mobile-2",
+    "url": "https://bearmediamaster-qjhdugu4e-garrylynch70-gmailcoms-projects.vercel.app/",
+    "benchmarkIndex": 2838,
+    "scores": {
+      "performance": 0.98,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 0.61,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 1478.312,
+      "largest-contentful-paint": 2157.5285,
+      "total-blocking-time": 54,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2492.928561197792
+    },
+    "treePass": 1,
+    "longTasks": [
+      {
+        "url": "https://bearmediamaster-qjhdugu4e-garrylynch70-gmailcoms-projects.vercel.app/",
+        "duration": 174,
+        "startTime": 1289.438
+      },
+      {
+        "url": "https://bearmediamaster-qjhdugu4e-garrylynch70-gmailcoms-projects.vercel.app/_next/static/immutable/chunks/2v-kdd199ci7c.js",
+        "duration": 131,
+        "startTime": 4346.115
+      },
+      {
+        "url": "https://bearmediamaster-qjhdugu4e-garrylynch70-gmailcoms-projects.vercel.app/_next/static/immutable/chunks/3ljm9hxl-4yhr.js",
+        "duration": 77,
+        "startTime": 4647.989
+      },
+      {
+        "url": "Unattributable",
+        "duration": 64,
+        "startTime": 1178.438
+      }
+    ]
+  },
+  {
+    "name": "before-mobile-3",
+    "url": "https://bear-media.com/",
+    "benchmarkIndex": 2766,
+    "scores": {
+      "performance": 0.99,
+      "accessibility": 0.98,
+      "best-practices": 0.96,
+      "seo": 1,
+      "agentic-browsing": 1
+    },
+    "metrics": {
+      "first-contentful-paint": 1425.5315,
+      "largest-contentful-paint": 2100.5315,
+      "total-blocking-time": 52,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2130.641055548702
+    },
+    "treePass": 1,
+    "longTasks": [
+      {
+        "url": "https://bear-media.com/_next/static/immutable/chunks/1dtgmc_fym5qs.js",
+        "duration": 139,
+        "startTime": 4275.5315
+      },
+      {
+        "url": "https://bear-media.com/",
+        "duration": 100,
+        "startTime": 1338.5315
+      },
+      {
+        "url": "https://bear-media.com/_next/static/immutable/chunks/1dtgmc_fym5qs.js",
+        "duration": 65,
+        "startTime": 4425.5315
+      },
+      {
+        "url": "https://bear-media.com/",
+        "duration": 62,
+        "startTime": 1276.5315
+      },
+      {
+        "url": "Unattributable",
+        "duration": 59,
+        "startTime": 1125.5315
+      }
+    ]
+  },
+  {
+    "name": "after-mobile-3",
+    "url": "https://bearmediamaster-qjhdugu4e-garrylynch70-gmailcoms-projects.vercel.app/",
+    "benchmarkIndex": 2768.5,
+    "scores": {
+      "performance": 0.97,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 0.61,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 1470.436,
+      "largest-contentful-paint": 1920.4359999999997,
+      "total-blocking-time": 135.5,
+      "cumulative-layout-shift": 0,
+      "speed-index": 2824.0167628676763
+    },
+    "treePass": 1,
+    "longTasks": [
+      {
+        "url": "https://bearmediamaster-qjhdugu4e-garrylynch70-gmailcoms-projects.vercel.app/_next/static/immutable/chunks/1_4msi121nzf4.css",
+        "duration": 141,
+        "startTime": 1620.436
+      },
+      {
+        "url": "https://bearmediamaster-qjhdugu4e-garrylynch70-gmailcoms-projects.vercel.app/",
+        "duration": 126,
+        "startTime": 1344.436
+      },
+      {
+        "url": "https://bearmediamaster-qjhdugu4e-garrylynch70-gmailcoms-projects.vercel.app/_next/static/immutable/chunks/2v-kdd199ci7c.js",
+        "duration": 122,
+        "startTime": 4320.436
+      },
+      {
+        "url": "Unattributable",
+        "duration": 79,
+        "startTime": 1220.436
+      },
+      {
+        "url": "https://bearmediamaster-qjhdugu4e-garrylynch70-gmailcoms-projects.vercel.app/_next/static/immutable/chunks/3ljm9hxl-4yhr.js",
+        "duration": 67,
+        "startTime": 4620.436
+      }
+    ]
+  },
+  {
+    "name": "before-desktop-1",
+    "url": "https://bear-media.com/",
+    "benchmarkIndex": 2812.5,
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 558.771,
+      "largest-contentful-paint": 611.771,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "speed-index": 817.3653247853699
+    },
+    "treePass": 0,
+    "longTasks": []
+  },
+  {
+    "name": "after-desktop-1",
+    "url": "https://bearmediamaster-qjhdugu4e-garrylynch70-gmailcoms-projects.vercel.app/",
+    "benchmarkIndex": 2326,
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.61,
+      "agentic-browsing": 0.5
+    },
+    "metrics": {
+      "first-contentful-paint": 553.483,
+      "largest-contentful-paint": 694.5830000000001,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "speed-index": 868.4553333363051
+    },
+    "treePass": 1,
+    "longTasks": [
+      {
+        "url": "https://bearmediamaster-qjhdugu4e-garrylynch70-gmailcoms-projects.vercel.app/",
+        "duration": 56.99999999999994,
+        "startTime": 510.483
+      }
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "filesInspected": 662,
+  "method": "Recursive MIME inspection, extension/name searches, ffprobe, representative frames at 15/50/85%, real browser playback",
+  "videos": [
+    {
+      "path": "assets/hero/hero.mp4",
+      "bytes": 2460017,
+      "width": 1280,
+      "height": 720,
+      "codec": "h264",
+      "profile": "High 10",
+      "pixelFormat": "yuv420p10le",
+      "fps": "30/1",
+      "bitrate": "778826",
+      "duration": "25.166667",
+      "audioStreams": 0
+    },
+    {
+      "path": "assets/hero/hero-mobile-new.mp4",
+      "bytes": 8217901,
+      "width": 1080,
+      "height": 1920,
+      "codec": "h264",
+      "profile": "High",
+      "pixelFormat": "yuv420p",
+      "fps": "25/1",
+      "bitrate": "6565992",
+      "duration": "10.000000",
+      "audioStreams": 1
+    },
+    {
+      "path": "assets/hero/hero-desktop.mp4",
+      "bytes": 2485125,
+      "width": 1600,
+      "height": 900,
+      "codec": "h264",
+      "profile": "High",
+      "pixelFormat": "yuv420p",
+      "fps": "25/1",
+      "bitrate": "1985092",
+      "duration": "10.000000",
+      "audioStreams": 0
+    },
+    {
+      "path": "assets/hero/mobile/content-day.mp4",
+      "bytes": 249010,
+      "width": 720,
+      "height": 720,
+      "codec": "h264",
+      "profile": "High",
+      "pixelFormat": "yuv420p",
+      "fps": "30/1",
+      "bitrate": "481266",
+      "duration": "4.100000",
+      "audioStreams": 0
+    },
+    {
+      "path": "assets/projects/david-todd/video/burnet-crescent-walkthrough.mp4",
+      "bytes": 17421382,
+      "width": 1280,
+      "height": 720,
+      "codec": "h264",
+      "profile": "High",
+      "pixelFormat": "yuv420p",
+      "fps": "25/1",
+      "bitrate": "1714448",
+      "duration": "75.160998",
+      "audioStreams": 1
+    },
+    {
+      "path": "assets/campaigns/chatgpt-training/get-more-from-chatgpt.mp4",
+      "bytes": 13013809,
+      "width": 1080,
+      "height": 1920,
+      "codec": "h264",
+      "profile": "High",
+      "pixelFormat": "yuv420p",
+      "fps": "30/1",
+      "bitrate": "4122501",
+      "duration": "24.066667",
+      "audioStreams": 1
+    }
+  ]
+}

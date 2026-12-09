@@ -1,6 +1,7 @@
 'use client'
 
 import Image from 'next/image'
+import { MOBILE_VIDEO_QUERY } from '@/lib/responsive-video'
 import { useEffect, useState } from 'react'
 
 type DesktopVideoProps = {
@@ -19,8 +20,8 @@ function useDesktopViewport() {
   const [isDesktop, setIsDesktop] = useState<boolean | null>(null)
 
   useEffect(() => {
-    const mediaQuery = window.matchMedia('(min-width: 768px)')
-    const updateViewport = () => setIsDesktop(mediaQuery.matches)
+    const mediaQuery = window.matchMedia(MOBILE_VIDEO_QUERY)
+    const updateViewport = () => setIsDesktop(!mediaQuery.matches)
 
     updateViewport()
     mediaQuery.addEventListener('change', updateViewport)
