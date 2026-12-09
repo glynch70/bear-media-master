@@ -148,7 +148,7 @@ After the approved deployment is READY and the production domain serves the rele
 4. Compare with the recorded preview and pre-release production baseline. Classify an actual functional/SEO/accessibility regression separately from noisy timing variation or optional optimisation.
 5. Append the deployment date, production SHA, exact measurements, provider/mailbox/analytics evidence, owner acceptance and any rollback decision to the project's final report. Until deployment occurs, mark this section **pending deployment**, never complete it with preview results.
 
-For Bear Media PR #40, post-deployment results are pending final approval and deployment. Existing production manual checks and preview audit results are pre-release evidence only.
+For Bear Media PR #40, approval was subsequently given and the release deployed on 9 December 2026. The actual post-deployment record is linked in section 14; earlier production manual checks and preview results remain separately labelled pre-release evidence.
 
 ## 13. Bear Media PR #40 pre-release verification outcome
 
@@ -157,3 +157,15 @@ Completed 9 December 2026. All four required production events were independentl
 The owner confirmed satisfactory photography, video playback and email delivery on production. The PR preview was checked separately through the recorded browser, responsive-video, gallery, accessibility, form and photography tests. The final TBT medians were 55→54ms; the Speed Index variation remains a monitoring note. No assets were created/deleted/recompressed, and no redesign or tracking/consent change was made. See the project release report for the exact sample results, constraints and rollback plan.
 
 Pre-release recommendation: safe to merge/release with explicit owner approval. Production deployment and post-deployment PageSpeed/functionality results remain pending; do not describe these pre-release findings as live release results. Apply the same environment/evidence distinction to Connor Malcolm, Scottish Footage and the proposed pharmacy projects.
+
+## 14. Bear Media PR #40 approved release and live results
+
+The owner explicitly approved merging and production deployment. PR #40 merged as `a66b0dd72912ad25388b67852214929657c49abe` at 02:12:41 UTC on 9 December 2026. Vercel production deployment `dpl_4XGUgnMFJymD8ddwXYr2dVR9okRd` became READY at 02:13:13 UTC with production environment variables. GitHub Vercel status and the production IndexNow workflow passed. A preview-built artifact was not promoted.
+
+Twelve fresh Lighthouse reports targeted the actual live domain: three homepage samples per device plus mobile/desktop samples for Property, Website Design and Video Production. Homepage medians: mobile performance 98, FCP 1.44s, LCP 2.18s, TBT 58.5ms, Speed Index 2.16s, CLS 0; desktop performance 100, FCP 0.51s, LCP 0.56s, TBT 0ms, Speed Index 0.73s, CLS 0. All twelve reports scored accessibility and SEO 100; the live desktop Agentic accessibility tree passes. Mobile homepage Best Practices remains 96 because of environment-blocked YouTube thumbnail requests; the local poster fallback was verified.
+
+Live browser checks passed 18 stable accessibility/layout scans, navigation/gallery/focus and thumbnail-fallback assertions, all eight-route portrait/landscape/desktop video mapping checks, reduced-motion video exclusion, native MP4/Mux decoded playback and all 48 sitemap/canonical/JSON-LD checks. Fresh production phone/email collection requests returned 204 to the intended measurement ID.
+
+Limitations are part of the final record: Google's hosted PageSpeed API returned 429 daily quota errors for both strategies, so no hosted PageSpeed score was invented; local Lighthouse results are labelled separately. This environment cannot complete the real Turnstile challenge, so the automated new live enquiry was blocked and a labelled owner submission was requested. Earlier genuine email/GA4 property receipts are not presented as a new post-release enquiry. Do not disable security or fabricate a success to close a reporting gap.
+
+The complete [post-deployment report](audits/2026-12-09/POST-DEPLOYMENT.md), exact per-run metrics, integration evidence, optional findings and previous-deployment rollback reference form the project evidence record. This documentation-only update is kept separate from runtime changes. Reuse the process and evidence standards, not these site's scores or assumptions, for Connor Malcolm, Scottish Footage and the proposed pharmacy websites.

@@ -1,0 +1,48 @@
+{
+  "measurementId": "G-RG6BZ50XZY",
+  "events": [
+    {
+      "host": "www.google-analytics.com",
+      "status": 204,
+      "event": "page_view",
+      "measurementId": "G-RG6BZ50XZY",
+      "payloadEvents": [],
+      "debug": null
+    },
+    {
+      "host": "www.google-analytics.com",
+      "status": 204,
+      "event": "phone_click",
+      "measurementId": "G-RG6BZ50XZY",
+      "payloadEvents": [],
+      "debug": null
+    },
+    {
+      "host": "www.google-analytics.com",
+      "status": 204,
+      "event": "email_click",
+      "measurementId": "G-RG6BZ50XZY",
+      "payloadEvents": [],
+      "debug": null
+    },
+    {
+      "host": "www.google-analytics.com",
+      "status": 204,
+      "event": "form_start",
+      "measurementId": "G-RG6BZ50XZY",
+      "payloadEvents": [],
+      "debug": null
+    }
+  ],
+  "analyticsLoaded": true,
+  "analyticsConsent": "accepted",
+  "turnstileConfigured": true,
+  "automatedFormSubmitDisabled": true,
+  "newSubmission": {
+    "blocked": "Production Turnstile has not issued a token; security not bypassed"
+  },
+  "challengeHostFailure": "brunhild.challenges.cloudflare.com ERR_TUNNEL_CONNECTION_FAILED",
+  "newEmailSentByAutomation": false,
+  "ownerPostReleaseEnquiry": "Requested with BM-PR40-POST-RELEASE; not yet verified",
+  "preReleaseEmailAndGAPropertyEvidence": "Confirmed separately before deployment; not represented as a new post-release submission"
+}

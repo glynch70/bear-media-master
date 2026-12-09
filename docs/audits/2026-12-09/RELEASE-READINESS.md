@@ -1,5 +1,7 @@
 # PR #40 final pre-production release readiness
 
+**Historical pre-release record:** explicit approval was subsequently given, PR #40 merged at 02:12:41 UTC on 9 December and deployed as a66b0dd. See [actual live verification](POST-DEPLOYMENT.md) for current deployment results and remaining limitations.
+
 9 December 2026 · Release candidate PR: https://github.com/glynch70/bear-media-master/pull/40
 
 **Recommendation: PR #40 is safe to merge and release after the owner gives explicit final approval. No confirmed significant release blocker remains; production must stay unchanged until that approval.** The remaining lab timing variation, optional image/legacy-JS opportunities and this environment's YouTube streaming restriction are monitoring/verification notes, not reasons to redesign or expand the PR. Merging main can automatically deploy, so merge remains part of the approval gate.

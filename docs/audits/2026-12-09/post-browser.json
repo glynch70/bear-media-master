@@ -1,0 +1,122 @@
+[
+  {
+    "width": 390,
+    "route": "/",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/services",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/property",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/website-design-west-lothian",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/video-production-west-lothian",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 390,
+    "route": "/contact",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 390,
+    "form": "Blocked by real Turnstile; no bypass attempted"
+  },
+  {
+    "width": 768,
+    "route": "/",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 768,
+    "route": "/services",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 768,
+    "route": "/property",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 768,
+    "route": "/website-design-west-lothian",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 768,
+    "route": "/video-production-west-lothian",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 768,
+    "route": "/contact",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 768,
+    "form": "Blocked by real Turnstile; no bypass attempted"
+  },
+  {
+    "width": 1440,
+    "route": "/",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/services",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/property",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/website-design-west-lothian",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/video-production-west-lothian",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "route": "/contact",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "form": "Blocked by real Turnstile; no bypass attempted"
+  }
+]
