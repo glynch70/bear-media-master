@@ -1,0 +1,52 @@
+{
+  "environment": "https://bearmediamaster-l4m5c8msk-garrylynch70-gmailcoms-projects.vercel.app",
+  "sha": "9dde9d81782d231717fce4bf8180c146864b24cc",
+  "results": [
+    {
+      "width": 390,
+      "mask": true,
+      "fixedPostAction": true,
+      "mockedFailureRetrySuccess": true,
+      "requests": 2,
+      "axeViolations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".suoJnq_card"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ],
+      "overflow": false,
+      "analyticsScripts": []
+    },
+    {
+      "width": 1440,
+      "mask": true,
+      "fixedPostAction": true,
+      "mockedFailureRetrySuccess": true,
+      "requests": 2,
+      "axeViolations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".suoJnq_card"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ],
+      "overflow": false,
+      "analyticsScripts": []
+    }
+  ]
+}

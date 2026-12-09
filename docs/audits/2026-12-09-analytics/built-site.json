@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09T02:42:15.624Z",
+  "date": "2026-12-09T02:49:40.214Z",
   "environment": "isolated local production build, real Google transport; no production code change",
   "events": [
     {
@@ -178,13 +178,13 @@
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
+      "dp": "/website-design-west-lothian",
       "en": "service_page_view",
       "ep.originating_page": "/website-design-west-lothian",
       "ep.service_category": "websites",
       "ep.utm_source": "meta",
       "ep.utm_medium": "paid_social",
-      "ep.utm_campaign": "nov2026_property",
-      "dp": "/website-design-west-lothian"
+      "ep.utm_campaign": "nov2026_property"
     },
     {
       "width": 390,
@@ -225,13 +225,13 @@
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
+      "dp": "/projects/cg-developments",
       "en": "portfolio_view",
       "ep.originating_page": "/projects/cg-developments",
       "ep.service_category": "unspecified",
       "ep.utm_source": "meta",
       "ep.utm_medium": "paid_social",
-      "ep.utm_campaign": "nov2026_property",
-      "dp": "/projects/cg-developments"
+      "ep.utm_campaign": "nov2026_property"
     },
     {
       "width": 390,
@@ -322,14 +322,14 @@
       "cm": "paid_social",
       "cn": "nov2026_property",
       "dp": "/contact",
-      "en": "phone_click",
+      "en": "email_click",
       "ep.originating_page": "/contact",
       "ep.service_category": "unspecified",
       "ep.utm_source": "meta",
       "ep.utm_medium": "paid_social",
       "ep.utm_campaign": "nov2026_property",
-      "ep.link_url": "tel:+447879011860",
-      "ep.link_text": "Telephone"
+      "ep.link_url": "mailto:(redacted)",
+      "ep.link_text": "Email"
     },
     {
       "width": 1440,
@@ -341,14 +341,14 @@
       "cm": "paid_social",
       "cn": "nov2026_property",
       "dp": "/contact",
-      "en": "email_click",
+      "en": "phone_click",
       "ep.originating_page": "/contact",
       "ep.service_category": "unspecified",
       "ep.utm_source": "meta",
       "ep.utm_medium": "paid_social",
       "ep.utm_campaign": "nov2026_property",
-      "ep.link_url": "mailto:(redacted)",
-      "ep.link_text": "Email"
+      "ep.link_url": "tel:+447879011860",
+      "ep.link_text": "Telephone"
     },
     {
       "width": 1440,
@@ -428,13 +428,13 @@
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
+      "dp": "/website-design-west-lothian",
       "en": "service_page_view",
       "ep.originating_page": "/website-design-west-lothian",
       "ep.service_category": "websites",
       "ep.utm_source": "meta",
       "ep.utm_medium": "paid_social",
-      "ep.utm_campaign": "nov2026_property",
-      "dp": "/website-design-west-lothian"
+      "ep.utm_campaign": "nov2026_property"
     },
     {
       "width": 1440,
@@ -475,13 +475,13 @@
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
+      "dp": "/projects/cg-developments",
       "en": "portfolio_view",
       "ep.originating_page": "/projects/cg-developments",
       "ep.service_category": "unspecified",
       "ep.utm_source": "meta",
       "ep.utm_medium": "paid_social",
-      "ep.utm_campaign": "nov2026_property",
-      "dp": "/projects/cg-developments"
+      "ep.utm_campaign": "nov2026_property"
     },
     {
       "width": 1440,

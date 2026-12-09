@@ -39,6 +39,7 @@ export function Enquiry({ deliveryConfigured }: { deliveryConfigured: boolean })
     setError('')
     if (!deliveryConfigured) {
       const body = `Name: ${name}\nBusiness: ${business}\nEmail: ${email}\n\n${message}`
+      trackConversion('email_click', { service: 'training', form_name: 'training' })
       window.location.href = `mailto:info@bear-media.com?subject=AI%20training%20enquiry&body=${encodeURIComponent(body)}`
       return
     }

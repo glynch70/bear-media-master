@@ -91,7 +91,14 @@ module.exports = function harness(options = {}) {
         URLSearchParams,
         Element,
         HTMLVideoElement,
-        process: { env: { NEXT_PUBLIC_GA_ID: "test-only", NEXT_PUBLIC_GA_MANUAL_PAGEVIEWS: options.manual ? 'true' : undefined } },
+        process: {
+          env: {
+            NEXT_PUBLIC_GA_ID: "test-only",
+            NEXT_PUBLIC_GA_MANUAL_PAGEVIEWS: options.manual
+              ? "true"
+              : undefined,
+          },
+        },
       },
       { filename: resolved },
     );
