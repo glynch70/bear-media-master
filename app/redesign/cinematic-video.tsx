@@ -1,6 +1,7 @@
 'use client'
 
 import Image from 'next/image'
+import { MOBILE_VIDEO_QUERY } from '@/lib/responsive-video'
 import { useEffect, useRef, useState } from 'react'
 
 type CinematicVideoProps = {
@@ -21,7 +22,7 @@ export function CinematicVideo({ className, desktopOnly = false, mobilePoster, m
   useEffect(() => {
     if (!mobileSrc && !desktopOnly) return
 
-    const mediaQuery = window.matchMedia('(max-width: 767px)')
+    const mediaQuery = window.matchMedia(MOBILE_VIDEO_QUERY)
     const updateViewport = () => setIsMobile(mediaQuery.matches)
 
     updateViewport()
