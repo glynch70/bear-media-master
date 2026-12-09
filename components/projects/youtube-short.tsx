@@ -3,6 +3,7 @@
 import Image from 'next/image'
 import { useState } from 'react'
 import { Play } from 'lucide-react'
+import { trackConversion } from '@/components/analytics/conversion-tracker'
 
 export function YouTubeShort({ videoId, title, poster, posterAlt = "Bright kitchen extension with a skylight by C&G Developments" }: {
   videoId: string
@@ -26,7 +27,7 @@ export function YouTubeShort({ videoId, title, poster, posterAlt = "Bright kitch
       ) : (
         <button
           type="button"
-          onClick={() => setLoaded(true)}
+          onClick={() => { trackConversion('showreel_interaction', { interaction: 'load', video_provider: 'youtube' }); setLoaded(true) }}
           aria-label={`Allow YouTube & load video (may use cookies): ${title}`}
           className="group absolute inset-0 h-full w-full cursor-pointer focus-visible:outline-4 focus-visible:-outline-offset-4 focus-visible:outline-accent"
         >

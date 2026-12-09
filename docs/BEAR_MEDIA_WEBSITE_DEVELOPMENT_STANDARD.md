@@ -4,6 +4,8 @@ Version 1.0 · 9 December 2026 · Applies to Bear Media and future client projec
 
 This standard defines the evidence needed to release a website change while protecting the client's design, media quality, accessibility, SEO and enquiries. Use it with each project's own requirements. A Lighthouse score is one source of evidence, not a release certificate.
 
+For acquisition, genuine enquiries, consent, attribution and destination-account verification, apply the [analytics and conversion tracking addendum](BEAR_MEDIA_ANALYTICS_STANDARD.md). Its evidence levels distinguish property receipt from HTTP collection responses and local tests.
+
 ## 1. Change control and acceptance
 
 - Agree the business outcome and affected routes. Record non-negotiable branding, copy, layout, functionality, media and SEO requirements.

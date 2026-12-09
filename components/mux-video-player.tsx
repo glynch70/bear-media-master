@@ -3,6 +3,7 @@
 import Image from 'next/image'
 import { Play } from 'lucide-react'
 import { useState } from 'react'
+import { trackConversion } from '@/components/analytics/conversion-tracker'
 
 type MuxVideoPlayerProps = {
   playbackId: string
@@ -44,7 +45,7 @@ export function MuxVideoPlayer({
       ) : (
         <button
           type="button"
-          onClick={() => setHasStarted(true)}
+          onClick={() => { trackConversion('showreel_interaction', { interaction: 'load', video_provider: 'mux' }); setHasStarted(true) }}
           aria-label={`Allow Mux & play (may use cookies): ${title}`}
           aria-describedby={descriptionId}
           className="group absolute inset-0 block h-full w-full cursor-pointer bg-black"

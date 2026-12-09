@@ -1,0 +1,27 @@
+{
+  "environment": "isolated local build; actual Google transport; no production change",
+  "events": [
+    {
+      "event": "page_view",
+      "status": 204,
+      "location": "https://bear-media.com/website-design-west-lothian",
+      "referrer": ""
+    },
+    {
+      "event": "page_view",
+      "status": 204,
+      "location": "https://bear-media.com/projects/colins-canines",
+      "referrer": "https://bear-media.com/website-design-west-lothian?private=must-not-send"
+    },
+    {
+      "event": "page_view",
+      "status": 204,
+      "location": "https://bear-media.com/website-design-west-lothian?private=must-not-send",
+      "referrer": "https://bear-media.com/projects/colins-canines"
+    }
+  ],
+  "errors": [],
+  "sameDocument": true,
+  "afterBack": true,
+  "historyQueryPrivacyGap": true
+}

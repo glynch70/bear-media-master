@@ -1,36 +1,39 @@
 const assert = require('node:assert/strict')
-const vm = require('node:vm')
-const fs = require('node:fs')
-const ts = require('typescript')
-
-// Exercise consent transitions without loading any third-party service.
-const commands = []
-const scripts = []
-let choice = null
-const context = {
-  exports: {}, process: { env: { NEXT_PUBLIC_GA_ID: 'test-only' } },
-  location: { hostname: 'bear-media.com', origin: 'https://bear-media.com', pathname: '/' },
-  localStorage: { getItem: () => choice },
-  document: { cookie: '', createElement: () => ({}), head: { appendChild: s => scripts.push(s.src) } },
-  window: {},
-}
-vm.createContext(context)
-vm.runInContext(ts.transpileModule(fs.readFileSync('lib/site-analytics.ts', 'utf8'), {
-  compilerOptions: { module: ts.ModuleKind.CommonJS },
-}).outputText, context)
-context.exports.syncAnalytics()
-assert.equal(scripts.length, 0, 'No analytics script before consent')
-choice = 'accepted'
-context.exports.syncAnalytics()
-assert.equal(scripts.length, 2, 'Consent loads the configured analytics providers')
-context.window.gtag = (...args) => commands.push(args)
-choice = 'declined'
-context.exports.syncAnalytics()
-assert.equal(context.window['ga-disable-test-only'], true)
-assert.equal(commands.at(-1)[2].analytics_storage, 'denied')
-choice = 'accepted'
-context.exports.syncAnalytics()
-assert.equal(context.window['ga-disable-test-only'], false)
-assert.equal(commands.at(-1)[2].analytics_storage, 'granted')
-assert.equal(scripts.length, 2, 'Changing preferences does not duplicate scripts')
-console.log('Analytics consent: initial, accept, withdraw and reaccept passed')
+const h = require('./analytics-test-harness.cjs')({ manual: true })
+const site = h.load('lib/site-analytics.ts')
+site.syncAnalytics()
+assert.equal(h.scripts.length, 0)
+h.storage.set(site.ANALYTICS_KEY, 'accepted')
+site.syncAnalytics()
+assert.equal(h.scripts.length, 2)
+const queued = h.window.dataLayer.map(args => [...args])
+assert.equal(queued.filter(args => args[0] === 'event' && args[1] === 'page_view').length, 1)
+assert.equal(queued.find(args => args[0] === 'config')[2].send_page_view, false)
+assert.ok(!JSON.stringify(queued).includes('must-not-send'))
+h.capture()
+site.syncAnalytics()
+assert.equal(h.commands.filter(args => args[1] === 'page_view').length, 0, 'No duplicate page view on re-sync')
+h.location.pathname = '/contact'
+site.trackAnalyticsPage()
+assert.equal(h.commands.filter(args => args[1] === 'page_view').length, 1)
+assert.equal(h.commands.find(args => args[1] === 'page_view')[2].page_referrer, 'https://bear-media.com/video-production-west-lothian')
+h.storage.set(site.ANALYTICS_KEY, 'declined')
+site.syncAnalytics()
+assert.equal(h.window['ga-disable-test-only'], true)
+assert.equal(h.session.size, 0, 'Withdrawal clears analytics attribution')
+h.storage.set(site.ANALYTICS_KEY, 'accepted')
+site.syncAnalytics()
+assert.equal(h.window['ga-disable-test-only'], false)
+assert.equal(h.scripts.length, 2)
+h.location.hostname = 'preview.vercel.app'
+const count = h.commands.length
+site.syncAnalytics(); site.trackAnalyticsPage()
+assert.equal(h.commands.length, count)
+console.log('Consent, URL privacy, route page-view deduplication, withdrawal, script deduplication and preview exclusion passed; no external requests')
+const automatic = require('./analytics-test-harness.cjs')()
+const automaticSite = automatic.load('lib/site-analytics.ts')
+automatic.storage.set(automaticSite.ANALYTICS_KEY, 'accepted')
+automaticSite.syncAnalytics()
+assert.equal(automaticSite.manualPageViews, false)
+assert.equal(automatic.window.dataLayer.filter(args => args[0] === 'event' && args[1] === 'page_view').length, 0, 'Default does not add manual views to automatic account history views')
+assert.equal(automatic.window.dataLayer.find(args => args[0] === 'config')[2].send_page_view, true)

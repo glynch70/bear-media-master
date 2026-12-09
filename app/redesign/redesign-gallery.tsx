@@ -138,6 +138,7 @@ export function RedesignGallery({
         <div className={styles.galleryControls}>
           <button
             type="button"
+            data-analytics-portfolio={variant === 'project' || variant === 'website' ? 'browse' : undefined}
             onClick={() => emblaApi?.scrollPrev(reducedMotionRef.current)}
             disabled={!canScrollPrev}
             aria-label={`Previous ${label}`}
@@ -146,6 +147,7 @@ export function RedesignGallery({
           </button>
           <button
             type="button"
+            data-analytics-portfolio={variant === 'project' || variant === 'website' ? 'browse' : undefined}
             onClick={() => emblaApi?.scrollNext(reducedMotionRef.current)}
             disabled={!canScrollNext}
             aria-label={`Next ${label}`}

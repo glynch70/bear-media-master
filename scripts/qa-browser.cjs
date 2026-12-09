@@ -13,7 +13,16 @@ const extraHTTPHeaders = process.env.QA_HEADERS_FILE ? JSON.parse(fs.readFileSyn
   const results = []
   try {
     for (const width of [390, 768, 1440]) {
-      const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: 'reduce', extraHTTPHeaders })
+      const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: 'reduce' })
+      // Preview authentication headers belong only to the audited origin, never media/analytics providers.
+      const cookie = Object.entries(extraHTTPHeaders).find(([key]) => key.toLowerCase() === 'cookie')?.[1]
+      if (cookie) await context.addCookies(cookie.split(';').filter(value => value.includes('=')).map(value => {
+        const separator = value.indexOf('=')
+        return { name: value.slice(0, separator).trim(), value: value.slice(separator + 1).trim(), url: new URL(base).origin }
+      }))
+      const scopedHeaders = Object.fromEntries(Object.entries(extraHTTPHeaders).filter(([key]) => key.toLowerCase() !== 'cookie'))
+      if (Object.keys(scopedHeaders).length) await context.route(url => url.origin === new URL(base).origin,
+        route => route.continue({ headers: { ...route.request().headers(), ...scopedHeaders } }))
       await context.addInitScript(() => {
         localStorage.setItem('bear-media-site-analytics-v1', 'declined')
         localStorage.setItem('bear-media-ad-measurement-v1', 'declined')

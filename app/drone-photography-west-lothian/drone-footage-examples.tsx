@@ -2,6 +2,7 @@
 
 import Image from 'next/image'
 import { useState } from 'react'
+import { trackConversion } from '@/components/analytics/conversion-tracker'
 
 const featuredVideos = [
   {
@@ -39,7 +40,7 @@ function FootageVideo({ video }: { video: (typeof featuredVideos)[number] }) {
         ) : (
           <button
             type="button"
-            onClick={() => setPlaying(true)}
+            onClick={() => { trackConversion('showreel_interaction', { interaction: 'load', video_provider: 'youtube' }); setPlaying(true) }}
             aria-label={`Play ${video.title}`}
             className="group absolute inset-0 h-full w-full cursor-pointer text-left focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-white"
           >
