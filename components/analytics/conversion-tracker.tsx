@@ -8,7 +8,7 @@ import { analyticsCampaign, enquiryOrigin, pageService, rememberEnquiryOrigin, s
 type ConversionParameters = Record<string, string | number | boolean>
 const events = new Set(['phone_click', 'email_click', 'cta_click', 'contact_form_submit', 'generate_lead', 'training_enquiry_submitted', 'training_enquiry_click', 'website_enquiry_started', 'demo_visit', 'showreel_interaction', 'portfolio_engagement'])
 const allowedLabels: Record<string, readonly string[]> = {
-  form_name: ['contact'], method: ['website_form'], source_page: ['try-the-websites', 'training'],
+  form_name: ['contact', 'training'], method: ['website_form'], source_page: ['try-the-websites', 'training'],
   demo: ['north', 'still', 'form', 'unsure'],
   placement: ['header', 'hero', 'package-one-to-one', 'package-small-team', 'package-team-workshop'],
   interaction: ['load', 'play', 'pause', 'complete', 'preview', 'browse', 'filter', 'visit'],

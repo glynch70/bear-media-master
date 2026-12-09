@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09T02:35:40.308Z",
-  "environment": "isolated local production build, real GA transport; no production code change",
+  "date": "2026-12-09T02:42:15.624Z",
+  "environment": "isolated local production build, real Google transport; no production code change",
   "events": [
     {
       "width": 390,
@@ -17,8 +17,46 @@
       "width": 390,
       "status": 204,
       "transport": "Google Analytics",
+      "dl": "https://bear-media.com/video-production-west-lothian",
+      "dr": "",
+      "cs": "meta",
+      "cm": "paid_social",
+      "cn": "nov2026_property",
+      "dp": "/video-production-west-lothian",
+      "en": "service_page_view",
+      "ep.originating_page": "/video-production-west-lothian",
+      "ep.service_category": "video",
+      "ep.utm_source": "meta",
+      "ep.utm_medium": "paid_social",
+      "ep.utm_campaign": "nov2026_property"
+    },
+    {
+      "width": 390,
+      "status": 204,
+      "transport": "Google Analytics",
+      "dl": "https://bear-media.com/video-production-west-lothian",
+      "dr": "",
+      "cs": "meta",
+      "cm": "paid_social",
+      "cn": "nov2026_property",
+      "dp": "/video-production-west-lothian",
+      "en": "cta_click",
+      "ep.originating_page": "/video-production-west-lothian",
+      "ep.service_category": "video",
+      "ep.utm_source": "meta",
+      "ep.utm_medium": "paid_social",
+      "ep.utm_campaign": "nov2026_property",
+      "ep.service": "video",
+      "ep.link_url": "/contact",
+      "ep.link_text": "Contact enquiry",
+      "ep.destination_page": "/contact"
+    },
+    {
+      "width": 390,
+      "status": 204,
+      "transport": "Google Analytics",
       "dl": "https://bear-media.com/contact",
-      "dr": "https://bear-media.com/video-production-west-lothian",
+      "dr": "",
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
@@ -29,7 +67,7 @@
       "status": 204,
       "transport": "Google Analytics",
       "dl": "https://bear-media.com/contact",
-      "dr": "https://bear-media.com/video-production-west-lothian",
+      "dr": "",
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
@@ -48,7 +86,7 @@
       "status": 204,
       "transport": "Google Analytics",
       "dl": "https://bear-media.com/contact",
-      "dr": "https://bear-media.com/video-production-west-lothian",
+      "dr": "",
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
@@ -67,7 +105,7 @@
       "status": 204,
       "transport": "intercepted locally",
       "dl": "https://bear-media.com/contact",
-      "dr": "https://bear-media.com/video-production-west-lothian",
+      "dr": "",
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
@@ -87,7 +125,7 @@
       "status": 204,
       "transport": "intercepted locally",
       "dl": "https://bear-media.com/contact",
-      "dr": "https://bear-media.com/video-production-west-lothian",
+      "dr": "",
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
@@ -107,13 +145,13 @@
       "status": 204,
       "transport": "Google Analytics",
       "dl": "https://bear-media.com/contact",
-      "dr": "https://bear-media.com/video-production-west-lothian",
+      "dr": "",
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
       "en": "form_start",
-      "ep.form_id": "",
-      "ep.form_destination": "https://bear-media.com/contact?service=video#enquiry",
+      "ep.form_id": "contact-enquiry",
+      "ep.form_destination": "https://bear-media.com/api/contact",
       "epn.form_length": "7",
       "ep.first_field_id": "name",
       "ep.first_field_name": "name",
@@ -146,7 +184,7 @@
       "ep.utm_source": "meta",
       "ep.utm_medium": "paid_social",
       "ep.utm_campaign": "nov2026_property",
-      "dp": "/website-design-west-lothian\r"
+      "dp": "/website-design-west-lothian"
     },
     {
       "width": 390,
@@ -157,6 +195,7 @@
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
+      "dp": "/website-design-west-lothian",
       "en": "portfolio_engagement",
       "ep.originating_page": "/website-design-west-lothian",
       "ep.service_category": "websites",
@@ -164,8 +203,7 @@
       "ep.utm_medium": "paid_social",
       "ep.utm_campaign": "nov2026_property",
       "ep.service": "websites",
-      "ep.interaction": "preview",
-      "dp": "/website-design-west-lothian"
+      "ep.interaction": "preview"
     },
     {
       "width": 390,
@@ -189,7 +227,11 @@
       "cn": "nov2026_property",
       "en": "portfolio_view",
       "ep.originating_page": "/projects/cg-developments",
-      "dp": "/projects/cg-developments\r"
+      "ep.service_category": "unspecified",
+      "ep.utm_source": "meta",
+      "ep.utm_medium": "paid_social",
+      "ep.utm_campaign": "nov2026_property",
+      "dp": "/projects/cg-developments"
     },
     {
       "width": 390,
@@ -200,6 +242,7 @@
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
+      "dp": "/projects/cg-developments",
       "en": "showreel_interaction",
       "ep.originating_page": "/projects/cg-developments",
       "ep.service_category": "unspecified",
@@ -207,8 +250,7 @@
       "ep.utm_medium": "paid_social",
       "ep.utm_campaign": "nov2026_property",
       "ep.interaction": "load",
-      "ep.video_provider": "mux",
-      "dp": "/projects/cg-developments"
+      "ep.video_provider": "mux"
     },
     {
       "width": 1440,
@@ -225,27 +267,46 @@
       "width": 1440,
       "status": 204,
       "transport": "Google Analytics",
-      "dl": "https://bear-media.com/contact",
-      "dr": "https://bear-media.com/video-production-west-lothian",
+      "dl": "https://bear-media.com/video-production-west-lothian",
+      "dr": "",
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
-      "dp": "/contact",
-      "en": "email_click",
-      "ep.originating_page": "/contact",
-      "ep.service_category": "unspecified",
+      "dp": "/video-production-west-lothian",
+      "en": "service_page_view",
+      "ep.originating_page": "/video-production-west-lothian",
+      "ep.service_category": "video",
+      "ep.utm_source": "meta",
+      "ep.utm_medium": "paid_social",
+      "ep.utm_campaign": "nov2026_property"
+    },
+    {
+      "width": 1440,
+      "status": 204,
+      "transport": "Google Analytics",
+      "dl": "https://bear-media.com/video-production-west-lothian",
+      "dr": "",
+      "cs": "meta",
+      "cm": "paid_social",
+      "cn": "nov2026_property",
+      "dp": "/video-production-west-lothian",
+      "en": "cta_click",
+      "ep.originating_page": "/video-production-west-lothian",
+      "ep.service_category": "video",
       "ep.utm_source": "meta",
       "ep.utm_medium": "paid_social",
       "ep.utm_campaign": "nov2026_property",
-      "ep.link_url": "mailto:(redacted)",
-      "ep.link_text": "Email"
+      "ep.service": "video",
+      "ep.link_url": "/contact",
+      "ep.link_text": "Contact enquiry",
+      "ep.destination_page": "/contact"
     },
     {
       "width": 1440,
       "status": 204,
       "transport": "Google Analytics",
       "dl": "https://bear-media.com/contact",
-      "dr": "https://bear-media.com/video-production-west-lothian",
+      "dr": "",
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
@@ -256,7 +317,7 @@
       "status": 204,
       "transport": "Google Analytics",
       "dl": "https://bear-media.com/contact",
-      "dr": "https://bear-media.com/video-production-west-lothian",
+      "dr": "",
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
@@ -273,9 +334,28 @@
     {
       "width": 1440,
       "status": 204,
+      "transport": "Google Analytics",
+      "dl": "https://bear-media.com/contact",
+      "dr": "",
+      "cs": "meta",
+      "cm": "paid_social",
+      "cn": "nov2026_property",
+      "dp": "/contact",
+      "en": "email_click",
+      "ep.originating_page": "/contact",
+      "ep.service_category": "unspecified",
+      "ep.utm_source": "meta",
+      "ep.utm_medium": "paid_social",
+      "ep.utm_campaign": "nov2026_property",
+      "ep.link_url": "mailto:(redacted)",
+      "ep.link_text": "Email"
+    },
+    {
+      "width": 1440,
+      "status": 204,
       "transport": "intercepted locally",
       "dl": "https://bear-media.com/contact",
-      "dr": "https://bear-media.com/video-production-west-lothian",
+      "dr": "",
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
@@ -295,7 +375,7 @@
       "status": 204,
       "transport": "intercepted locally",
       "dl": "https://bear-media.com/contact",
-      "dr": "https://bear-media.com/video-production-west-lothian",
+      "dr": "",
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
@@ -315,13 +395,13 @@
       "status": 204,
       "transport": "Google Analytics",
       "dl": "https://bear-media.com/contact",
-      "dr": "https://bear-media.com/video-production-west-lothian",
+      "dr": "",
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
       "en": "form_start",
-      "ep.form_id": "",
-      "ep.form_destination": "https://bear-media.com/contact?service=video#enquiry",
+      "ep.form_id": "contact-enquiry",
+      "ep.form_destination": "https://bear-media.com/api/contact",
       "epn.form_length": "7",
       "ep.first_field_id": "name",
       "ep.first_field_name": "name",
@@ -360,6 +440,25 @@
       "width": 1440,
       "status": 204,
       "transport": "Google Analytics",
+      "dl": "https://bear-media.com/website-design-west-lothian",
+      "dr": "",
+      "cs": "meta",
+      "cm": "paid_social",
+      "cn": "nov2026_property",
+      "dp": "/website-design-west-lothian",
+      "en": "portfolio_engagement",
+      "ep.originating_page": "/website-design-west-lothian",
+      "ep.service_category": "websites",
+      "ep.utm_source": "meta",
+      "ep.utm_medium": "paid_social",
+      "ep.utm_campaign": "nov2026_property",
+      "ep.service": "websites",
+      "ep.interaction": "preview"
+    },
+    {
+      "width": 1440,
+      "status": 204,
+      "transport": "Google Analytics",
       "dl": "https://bear-media.com/projects/cg-developments",
       "dr": "",
       "cs": "meta",
@@ -378,7 +477,11 @@
       "cn": "nov2026_property",
       "en": "portfolio_view",
       "ep.originating_page": "/projects/cg-developments",
-      "dp": "/projects/cg-developments\r"
+      "ep.service_category": "unspecified",
+      "ep.utm_source": "meta",
+      "ep.utm_medium": "paid_social",
+      "ep.utm_campaign": "nov2026_property",
+      "dp": "/projects/cg-developments"
     },
     {
       "width": 1440,
@@ -389,6 +492,7 @@
       "cs": "meta",
       "cm": "paid_social",
       "cn": "nov2026_property",
+      "dp": "/projects/cg-developments",
       "en": "showreel_interaction",
       "ep.originating_page": "/projects/cg-developments",
       "ep.service_category": "unspecified",
@@ -396,8 +500,7 @@
       "ep.utm_medium": "paid_social",
       "ep.utm_campaign": "nov2026_property",
       "ep.interaction": "load",
-      "ep.video_provider": "mux",
-      "dp": "/projects/cg-developments"
+      "ep.video_provider": "mux"
     }
   ],
   "mockedLeadEvents": [
@@ -406,28 +509,28 @@
       "events": [
         "contact_form_submit"
       ],
-      "status": "intercepted locally; NOT sent to Google, NOT an actual enquiry"
+      "status": "intercepted locally; NOT sent to Google"
     },
     {
       "width": 390,
       "events": [
         "generate_lead"
       ],
-      "status": "intercepted locally; NOT sent to Google, NOT an actual enquiry"
+      "status": "intercepted locally; NOT sent to Google"
     },
     {
       "width": 1440,
       "events": [
         "contact_form_submit"
       ],
-      "status": "intercepted locally; NOT sent to Google, NOT an actual enquiry"
+      "status": "intercepted locally; NOT sent to Google"
     },
     {
       "width": 1440,
       "events": [
         "generate_lead"
       ],
-      "status": "intercepted locally; NOT sent to Google, NOT an actual enquiry"
+      "status": "intercepted locally; NOT sent to Google"
     }
   ],
   "errors": [],

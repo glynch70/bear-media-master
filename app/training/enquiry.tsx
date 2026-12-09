@@ -80,7 +80,7 @@ export function Enquiry({ deliveryConfigured }: { deliveryConfigured: boolean })
 
   return <div className={s.formCard}>
     {sent ? <p role="status" className={s.confirmation}>Thanks for getting in touch. I’ll be in touch to discuss your training.</p> :
-      <form method="post" action="/api/contact" onSubmit={submit} className={s.form}>
+      <form id="training-enquiry" data-clarity-mask="true" method="post" action="/api/contact" onSubmit={submit} className={s.form}>
         <div className={s.fields}>
           <label>Name<input name="name" autoComplete="name" required maxLength={NAME_MAX_LENGTH} /></label>
           <label>Business name<input name="business" autoComplete="organization" maxLength={BUSINESS_MAX_LENGTH} /></label>
