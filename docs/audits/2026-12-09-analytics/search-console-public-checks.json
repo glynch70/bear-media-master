@@ -1,0 +1,18 @@
+{
+  "html": {
+    "status": 200,
+    "google_verification_meta": false
+  },
+  "dns": {
+    "status": 200,
+    "search_console_txt_present": true
+  },
+  "robots": {
+    "status": 200,
+    "text": "User-Agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: https://bear-media.com/sitemap.xml\n"
+  },
+  "sitemap": {
+    "status": 200,
+    "urls": 48
+  }
+}

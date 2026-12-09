@@ -1,35 +1,42 @@
 const assert = require('node:assert/strict')
-const fs = require('node:fs')
-const vm = require('node:vm')
-const ts = require('typescript')
-const commands = []
-let listener, consent = true, live = true
-class Element {
-  constructor(href) { this.href = href; this.textContent = 'Contact Bear Media' }
-  closest() { return this }
-  getAttribute() { return this.href }
-}
-const context = {
-  exports: {}, Element, window: { location: { search: '' }, gtag: (...args) => commands.push(args) },
-  document: { addEventListener: (_, fn) => { listener = fn }, removeEventListener() {} },
-  require: id => ({
-    '@/lib/site-analytics': { gaId: 'test-only', analyticsAllowed: () => consent, isBearMediaHost: () => live },
-    react: { useEffect: fn => fn() }, 'next/navigation': { usePathname: () => '/' },
-    '@/lib/campaign-attribution': { rememberCampaign: () => ({}) },
-  })[id],
-}
-vm.createContext(context)
-vm.runInContext(ts.transpileModule(fs.readFileSync('components/analytics/conversion-tracker.tsx', 'utf8'), {
-  compilerOptions: { module: ts.ModuleKind.CommonJS },
-}).outputText, context)
-context.exports.ConversionTracker()
-listener({ target: new Element('tel:+447879011860') })
-listener({ target: new Element('mailto:info@bear-media.com?subject=Private') })
-assert.deepEqual(commands.map(x => x[1]), ['phone_click', 'email_click'])
-assert.equal(commands[1][2].link_url, 'mailto:info@bear-media.com')
-consent = false
-listener({ target: new Element('tel:+447879011860') })
-consent = true; live = false
-listener({ target: new Element('mailto:info@bear-media.com') })
-assert.equal(commands.length, 2, 'No events without consent or on previews')
-console.log('Phone/email delegated clicks and consent/preview guards passed; no external events sent')
+const h = require('./analytics-test-harness.cjs')()
+const site = h.load('lib/site-analytics.ts')
+const tracker = h.load('components/analytics/conversion-tracker.tsx')
+h.storage.set(site.ANALYTICS_KEY, 'accepted'); h.capture()
+tracker.ConversionTracker()
+h.commands.length = 0
+const click = (href, label) => h.listeners.click({ target: new h.Element(href, label) })
+click('tel:+447879011860'); click('mailto:info@bear-media.com?subject=Private')
+click('/contact?service=video&email=private@example.test#enquiry', 'Let’s Talk')
+assert.deepEqual(h.commands.map(args => args[1]), ['phone_click', 'email_click', 'cta_click'])
+assert.equal(h.commands[2][2].cta_label, 'lets_talk')
+assert.equal(h.commands[2][2].service_category, 'video')
+h.location.pathname = '/try-the-websites'
+click('#enquiry', 'Let’s talk')
+assert.equal(h.commands.at(-1)[1], 'cta_click')
+assert.equal(h.commands.at(-1)[2].cta_label, 'lets_talk')
+h.location.pathname = '/video-production-west-lothian'
+click('/contact?service=video')
+h.location.pathname = '/contact'
+tracker.trackConversion('generate_lead', { service: 'video', form_name: 'contact', email: 'private@example.test', message: 'must-not-send' })
+const lead = h.commands.at(-1)[2]
+assert.equal(lead.originating_page, '/video-production-west-lothian')
+assert.equal(lead.service_category, 'video')
+assert.ok(!JSON.stringify(h.commands).includes('private@example.test'))
+assert.ok(!JSON.stringify(h.commands).includes('must-not-send'))
+h.listeners.click({ target: new h.Element(null, '', 'preview') })
+assert.equal(h.commands.at(-1)[1], 'portfolio_engagement')
+const video = new h.HTMLVideoElement()
+h.listeners.play({ target: video }); assert.equal(h.commands.at(-1)[1], 'showreel_interaction')
+const beforeLoop = h.commands.length; video.autoplay = true; h.listeners.play({ target: video })
+assert.equal(h.commands.length, beforeLoop, 'Background loops do not count')
+h.location.search = '?utm_source=meta&utm_medium=paid_social&utm_campaign=nov2026_property&utm_content=pa&email=private@example.test'
+tracker.trackConversion('phone_click')
+assert.equal(h.commands.at(-1)[2].utm_campaign, 'nov2026_property', 'Analytics attribution works without advertising consent')
+h.location.search = ''; tracker.trackConversion('email_click')
+assert.equal(h.commands.at(-1)[2].utm_campaign, 'nov2026_property')
+h.storage.set(site.ANALYTICS_KEY, 'declined')
+const count = h.commands.length; click('tel:+447879011860')
+h.storage.set(site.ANALYTICS_KEY, 'accepted'); h.location.hostname = 'preview.vercel.app'; click('mailto:info@bear-media.com')
+assert.equal(h.commands.length, count)
+console.log('Click, service/origin attribution, campaign persistence, portfolio, video, PII exclusion, consent and preview tests passed; no external events sent')

@@ -42,7 +42,7 @@ export default function WebsiteGallery({ idPrefix = 'website-work' }: { idPrefix
           {filters.map((value, index) => (
             <button key={value} ref={(node) => { tabs.current[index] = node }} type="button" role="tab"
               id={`${idPrefix}-${value}-tab`} aria-controls={`${idPrefix}-panel`} aria-selected={filter === value}
-              tabIndex={filter === value ? 0 : -1} onClick={() => setChosenFilter(value)}
+              tabIndex={filter === value ? 0 : -1} onClick={() => setChosenFilter(value)} data-analytics-portfolio="filter"
               onKeyDown={(event) => {
                 if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return
                 event.preventDefault()
@@ -125,7 +125,7 @@ function ProjectCarousel({ projects, label }: { projects: readonly Project[]; la
         <div className={styles.track}>
           {projects.map((project, index) => (
             <div key={project.name} className={styles.card} role="group" aria-roledescription="slide" aria-label={`${index + 1} of ${projects.length}: ${project.name}`}>
-              <button type="button" className={styles.imageButton} onClick={() => openPreview(index)} aria-label={`Enlarge preview: ${project.name}`} aria-haspopup="dialog">
+              <button type="button" className={styles.imageButton} data-analytics-portfolio="preview" onClick={() => openPreview(index)} aria-label={`Enlarge preview: ${project.name}`} aria-haspopup="dialog">
                 <Image src={project.src} alt={project.alt ?? `${project.name} website designed by Bear Media`} fill sizes="(max-width: 767px) 86vw, (max-width: 1280px) 46vw, 580px" quality={85} className={styles.image} />
                 <span className={styles.enlarge}><Expand aria-hidden="true" /> Enlarge preview</span>
               </button>
@@ -148,8 +148,8 @@ function ProjectCarousel({ projects, label }: { projects: readonly Project[]; la
       <div className={styles.footer}>
         <p aria-live="polite" aria-atomic="true"><strong>{String(position.index + 1).padStart(2, '0')}<span className={styles.desktopRange}>–{String(Math.min(position.index + 2, projects.length)).padStart(2, '0')}</span></strong><span> / {String(projects.length).padStart(2, '0')}</span><span className={styles.swipeHint}>Swipe or use the arrows</span></p>
         <div className={styles.controls}>
-          <button type="button" disabled={!position.previous} onClick={() => embla?.scrollPrev(reducedMotion.current)} aria-label={`Previous ${label.toLowerCase()}`}><ArrowLeft aria-hidden="true" /></button>
-          <button type="button" disabled={!position.next} onClick={() => embla?.scrollNext(reducedMotion.current)} aria-label={`Next ${label.toLowerCase()}`}><ArrowRight aria-hidden="true" /></button>
+          <button type="button" data-analytics-portfolio="browse" disabled={!position.previous} onClick={() => embla?.scrollPrev(reducedMotion.current)} aria-label={`Previous ${label.toLowerCase()}`}><ArrowLeft aria-hidden="true" /></button>
+          <button type="button" data-analytics-portfolio="browse" disabled={!position.next} onClick={() => embla?.scrollNext(reducedMotion.current)} aria-label={`Next ${label.toLowerCase()}`}><ArrowRight aria-hidden="true" /></button>
         </div>
       </div>
       <div className={styles.thumbnails} role="group" aria-label={`${label} quick navigation`}>

@@ -204,7 +204,7 @@ export default function ContactPage({
         data.measurementEventId.length > 0;
       if (delivered) {
         measureTrainingLead(selectedService, data.measurementEventId);
-        trackConversion("contact_form_submit", { form_name: "contact", method: "website_form" });
+        trackConversion("contact_form_submit", { form_name: "contact", method: "website_form", service: selectedService || "unspecified" });
         trackConversion("generate_lead", {
           form_name: "contact",
           ...(campaign
@@ -385,6 +385,9 @@ export default function ContactPage({
               </p>
             )}
             <form
+              id="contact-enquiry"
+              action="/api/contact"
+              method="post"
               onFocusCapture={() => {
                 if (campaign && !enquiryStarted.current) {
                   enquiryStarted.current = true;

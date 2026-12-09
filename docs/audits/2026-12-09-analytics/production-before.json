@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-09T02:26:13.712Z",
+  "environment": "production",
+  "events": [
+    {
+      "status": 204,
+      "event": "page_view"
+    },
+    {
+      "status": 204,
+      "event": "scroll"
+    },
+    {
+      "status": 204,
+      "event": "phone_click"
+    },
+    {
+      "status": 204,
+      "event": "email_click"
+    },
+    {
+      "status": 204,
+      "event": "cta_click"
+    },
+    {
+      "status": 204,
+      "event": "page_view"
+    }
+  ],
+  "consent": {
+    "before": [],
+    "afterWithdrawal": {
+      "disabled": true,
+      "cookies": []
+    }
+  },
+  "scripts": [
+    "https://scripts.clarity.ms/0.8.78/clarity.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-RG6BZ50XZY",
+    "https://www.clarity.ms/tag/wt02mqo6ya"
+  ],
+  "cookies": [
+    {
+      "name": "_ga",
+      "expiryDays": 400,
+      "domain": ".bear-media.com"
+    },
+    {
+      "name": "_clck",
+      "expiryDays": 365,
+      "domain": ".bear-media.com"
+    },
+    {
+      "name": "_clsk",
+      "expiryDays": 1,
+      "domain": ".bear-media.com"
+    },
+    {
+      "name": "_ga_RG6BZ50XZY",
+      "expiryDays": 400,
+      "domain": ".bear-media.com"
+    }
+  ],
+  "navigation": [
+    {
+      "url": "https://bear-media.com/contact",
+      "scripts": [
+        "https://scripts.clarity.ms/0.8.78/clarity.js",
+        "https://www.googletagmanager.com/gtag/js?id=G-RG6BZ50XZY",
+        "https://www.clarity.ms/tag/wt02mqo6ya"
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "event": "page_view",
+      "location": "https://bear-media.com/services",
+      "referrer": null,
+      "source": null,
+      "medium": null,
+      "campaign": null,
+      "bodyEvents": []
+    },
+    {
+      "event": "scroll",
+      "location": "https://bear-media.com/services",
+      "referrer": null,
+      "source": null,
+      "medium": null,
+      "campaign": null,
+      "bodyEvents": []
+    },
+    {
+      "event": "phone_click",
+      "location": "https://bear-media.com/services",
+      "referrer": null,
+      "source": null,
+      "medium": null,
+      "campaign": null,
+      "bodyEvents": []
+    },
+    {
+      "event": "email_click",
+      "location": "https://bear-media.com/services",
+      "referrer": null,
+      "source": null,
+      "medium": null,
+      "campaign": null,
+      "bodyEvents": []
+    },
+    {
+      "event": "cta_click",
+      "location": "https://bear-media.com/services",
+      "referrer": null,
+      "source": null,
+      "medium": null,
+      "campaign": null,
+      "bodyEvents": []
+    },
+    {
+      "event": "page_view",
+      "location": "https://bear-media.com/contact",
+      "referrer": "https://bear-media.com/services?audit_private=private-test-marker",
+      "source": null,
+      "medium": null,
+      "campaign": null,
+      "bodyEvents": []
+    }
+  ]
+}
