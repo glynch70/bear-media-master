@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-09",
+  "propertyNameObserved": "Bear media",
+  "productionSite": "https://bear-media.com",
+  "siteMeasurementIdFromNetwork": "G-RG6BZ50XZY",
+  "evidenceSource": "Owner-supplied Google Analytics mobile screenshots in this conversation, supported by production network and mailbox tests",
+  "observations": [
+    {
+      "screenshotTimeUtc": "02:02",
+      "eventNames": [
+        "contact_form_submit",
+        "generate_lead"
+      ],
+      "result": "Property-side receipt confirmed"
+    },
+    {
+      "screenshotTimeUtc": "02:08",
+      "eventNames": [
+        "phone_click",
+        "email_click",
+        "contact_form_submit",
+        "generate_lead"
+      ],
+      "keyEventNamesVisible": [
+        "phone_click",
+        "email_click",
+        "generate_lead"
+      ],
+      "result": "All requested production event names verified"
+    }
+  ],
+  "scopeLimit": "Event receipt and visible key-event registration; not a complete attribution, deduplication or unique-lead-count audit",
+  "trackingConfigurationChanges": false,
+  "productionDeployed": false,
+  "releaseGate": "Analytics evidence complete; explicit deployment approval still required"
+}

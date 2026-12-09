@@ -149,3 +149,11 @@ After the approved deployment is READY and the production domain serves the rele
 5. Append the deployment date, production SHA, exact measurements, provider/mailbox/analytics evidence, owner acceptance and any rollback decision to the project's final report. Until deployment occurs, mark this section **pending deployment**, never complete it with preview results.
 
 For Bear Media PR #40, post-deployment results are pending final approval and deployment. Existing production manual checks and preview audit results are pre-release evidence only.
+
+## 13. Bear Media PR #40 pre-release verification outcome
+
+Completed 9 December 2026. All four required production events were independently observed in the Bear media Google Analytics property through owner-supplied mobile Realtime screenshots: phone_click, email_click, contact_form_submit and generate_lead. This followed HTTP 204 collection evidence, genuine mailbox receipt and verified phone/email destination prompts. The property screenshots closed the evidence gap; a collection response alone had not been treated as sufficient.
+
+The owner confirmed satisfactory photography, video playback and email delivery on production. The PR preview was checked separately through the recorded browser, responsive-video, gallery, accessibility, form and photography tests. The final TBT medians were 55→54ms; the Speed Index variation remains a monitoring note. No assets were created/deleted/recompressed, and no redesign or tracking/consent change was made. See the project release report for the exact sample results, constraints and rollback plan.
+
+Pre-release recommendation: safe to merge/release with explicit owner approval. Production deployment and post-deployment PageSpeed/functionality results remain pending; do not describe these pre-release findings as live release results. Apply the same environment/evidence distinction to Connor Malcolm, Scottish Footage and the proposed pharmacy projects.
