@@ -226,9 +226,9 @@
     #photography { --framing-start: 1; --framing-end: 1.25; }
     #drone { --framing-start: 1.24; --framing-end: 1; }
     #photography picture img, #drone > img {
-      animation: bm-chapter-framing linear both;
-      animation-timeline: --bm-chapter;
-      animation-range: entry 12% exit 75%;
+      animation: bm-chapter-framing linear both !important;
+      animation-timeline: --bm-chapter !important;
+      animation-range: entry 12% exit 75% !important;
     }
     #photography picture img { transform-origin: 52% 46%; }
   }
