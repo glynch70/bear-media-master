@@ -12,13 +12,13 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: '#ffffff',
     icons: [
       {
-        src: '/brand/bear-media-icon.png',
+        src: '/brand/bear-b-512.png',
         sizes: '512x512',
         type: 'image/png',
       },
       {
-        src: '/brand/bear-media-apple-icon.png',
-        sizes: '180x180',
+        src: '/brand/bear-b-192.png',
+        sizes: '192x192',
         type: 'image/png',
       },
     ],

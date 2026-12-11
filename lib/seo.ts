@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 export const siteUrl = 'https://bear-media.com'
 export const siteName = 'Bear Media'
-export const defaultOgImage = '/brand/bear-media-social-share.jpg'
+export const defaultOgImage = '/brand/bear-media-share-2026.jpg'
 export const defaultOgImageUrl = `${siteUrl}${defaultOgImage}`
 
 export const businessSocialProfiles = [
