@@ -1,3 +1,4 @@
+import { PropertyFeature } from '@/components/property/property-feature'
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -80,6 +81,8 @@ export default async function RedesignProjectPage({ params }: ProjectPageProps) 
             ) : null}
           </div>
         </section>
+
+        {(slug === 'simply-sheds' || slug === 'cg-developments') && <PropertyFeature story={slug} />}
 
         {project.featuredVideo ? (
           <section className={styles.caseFeaturedVideo} aria-labelledby="case-video-title">
