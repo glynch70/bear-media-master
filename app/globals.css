@@ -214,3 +214,22 @@
   }
   nav a:not([aria-label^="Go to chapter"]) { min-height: 44px; min-width: 44px; align-content: center; }
 }
+
+/* Keep chapter labels and links still while the photographs move. */
+@keyframes bm-chapter-framing {
+  from { scale: var(--framing-start); }
+  to { scale: var(--framing-end); }
+}
+@supports (animation-timeline: view()) {
+  @media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+    #photography, #drone { view-timeline-name: --bm-chapter; }
+    #photography { --framing-start: 1; --framing-end: 1.25; }
+    #drone { --framing-start: 1.24; --framing-end: 1; }
+    #photography picture img, #drone > img {
+      animation: bm-chapter-framing linear both;
+      animation-timeline: --bm-chapter;
+      animation-range: entry 12% exit 75%;
+    }
+    #photography picture img { transform-origin: 52% 46%; }
+  }
+}
