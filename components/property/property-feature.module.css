@@ -1,0 +1,26 @@
+.tour { grid-column: 1 / -1; min-width: 0; position: relative; background: #171915; color: white; }
+.stage { position: relative; }
+.scene { position: relative; min-height: 65svh; isolation: isolate; margin: 0; overflow: hidden; }
+.scene img { object-fit: cover; }
+.scene::after { content: ''; position:absolute; inset:0; background:linear-gradient(0deg,#090d0ed9,transparent 54%),linear-gradient(180deg,#0a0b0d6b,transparent 25%); pointer-events:none; }
+.caption { position:absolute; z-index:1; bottom:clamp(32px,7vh,78px); left:clamp(20px,5vw,78px); right:20px; }
+.caption span,.top span { display:block; font:600 11px/1.5 Arial,sans-serif; letter-spacing:.13em; text-transform:uppercase; }
+.caption strong { display:block; margin-top:8px; font-size:clamp(38px,6vw,94px); letter-spacing:-.055em; line-height:1.02; }
+.top { display:flex; justify-content:space-between; flex-wrap:wrap; align-items:center; gap:8px; padding:18px clamp(20px,5vw,78px); background:#171915; color:white; }
+.top h2 { font-size:clamp(18px,2vw,26px); letter-spacing:-.035em; line-height:1.15; margin:0; }
+.top a { color:inherit; font-weight:650; font-size:14px; text-decoration:underline; text-underline-offset:4px; padding:8px 0; }
+@media (prefers-reduced-motion:no-preference) and (min-height:480px) {
+  .tour[data-motion] { height:245svh; }
+  .tour[data-motion] .stage { position:sticky; top:0; height:100svh; overflow:hidden; display:flex; flex-direction:column; }
+  .tour[data-motion] .frames { position:relative; flex:1; min-height:0; }
+  .tour[data-motion] .scene { position:absolute; inset:0; min-height:0; opacity:var(--visibility,0); }
+  .tour[data-motion] .scene:first-child { opacity:1; }
+  .tour[data-motion] .scene img { transform:scale(var(--zoom,1)); transform-origin:center 54%; }
+  .tour[data-motion] .top { position:relative; z-index:4; }
+}
+@media(max-width:767px) {
+  .top { padding-top:12px; padding-bottom:12px; }
+  .caption strong { font-size:clamp(32px,9vw,56px); }
+  .tour[data-motion] .stage { top:60px; height:calc(100svh - 60px); }
+}
+@media(max-width:767px) { :global(main):has(> .tour) { overflow:clip; } }
