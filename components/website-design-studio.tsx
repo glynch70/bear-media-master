@@ -13,7 +13,7 @@ const concepts = [
     alt: 'NORTH demo website showing contemporary architecture and the headline Spaces worth living in' },
   { name: 'STILL', slug: 'still', industry: 'Holiday retreat website demo',
     description: 'See how accommodation, surroundings and guest experiences can come together.',
-    url: 'https://still-scottish-retreat-4370ldr6g.vercel.app', image: '/assets/website-studio/still.webp',
+    url: 'https://still-scottish-retreat.vercel.app', image: '/assets/website-studio/still.webp',
     alt: 'STILL demo website showing a Scottish loch and the headline Somewhere to slow down' },
   { name: 'FORM', slug: 'form', industry: 'Gym website demo',
     description: 'Explore a gym website with classes, membership options and a trial enquiry.',
