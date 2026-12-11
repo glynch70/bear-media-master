@@ -5,7 +5,7 @@ import Link from 'next/link'
 import { useEffect, useRef } from 'react'
 import s from './property-feature.module.css'
 
-const scenes = [
+const propertyScenes = [
   ['aerial', 'The setting', 'Craigentinny Road home with the Edinburgh skyline beyond'],
   ['kitchen-conservatory', 'Through the kitchen', 'Open kitchen doors framing the conservatory and garden'],
   ['conservatory-garden', 'Out to the garden', 'A sunlit conservatory opening onto the lawn'],
@@ -13,7 +13,54 @@ const scenes = [
 
 const clamp = (value: number) => Math.max(0, Math.min(1, value))
 
-export function PropertyFeature() {
+const caseStories = {
+  "simply-sheds": {
+    "title": "On site with Simply Sheds",
+    "label": "Installation photography",
+    "scenes": [
+      [
+        "/assets/project-gallery/simply-sheds-team-assembly.jpg",
+        "The panels go up",
+        "An installer fixing a timber wall panel to the shed base"
+      ],
+      [
+        "/assets/project-gallery/simply-sheds-installation-aerial.jpg",
+        "A view from above",
+        "Overhead view of the wall panels around the base"
+      ],
+      [
+        "/assets/project-gallery/simply-sheds-team-finishing.jpg",
+        "Finishing touches",
+        "A team member on a ladder at the front of a timber shed"
+      ]
+    ]
+  },
+  "cg-developments": {
+    "title": "On site with C&G Developments",
+    "label": "Construction photography",
+    "scenes": [
+      [
+        "/assets/client-work/cg-developments/project-plans-on-site.jpg",
+        "On the drawing board",
+        "Architectural plans laid out beside tools on site"
+      ],
+      [
+        "/assets/client-work/cg-developments/new-build-exterior-progress.webp",
+        "Work in progress",
+        "Timber cladding and brickwork on a house under construction"
+      ],
+      [
+        "/assets/client-work/cg-developments/finished-new-build-exterior.jpg",
+        "The finished exterior",
+        "A completed white-rendered house with a pitched roof"
+      ]
+    ]
+  }
+} as const
+
+export function PropertyFeature({ story }: { story?: keyof typeof caseStories }) {
+  const feature = story ? caseStories[story] : null
+  const scenes = feature?.scenes ?? propertyScenes
   const root = useRef<HTMLElement>(null)
   useEffect(() => {
     const section = root.current
@@ -47,15 +94,15 @@ export function PropertyFeature() {
       preference.removeEventListener('change', configure)
     }
   }, [])
-  return <section ref={root} className={s.tour} aria-label="Property marketing walkthrough">
+  return <section ref={root} className={s.tour} id={story ? 'photo-story' : undefined} data-story={story} aria-label={feature?.title ?? 'Property marketing walkthrough'}>
     <div className={s.stage}>
       <header className={s.top}>
-        <div><span>Property marketing · Edinburgh</span><h2>118 Craigentinny Road</h2></div>
-        <Link href="/property">View property work ↗</Link>
+        <div><span>{feature?.label ?? 'Property marketing · Edinburgh'}</span><h2>{feature?.title ?? '118 Craigentinny Road'}</h2></div>
+        <Link href={story ? '#case-deliverables-title' : '/property'}>{story ? 'What I delivered ↓' : 'View property work ↗'}</Link>
       </header>
       <div className={s.frames}>
         {scenes.map(([file, title, alt], i) => <figure key={file} className={s.scene}>
-          <Image src={`/images/2026-refresh/property/118-craigentinny-road-edinburgh-${file}.webp`} alt={alt} fill sizes="(min-width:1280px) 1200px, 100vw" />
+          <Image src={story ? file : `/images/2026-refresh/property/118-craigentinny-road-edinburgh-${file}.webp`} alt={alt} fill sizes="(min-width:1280px) 1200px, 100vw" />
           <figcaption className={s.caption}><span>0{i+1} / 03</span><strong>{title}</strong></figcaption>
         </figure>)}
       </div>
