@@ -9,7 +9,7 @@ import styles from './website-design-studio.module.css'
 const concepts = [
   { name: 'NORTH', slug: 'north', industry: 'Property developer website demo',
     description: 'Explore how a property business could showcase developments, homes and its approach.',
-    url: 'https://north-property-concept-hkn3801mv.vercel.app', image: '/assets/website-studio/north.webp',
+    url: 'https://north-property-concept.vercel.app', image: '/assets/website-studio/north.webp',
     alt: 'NORTH demo website showing contemporary architecture and the headline Spaces worth living in' },
   { name: 'STILL', slug: 'still', industry: 'Holiday retreat website demo',
     description: 'See how accommodation, surroundings and guest experiences can come together.',
