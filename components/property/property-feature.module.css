@@ -24,3 +24,13 @@
   .tour[data-motion] .stage { top:60px; height:calc(100svh - 60px); }
 }
 @media(max-width:767px) { :global(main):has(> .tour) { overflow:clip; } }
+
+:global(main):has(.tour[data-story]) { overflow:clip; }
+.tour[data-story] { scroll-margin-top:64px; }
+@media(min-width:768px) {
+  .tour[data-story] .scene { background:#171915; }
+  .tour[data-story] .scene img { left:auto !important; right:0; width:66% !important; object-fit:contain; }
+  .tour[data-story] .scene::after { background:none; }
+  .tour[data-story] .caption { top:50%; bottom:auto; transform:translateY(-50%); right:66%; left:4%; }
+  .tour[data-story] .caption strong { font-size:clamp(32px,4vw,74px); }
+}
