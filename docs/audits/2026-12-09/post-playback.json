@@ -1,0 +1,54 @@
+[
+  {
+    "width": 390,
+    "player": "native property MP4",
+    "time": 2.424876,
+    "seekTime": 10,
+    "readyState": 4,
+    "videoWidth": 1280,
+    "videoHeight": 720,
+    "paused": true,
+    "error": null
+  },
+  {
+    "width": 390,
+    "player": "Mux",
+    "url": "https://player.mux.com/mi7qP7CO6azUI9CnHbyVi7yXq01X01JvaiTeakoYt01uMU?autoplay=true&metadata-video-title=New%20Build%20Captured%3A%20February%20to%20August&video-title=New%20Build%20Captured%3A%20February%20to%20August",
+    "title": "C&G New Build Timeline",
+    "videos": [
+      {
+        "paused": false,
+        "time": 4.105537,
+        "readyState": 4,
+        "error": null
+      }
+    ],
+    "body": ""
+  },
+  {
+    "width": 1440,
+    "player": "native property MP4",
+    "time": 2.42788,
+    "seekTime": 10,
+    "readyState": 4,
+    "videoWidth": 1280,
+    "videoHeight": 720,
+    "paused": true,
+    "error": null
+  },
+  {
+    "width": 1440,
+    "player": "Mux",
+    "url": "https://player.mux.com/mi7qP7CO6azUI9CnHbyVi7yXq01X01JvaiTeakoYt01uMU?autoplay=true&metadata-video-title=New%20Build%20Captured%3A%20February%20to%20August&video-title=New%20Build%20Captured%3A%20February%20to%20August",
+    "title": "C&G New Build Timeline",
+    "videos": [
+      {
+        "paused": false,
+        "time": 7.697307,
+        "readyState": 4,
+        "error": null
+      }
+    ],
+    "body": ""
+  }
+]
