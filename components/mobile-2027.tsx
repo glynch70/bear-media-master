@@ -15,8 +15,8 @@ const services=[
 ]
 const demos=[
 ['FORM','Fitness & leisure','A bold, energetic website showcasing facilities, classes and membership options.','https://form-training-club.vercel.app','form','#d9f45b'],
-['STILL','Hospitality & luxury retreats','An elegant, photography-led website showcasing accommodation and guest experiences.','https://still-scottish-retreat-4370ldr6g.vercel.app','still','#a8d4ef'],
-['NORTH','Property & development','A contemporary website showcasing architecture, developments and property.','https://north-property-concept-hkn3801mv.vercel.app','north','#ffae68'],
+['STILL','Hospitality & luxury retreats','An elegant, photography-led website showcasing accommodation and guest experiences.','https://still-scottish-retreat.vercel.app','still','#a8d4ef'],
+['NORTH','Property & development','A contemporary website showcasing architecture, developments and property.','https://north-property-concept.vercel.app','north','#ffae68'],
 ]
 const folders=[
 {title:'Websites & brand refresh',desc:'Modern websites for established businesses ready for a fresh look.',href:'/website-design-west-lothian',color:'#d9f45b',Icon:Laptop},
