@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { headers } from 'next/headers'
 import { createMetadata } from '@/lib/seo'
 import { schemaIds } from '@/lib/schema'
 import { WebPageSchema } from '@/components/structured-data'
@@ -15,7 +16,12 @@ export const metadata: Metadata = {
   }),
 }
 
-export default function Home() {
+const phoneUserAgent = /Android.+Mobile|iPhone|iPod|Mobile Safari|IEMobile|Opera Mini/i
+
+export default async function Home() {
+  const userAgent = (await headers()).get('user-agent') ?? ''
+  const isPhone = phoneUserAgent.test(userAgent)
+
   return (
     <>
       <WebPageSchema
@@ -23,8 +29,7 @@ export default function Home() {
         url="/"
         mainEntityId={schemaIds.business}
       />
-      <div className="hidden md:block"><RedesignPage /></div>
-      <Mobile2027 ico={<IcoRegistration />} />
+      {isPhone ? <Mobile2027 ico={<IcoRegistration />} /> : <RedesignPage />}
     </>
   )
 }
