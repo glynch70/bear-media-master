@@ -40,6 +40,7 @@ const videos=[
 ['ZRDR13IMyv0','Three interactive website designs','Websites'],
 ]
 const projects=[
+['Scottish Footage','Drone filming & website design','Search my aerial footage by location and preview clips for licensing.','/assets/client-work/bear-media/scottish-footage-forth-bridges.jpg','https://scottishfootage.com/'],
 ['C&G Developments','Construction & property','Photography, video and digital support.','/assets/client-work/cg-developments/new-build-sandstone-exterior.jpg','/projects/cg-developments'],
 ['David Todd Sales & Lettings','Property marketing','Complete property media.','/assets/projects/david-todd/images/david-todd-haddington-exterior-01.webp','/projects/david-todd'],
 ['Simply Sheds Scotland','Ongoing content','Photography, video and social media.','/assets/project-gallery/simply-sheds-recent-pent-window.jpg','/projects/simply-sheds'],

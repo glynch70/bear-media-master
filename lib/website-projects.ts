@@ -30,6 +30,15 @@ export const featuredWebsiteProjects = [
 ] as const
 
 export const recentWebsiteProjects = [
+  {
+    name: 'Scottish Footage',
+    category: 'Website design and drone filming',
+    caseStudy: '/insights/scottish-footage',
+    description: 'I built a searchable library of my drone footage. Producers can explore Scotland by location, watch previews and shortlist clips for licensing.',
+    src: '/assets/client-work/bear-media/scottish-footage-forth-bridges.jpg',
+    alt: 'The Forth Road Bridge and Forth Bridge in a preview from Scottish Footage',
+    url: 'https://scottishfootage.com/',
+  },
   ...featuredWebsiteProjects,
   {
     name: 'Linven Property Inspections',

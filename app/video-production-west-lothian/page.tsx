@@ -304,6 +304,9 @@ export default function VideoProductionWestLothianPage() {
               <div>
                 <h3 className="font-heading text-2xl font-medium">Planning your shoot</h3>
                 <p className="mt-4 text-lg leading-relaxed text-muted-foreground">Tell me the location, audience, intended channels and any deadline. I’ll discuss the filming, interviews and editing needed, then scope the work with you. Based in West Lothian, I work across Edinburgh and Central Scotland.</p>
+                <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
+                  Already editing and just need an aerial shot? <a href="https://scottishfootage.com/footage/" className="underline underline-offset-4">Browse my Scottish drone footage</a> by location.
+                </p>
                 <Link href="/contact?service=production#enquiry" className="mt-5 inline-flex min-h-11 items-center underline underline-offset-4">Send me your video brief</Link>
               </div>
             </div>

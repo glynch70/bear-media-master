@@ -87,6 +87,24 @@ export default function RedesignProjectsPage() {
             </MotionLink>
           )
         })}
+        <a href="https://scottishfootage.com/" className={styles.projectIndexCard}>
+          <div className={styles.projectIndexMedia}>
+            <Image
+              src="/assets/client-work/bear-media/scottish-footage-forth-bridges.jpg"
+              alt="The Forth Bridges from my Scottish Footage library"
+              fill sizes="(max-width: 760px) 100vw, 52vw" className={styles.coverImage}
+            />
+          </div>
+          <div className={styles.projectIndexMeta}>
+            <span>{String(projects.length + 1).padStart(2, '0')}</span>
+            <div>
+              <p>Website design and drone filming</p>
+              <h2>Scottish Footage</h2>
+              <p>Explore my footage library, search the map and preview aerial shots for licensing.</p>
+            </div>
+            <ArrowUpRight aria-hidden="true" />
+          </div>
+        </a>
       </section>
 
       <WebsiteDemoPromo />

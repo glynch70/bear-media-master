@@ -79,6 +79,10 @@ export default function AboutPage() {
                   build trust with potential customers, and look as good online as they do in
                   real life.
                 </p>
+                <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
+                  I also founded <a href="https://scottishfootage.com/" className="font-medium underline underline-offset-4">Scottish Footage</a>,
+                  where filmmakers can search my drone archive by location and license clips for their productions.
+                </p>
               </div>
               <div className="flex flex-col gap-3">
                 {[

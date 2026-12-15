@@ -70,6 +70,42 @@ function articleBody(paragraphs: string[]): InsightBodyBlock[] {
 }
 
 export const insights: InsightArticle[] = [
+  {
+    slug: 'scottish-footage',
+    title: 'Why I built Scottish Footage',
+    metaTitle: 'Scottish Footage | A drone footage library by Bear Media',
+    metaDescription: 'Search my Scottish drone footage by location, preview aerial shots and ask about licensing clips for your film, documentary or advert.',
+    category: 'Drone',
+    excerpt: 'How a request for a few seconds of aerial footage led me to put my drone archive on a map.',
+    standfirst: 'If you’re editing a film and need five seconds of the Forth Bridges, you want to see the shot before you get in touch.',
+    publishedDate: '2026-12-15',
+    modifiedDate: '2026-12-15',
+    readTime: '1 min read',
+    author: { name: 'Garry Lynch', role: 'Founder of Bear Media', url: '/about' },
+    servicePaths: ['/drone-photography-west-lothian', '/website-design-west-lothian'],
+    featuredImage: {
+      src: '/assets/client-work/bear-media/scottish-footage-forth-bridges.jpg',
+      alt: 'The Forth Road Bridge with the red rail bridge behind it',
+      caption: 'The Forth Bridges, clip SF-006 from Scottish Footage',
+      aspectRatio: '16 / 9',
+    },
+    contentLinks: [
+      { text: 'browse Scottish Footage', href: 'https://scottishfootage.com/footage/' },
+      { text: 'watch the Forth Bridges clip', href: 'https://scottishfootage.com/footage/forth-bridges-sf-006/' },
+      { text: 'commission a drone shoot', href: '/drone-photography-west-lothian' },
+    ],
+    body: [
+      { type: 'paragraph', text: 'When someone asked me for footage of a particular place, I’d go through my drives, pull out the clips and send previews. Even if I’d filmed exactly what they needed, they had to wait for me to find it.' },
+      { type: 'paragraph', text: 'That’s why I built a website around the question I get asked first. Have you filmed here?' },
+      { type: 'heading', text: 'Start with a place' },
+      { type: 'paragraph', text: 'You can now browse Scottish Footage by location. I’ve started with 20 clips, including the shale bings here in Broxburn, Cramond Island and Blackness Castle. If you’re still working out the route of a sequence, the map lets you see what else I’ve filmed nearby.' },
+      { type: 'paragraph', text: 'For example, watch the Forth Bridges clip. You can see the traffic crossing the road bridge and the red railway bridge behind it. That’s the kind of detail a place name alone can’t tell you.' },
+      { type: 'heading', text: 'Using a clip in your edit' },
+      { type: 'paragraph', text: 'Save the shots you like to a shortlist in your browser. Send me the clip references, your deadline and where you plan to show the finished film. I’ll come back to you with a quote for that use.' },
+      { type: 'paragraph', text: 'If you can’t see the shot you need, ask me to check the rest of the archive. You can also commission a drone shoot for a particular location or angle.' },
+    ],
+    source: { type: 'structured', futureFormats: ['md', 'mdx'] },
+  },
 {
   "slug": "midlothian-wildflowers-community-website",
   "title": "Making it easier to get involved: the Midlothian Wildflowers website",

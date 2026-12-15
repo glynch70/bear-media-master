@@ -123,15 +123,20 @@ export default function DronePhotographyWestLothian() {
             </h2>
             <div className="max-w-2xl space-y-4 text-lg text-muted-foreground">
               <p>
-                Looking for drone footage for sale in Edinburgh or the Lothians? I’m based in Broxburn and can check my archive for aerial clips to license for documentaries, event films and other productions.
+                Looking for a shot of the Forth Bridges, Edinburgh or the Lothians? I built Scottish Footage so you can search my drone footage by location, preview clips and shortlist the shots you’d like to license.
               </p>
               <p>
-                Send me the location, shots you need, deadline and intended use. I’ll confirm what’s available, share previews where I have a match and quote for the usage you need. I can also film new drone footage to brief.
+                Can’t find your location? Send me the shot you need, your deadline and where the footage will appear. I’ll check the rest of my archive or quote for a new shoot.
               </p>
             </div>
-            <a href={footageEnquiry} className="mt-6 inline-flex rounded-lg bg-primary px-6 py-3 font-semibold text-primary-foreground transition-opacity hover:opacity-90">
-              Request footage previews
-            </a>
+            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2">
+              <a href="https://scottishfootage.com/footage/" className="inline-flex rounded-lg bg-primary px-6 py-3 font-semibold text-primary-foreground transition-opacity hover:opacity-90">
+                Browse Scottish Footage
+              </a>
+              <a href={footageEnquiry} className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
+                Ask about a specific shot
+              </a>
+            </div>
           </div>
         </section>
 
