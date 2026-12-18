@@ -37,7 +37,7 @@ export default function TrainingPage() {
           <small>Practical AI training</small>
         </a>
         <nav aria-label="Training navigation">
-          <a href="#working-day">The working day</a><a href="#examples">The possibilities</a><a href="#training">The training</a>
+          <a href="#working-day">The working day</a><a href="#examples">The possibilities</a><a href="/training/prompts">Prompt library</a><a href="#training">The training</a>
         </nav>
         <TrainingEnquiryLink className={s.headerCTA} href="#enquire" placement="header">Enquire <ArrowUpRight size={16} /></TrainingEnquiryLink>
       </div>
@@ -105,7 +105,7 @@ export default function TrainingPage() {
 
       <section className={`${s.tinted} ${s.section}`} id="professions" aria-labelledby="sector-title">
         <div className={s.shell}><div className={s.chapterIntro} data-story-beat><p className={s.kicker}>Choose your profession</p><h2 id="sector-title">Different businesses. <em>Familiar challenges.</em></h2></div>
-          <div data-story-beat><SectorPicker /></div><p className={s.note}>Use these examples to prepare work for review. Qualified professionals remain responsible for advice and decisions.</p></div>
+          <div data-story-beat><SectorPicker /></div><p className={s.note}>Use these examples to prepare work for review. Qualified professionals remain responsible for advice and decisions.</p><div className={s.actions}><a className={s.darkButton} href="/training/prompts">Explore the free prompt library <ArrowUpRight size={17} /></a></div></div>
       </section>
 
       <section className={`${s.shell} ${s.section}`} aria-labelledby="products-title">
