@@ -100,8 +100,8 @@ export const insights: InsightArticle[] = [
     }
   ],
   "featuredImage": {
-    "src": "/images/journal/workspace-setup/bear-media-workspace-desk-setup-night-02.jpg",
-    "alt": "Bear Media desk setup with monitors, editing tools and content review workspace"
+    "src": "/images/journal/recent-property-work/kitchen-island-garden-view.webp",
+    "alt": "Open-plan kitchen with a blue island, orange bar stools and glass doors overlooking the garden"
   },
   "body": [
     {
