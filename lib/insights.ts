@@ -71,6 +71,260 @@ function articleBody(paragraphs: string[]): InsightBodyBlock[] {
 
 export const insights: InsightArticle[] = [
 {
+  "slug": "chatgpt-live-video-property-photography",
+  "title": "ChatGPT can follow a live video. What would it spot on a property shoot?",
+  "category": "AI",
+  "metaTitle": "ChatGPT live video on a property shoot | Bear Media",
+  "metaDescription": "See how to use ChatGPT’s camera in Voice, try a property photography prompt and decide which details to keep off screen.",
+  "excerpt": "What would a buyer still want to see? Try asking your phone before you pack up the camera.",
+  "standfirst": "Have a look at the photograph above. If you were buying this house, would you want a closer look at the sofa or would you want to know where those doors lead?",
+  "publishedDate": "2026-12-18",
+  "modifiedDate": "2026-12-18",
+  "readTime": "3 min read",
+  "author": {
+    "name": "Garry Lynch",
+    "role": "Founder of Bear Media",
+    "url": "/about"
+  },
+  "servicePaths": [
+    "/training"
+  ],
+  "contentLinks": [
+    {
+      "text": "practical AI training",
+      "href": "/training"
+    },
+    {
+      "text": "OpenAI release, 18 December",
+      "href": "https://openai.com/research/index/release/"
+    },
+    {
+      "text": "Voice controls",
+      "href": "https://help.openai.com/en/articles/20001274-chatgpt-voice"
+    },
+    {
+      "text": "TechCrunch",
+      "href": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    }
+  ],
+  "featuredImage": {
+    "src": "/images/property/tranent-living-room.webp",
+    "alt": "Sunlit living room in Tranent with wooden flooring and a view through to garden doors",
+    "caption": "Tranent, East Lothian · Bear Media",
+    "aspectRatio": "1484 / 1060"
+  },
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "I’d be looking straight past the sofa. There’s another space through that opening, then a set of glazed doors. One more angle would help me understand how the rooms connect."
+    },
+    {
+      "type": "paragraph",
+      "text": "That’s the sort of question I’d put to ChatGPT while I’m still in the property and can do something about the answer."
+    },
+    {
+      "type": "heading",
+      "text": "What changed on 18 December?"
+    },
+    {
+      "type": "paragraph",
+      "text": "OpenAI introduced GPT-Live-1.2, a new model that can follow video as you talk. Sharing a camera with ChatGPT was already possible. The interesting bit for me is how the new model handles a changing view while you’re having a conversation."
+    },
+    {
+      "type": "paragraph",
+      "text": "Think about trying to describe a room over the phone. By the time you’ve explained which doorway you mean, you could have turned round and shown somebody."
+    },
+    {
+      "type": "heading",
+      "text": "How I’d try ChatGPT live video"
+    },
+    {
+      "type": "paragraph",
+      "text": "I’d practise in my own living room first. In the ChatGPT mobile app, start a Voice conversation and look for the camera button. Depending on the version, you might find Live video under the plus sign. Availability varies by account and app settings."
+    },
+    {
+      "type": "paragraph",
+      "text": "I’d stand in the doorway, move the phone slowly and ask one question."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Imagine you’ve seen this room on a property website. What’s the one thing you still can’t work out about the layout? Ask me to show you another angle. Don’t guess what’s behind a door.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Then I’d move to the far side of the room and see whether the answer changes. If the suggestion is to show the route through to the garden, I can decide whether a still photograph or a short walk-through would explain it better."
+    },
+    {
+      "type": "heading",
+      "text": "What stays off camera?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Permission to photograph a home for a listing is one thing. Sharing a live view with an AI service is a separate decision. I’d agree that with the owner first and keep family photographs, letters, alarm panels and anything identifying out of view."
+    },
+    {
+      "type": "paragraph",
+      "text": "I’d also leave measurements to the tape or laser. A confident answer about whether a sofa will fit through a doorway is no use to anybody on moving day."
+    },
+    {
+      "type": "heading",
+      "text": "Would it earn a place in my camera bag?"
+    },
+    {
+      "type": "paragraph",
+      "text": "For me, the test is simple. Did it suggest a useful shot I’d have missed? If I’m standing there explaining a room I could have photographed twice already, the phone goes back in my pocket."
+    },
+    {
+      "type": "paragraph",
+      "text": "That’s a good starting point for practical AI training. Bring one job you do regularly and we’ll work out where a second opinion would actually save you time."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sources · OpenAI release, 18 December · Voice controls · TechCrunch"
+    }
+  ],
+  "source": {
+    "type": "structured",
+    "futureFormats": [
+      "md",
+      "mdx"
+    ]
+  }
+},
+{
+  "slug": "chatgpt-for-trades-voice-notes-to-quotes",
+  "title": "How to turn a voice note into a quote without promising the wrong thing",
+  "category": "AI",
+  "metaTitle": "ChatGPT for tradespeople | From voice note to quote",
+  "metaDescription": "Try a copyable ChatGPT prompt for site visits. Turn rough notes into customer questions and a checklist before you price a job.",
+  "excerpt": "Who’s paying for the base? One question worth asking before AI drafts your next quote.",
+  "standfirst": "“We spoke about putting a base in” and “the base is included in the price” are two very different sentences.",
+  "publishedDate": "2026-12-18",
+  "modifiedDate": "2026-12-18",
+  "readTime": "3 min read",
+  "author": {
+    "name": "Garry Lynch",
+    "role": "Founder of Bear Media",
+    "url": "/about"
+  },
+  "servicePaths": [
+    "/training"
+  ],
+  "contentLinks": [
+    {
+      "text": "Bear Media AI training session",
+      "href": "/training"
+    },
+    {
+      "text": "ChatGPT voice dictation",
+      "href": "https://help.openai.com/en/articles/12168547-voice-dictation-faq"
+    }
+  ],
+  "featuredImage": {
+    "src": "/assets/project-gallery/simply-sheds-summerhouse-finished.jpg",
+    "alt": "Timber summerhouse with glazed double doors and a side window",
+    "caption": "Timber summerhouse · Bear Media",
+    "aspectRatio": "4 / 5"
+  },
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "One is a conversation in somebody’s garden. The other could leave you paying for materials and a day’s labour you never allowed for."
+    },
+    {
+      "type": "paragraph",
+      "text": "That’s why, if you’re going to use ChatGPT to help with quotes, I’d make the first job picking out what you still need to ask."
+    },
+    {
+      "type": "heading",
+      "text": "Start before you leave the job"
+    },
+    {
+      "type": "paragraph",
+      "text": "Imagine you’ve just finished a site visit in West Lothian. You’re parked up, you’ve got another appointment and you know that by tonight the details of three different jobs will have started to merge."
+    },
+    {
+      "type": "paragraph",
+      "text": "Open ChatGPT and tap the dictation microphone. Speak your own notes, leaving out the customer’s name and address. You can check the wording before you send it. Pay particular attention to measurements and little words like “might”."
+    },
+    {
+      "type": "paragraph",
+      "text": "Here’s a made-up example inspired by the sort of work I photograph."
+    },
+    {
+      "type": "paragraph",
+      "text": "“Ten by eight feet. Double doors. Window on the right, need to confirm which way we’re looking. Customer might sort the base. Side access looks tight. They’d like it in March. Need to check the diary. No price agreed.”"
+    },
+    {
+      "type": "heading",
+      "text": "The prompt I’d save on my phone"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Use only my notes. Separate what the customer asked for, what I’ve agreed to supply and what still needs checked. Keep measurements and units exactly as written. Flag anything ambiguous. Draft a short, friendly email asking the customer only the questions they can answer. Keep my own checks separate. Don’t add prices, dates or promises.”"
+    },
+    {
+      "type": "heading",
+      "text": "What the customer would receive"
+    },
+    {
+      "type": "paragraph",
+      "text": "Here’s how I’d want the draft to read."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hi, thanks for showing me round today."
+    },
+    {
+      "type": "paragraph",
+      "text": "Before I price up the 10 ft × 8 ft summerhouse with double doors, could you confirm a couple of things?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Looking at it from outside, facing the doors, is the window on your right? And would you like me to include the base in the quote or are you arranging that yourself?"
+    },
+    {
+      "type": "paragraph",
+      "text": "I’ll check access and have a look at the diary for March, then get back to you."
+    },
+    {
+      "type": "paragraph",
+      "text": "Thanks again."
+    },
+    {
+      "type": "paragraph",
+      "text": "Notice who’s checking the diary. There’s no point asking a customer to confirm a date you haven’t offered yet."
+    },
+    {
+      "type": "heading",
+      "text": "What I’d check before sending a price"
+    },
+    {
+      "type": "paragraph",
+      "text": "I’d measure the narrowest part of the access route, confirm who’s doing the base and check availability. Then I’d use my own rates to price the job and spell out any exclusions in the written quote."
+    },
+    {
+      "type": "paragraph",
+      "text": "The useful bit is having those questions ready while the visit’s still fresh. For my own business, the equivalent is finding out whether someone asking for a property video also expects a vertical edit for social media. That one question changes how I film and how long I spend editing."
+    },
+    {
+      "type": "paragraph",
+      "text": "If you’re based in West Lothian or Edinburgh, bring an anonymised example to a Bear Media AI training session. We can turn it into a prompt you’ll use on your next job."
+    },
+    {
+      "type": "paragraph",
+      "text": "Further reading · ChatGPT voice dictation"
+    }
+  ],
+  "source": {
+    "type": "structured",
+    "futureFormats": [
+      "md",
+      "mdx"
+    ]
+  }
+},
+{
   "slug": "chatgpt-for-marketing",
   "title": "ChatGPT wants to become your marketing department. Should you let it?",
   "category": "AI",
