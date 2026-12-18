@@ -70,6 +70,229 @@ function articleBody(paragraphs: string[]): InsightBodyBlock[] {
 }
 
 export const insights: InsightArticle[] = [
+{
+  "slug": "chatgpt-for-marketing",
+  "title": "ChatGPT wants to become your marketing department. Should you let it?",
+  "category": "AI",
+  "metaTitle": "ChatGPT for Marketing: What It Means for Small Businesses",
+  "metaDescription": "Discover how ChatGPT’s new marketing tools could help small businesses save time, create content and improve their marketing.",
+  "excerpt": "What could a local joiner do with a few kitchen photographs and ChatGPT’s new Marketing plugin?",
+  "standfirst": "OpenAI’s new Marketing plugin got me thinking about a joiner, a finished kitchen and the time it takes to tell people about it.",
+  "publishedDate": "2026-12-18",
+  "modifiedDate": "2026-12-18",
+  "readTime": "3 min read",
+  "author": {
+    "name": "Garry Lynch",
+    "role": "Founder of Bear Media",
+    "url": "/about"
+  },
+  "servicePaths": [
+    "/training"
+  ],
+  "contentLinks": [
+    {
+      "text": "ChatGPT for Marketing plugin",
+      "href": "https://www.youtube.com/watch?v=3ZQbp3FMCyA"
+    },
+    {
+      "text": "Explore Bear Media AI Training →",
+      "href": "/training"
+    }
+  ],
+  "featuredImage": {
+    "src": "/images/journal/workspace-setup/bear-media-workspace-desk-setup-night-02.jpg",
+    "alt": "Bear Media desk setup with monitors, editing tools and content review workspace"
+  },
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "There was a time when getting a marketing campaign together meant sitting down with a designer, a copywriter, a photographer and possibly someone who understood advertising."
+    },
+    {
+      "type": "paragraph",
+      "text": "Now you could potentially start that entire process with a conversation."
+    },
+    {
+      "type": "paragraph",
+      "text": "And as someone who makes a living creating content for businesses, you might expect me to be slightly concerned about that."
+    },
+    {
+      "type": "paragraph",
+      "text": "Actually, I’m quite excited about it."
+    },
+    {
+      "type": "heading",
+      "text": "What’s changed with ChatGPT?"
+    },
+    {
+      "type": "paragraph",
+      "text": "OpenAI has announced its new ChatGPT for Marketing plugin, designed to help businesses turn their ideas into marketing campaigns."
+    },
+    {
+      "type": "paragraph",
+      "text": "Using information about your customers, your business and your brand, it can help develop everything from campaign ideas and advertising copy to emails and creative content."
+    },
+    {
+      "type": "paragraph",
+      "text": "Access to individual plugins can depend on your subscription, location and account settings."
+    },
+    {
+      "type": "paragraph",
+      "text": "But what’s particularly interesting to me is where this technology is heading."
+    },
+    {
+      "type": "heading",
+      "text": "Imagine running a small business in West Lothian"
+    },
+    {
+      "type": "paragraph",
+      "text": "Let’s say you’re a local joiner."
+    },
+    {
+      "type": "paragraph",
+      "text": "You’ve just finished a beautiful kitchen installation. You’ve taken some photographs on your phone, the customer’s delighted and you’ve got another job starting tomorrow morning."
+    },
+    {
+      "type": "paragraph",
+      "text": "You know you should be marketing your business."
+    },
+    {
+      "type": "paragraph",
+      "text": "The problem is finding the time."
+    },
+    {
+      "type": "paragraph",
+      "text": "With the right information and a little guidance, AI could help you prepare:"
+    },
+    {
+      "type": "paragraph",
+      "text": "• A Facebook post showcasing the installation."
+    },
+    {
+      "type": "paragraph",
+      "text": "• An Instagram caption."
+    },
+    {
+      "type": "paragraph",
+      "text": "• A Google Business Profile update."
+    },
+    {
+      "type": "paragraph",
+      "text": "• A website case study."
+    },
+    {
+      "type": "paragraph",
+      "text": "• A follow-up email requesting a customer review."
+    },
+    {
+      "type": "paragraph",
+      "text": "• Ideas for attracting similar customers."
+    },
+    {
+      "type": "paragraph",
+      "text": "All from the same completed project."
+    },
+    {
+      "type": "paragraph",
+      "text": "That’s where I see the real opportunity for small businesses."
+    },
+    {
+      "type": "heading",
+      "text": "Does this mean you no longer need a marketing professional?"
+    },
+    {
+      "type": "paragraph",
+      "text": "It’s a fair question. Particularly when you’re paying someone like me."
+    },
+    {
+      "type": "paragraph",
+      "text": "AI wasn’t standing in that kitchen when the sunlight came through the window at exactly the right moment."
+    },
+    {
+      "type": "paragraph",
+      "text": "It didn’t notice the finishing touches, speak to the customer or understand why the joiner was particularly proud of that installation."
+    },
+    {
+      "type": "paragraph",
+      "text": "Those are the details that make the story interesting."
+    },
+    {
+      "type": "paragraph",
+      "text": "AI can help you communicate them. You still need someone who recognises them in the first place."
+    },
+    {
+      "type": "heading",
+      "text": "The biggest opportunity is getting your time back"
+    },
+    {
+      "type": "paragraph",
+      "text": "When I speak to business owners about AI, the conversation usually comes back to the same thing."
+    },
+    {
+      "type": "paragraph",
+      "text": "Time."
+    },
+    {
+      "type": "paragraph",
+      "text": "Time spent answering emails, preparing quotations, writing content, organising information and catching up with administration in the evening."
+    },
+    {
+      "type": "paragraph",
+      "text": "Even saving 30 minutes each working day could give you back 2½ hours a week."
+    },
+    {
+      "type": "paragraph",
+      "text": "What would you do with that time?"
+    },
+    {
+      "type": "heading",
+      "text": "My advice? Start with one job"
+    },
+    {
+      "type": "paragraph",
+      "text": "Before signing up for another subscription, identify the one repetitive task you find yourself putting off every week."
+    },
+    {
+      "type": "paragraph",
+      "text": "Start there."
+    },
+    {
+      "type": "paragraph",
+      "text": "Learn how to give AI the right information, check what it produces and build a process you can use again."
+    },
+    {
+      "type": "paragraph",
+      "text": "That’s exactly the approach I take with my practical AI training at Bear Media."
+    },
+    {
+      "type": "paragraph",
+      "text": "Because if technology is going to make running your business easier, surely you should be getting some of your own time back."
+    },
+    {
+      "type": "paragraph",
+      "text": "Garry Lynch · Founder, Bear Media · Broxburn, West Lothian"
+    },
+    {
+      "type": "heading",
+      "text": "Could AI save your business time?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Practical, hands-on AI training tailored to the way you work."
+    },
+    {
+      "type": "paragraph",
+      "text": "Explore Bear Media AI Training →"
+    }
+  ],
+  "source": {
+    "type": "structured",
+    "futureFormats": [
+      "md",
+      "mdx"
+    ]
+  }
+},
   {
     slug: 'scottish-footage',
     title: 'Why I built Scottish Footage',
