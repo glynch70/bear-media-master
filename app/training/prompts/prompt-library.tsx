@@ -92,14 +92,14 @@ export function PromptLibrary() {
   return <div className={s.page}>
     <a className={s.skip} href="#library">Skip to prompts</a>
     <header className={s.header}><div className={s.wrap}>
-      <a className={s.brand} href="/"><Image src="/assets/brand/training-wordmark-light.webp" width={480} height={301} alt="Bear Media" sizes="88px" priority /><span>AI training</span></a>
+      <a className={s.brand} href="/"><Image src="/brand/bear-media-icon.png" width={512} height={512} alt="" sizes="48px" priority /><span><strong>Bear Media</strong><small>AI training</small></span></a>
       <a className={s.back} href="/training"><ArrowLeft size={17} /> Back to training</a>
     </div></header>
     <main>
       <section className={s.hero} aria-labelledby="prompt-library-title">
         <div className={s.wrap}>
           <div className={s.heroCopy}><span className={s.kicker}>The Bear Media prompt library</span>
-            <h1 id="prompt-library-title">Less time working out what to ask<span>More time doing the work</span></h1>
+            <h1 id="prompt-library-title">Useful prompts<span>More time for your work</span></h1>
             <p>Explore practical AI prompts inspired by the everyday tasks of small businesses. Choose your industry, copy a prompt, add your own context and make it work for you.</p>
             <a className={s.heroButton} href="#library">Find a prompt <ArrowUpRight size={17} /></a>
           </div>
