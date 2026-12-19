@@ -88,6 +88,19 @@ export default function TrainingPage() {
 #training-main .indexnav{display:flex;justify-content:center;gap:12px;padding:20px;flex-wrap:wrap;background:#252335;color:white}
 .indexnav a{padding:10px 15px;background:#ffffff18;border-radius:24px;font-size:14px;font-weight:600}
 .indexnav a:hover{background:#fff;color:#222}
+
+.bmExtra{max-width:1192px;width:calc(100% - 40px);margin:12px auto;background:#f6f5ef;border-radius:20px;overflow:hidden}
+.bmExtra summary{padding:19px 24px;cursor:pointer;font-size:18px;font-weight:650}
+.bmExtra[open] summary{background:#e8e3fb}
+.bmExtra summary:hover{text-decoration:underline}
+.bmGuide{display:flex;align-items:center;justify-content:space-between;gap:18px;border-radius:22px;background:#262235;color:#fff;margin:30px auto;padding:clamp(22px,4vw,44px);flex-wrap:wrap}
+.bmGuide strong{display:block;font-size:clamp(26px,3.4vw,44px);letter-spacing:-.045em;line-height:1.08;margin-bottom:10px}
+.bmGuide a{color:#211d18;background:#ffdc74;border-radius:40px;padding:14px 22px;font-weight:700}
+#training-main #training{padding-block:48px 30px}
+#training-main #garry{margin-top:42px;padding-block:44px}
+#training-main #time{padding-top:16px}
+#training-main #quick{margin-bottom:24px}
+#training-main .bmExtra .${s.section}{padding-block:32px}
 `}</style>
     <a className={s.skip} href="#training-main">Skip to training</a>
     <header className={s.header}>
@@ -97,7 +110,7 @@ export default function TrainingPage() {
           <small>Practical AI training</small>
         </a>
         <nav aria-label="Training navigation">
-          <a href="#quick">Quick demos</a><a href="#time">Time calculator</a><a href="#examples">The possibilities</a><a href="#training">The training</a>
+          <a href="#quick">Quick demos</a><a href="/training/prompts">Prompt library</a><a href="#packages">Prices</a>
         </nav>
         <TrainingEnquiryLink className={s.headerCTA} href="#enquire" placement="header">Enquire <ArrowUpRight size={16} /></TrainingEnquiryLink>
       </div>
@@ -121,18 +134,67 @@ export default function TrainingPage() {
         </div>
         <div className={`${s.shell} ${s.delivery}`}>
           <span>In person across Edinburgh and the Lothians</span><span>Online across the UK</span>
-          <a href="#voice">Go straight to the voice demo <ArrowDown size={15} /></a>
+          <a href="/training/prompts">Browse free prompts <ArrowDown size={15} /></a>
         </div>
       </section>
 
       <QuickDemos />
-      <nav aria-label="Explore training" className="indexnav"><a href="#working-day">Working day</a><a href="#voice">Voice demo</a><a href="#examples">All tasks</a><a href="#professions">By profession</a><a href="#time">Time calculator</a><a href="#packages">Prices</a></nav>
-      <section id="working-day" className={`${s.shell} ${s.section} ${s.split} ${s.dayScene}`} aria-labelledby="day-title">
+      <div className={s.shell+" bmGuide"}><div><strong>Try a prompt on your own work</strong><p>24 free prompts for quotes, client updates, marketing and more.</p></div><a href="/training/prompts">Open prompt library →</a></div>
+      <section id="training" className={`${s.shell} ${s.section}`} aria-labelledby="training-title">
+        <span id="how" className={s.legacyAnchor} aria-hidden="true" />
+        <div className={s.chapterIntro} data-story-beat>
+          <p className={s.kicker}>How the training works</p><h2 id="training-title">What happens <em>in three hours?</em></h2>
+
+        </div>
+        <ol className={s.steps} data-story-beat>
+          {[
+            ['Find', 'We look for repetitive tasks that take up time and pick a few worth improving.'],
+            ['Set up', 'We explore suitable AI tools, settings and workflows for the way you work.'],
+            ['Use', 'You practise with relevant examples and learn how to check and refine the results.'],
+          ].map(([title, text], index) => <li key={title}><span>0{index + 1}</span><h3>{title}</h3><p>{text}</p></li>)}
+        </ol>
+        <div id="packages" className={s.pricing} aria-labelledby="packages-title" data-story-beat>
+          <h3 id="packages-title">Choose your training session.</h3>
+          <p className={s.lede}>Prices cover everyone in the session.</p>
+          <div className={s.packageGrid}>
+            {[
+              { title: 'One-to-one', people: '1 person', price: '£750', text: 'Focused on your own tasks, questions and pace.', placement: 'one-to-one' },
+              { title: 'Small team', people: '2–3 people', price: '£950', text: 'Work through useful examples with a few colleagues.', placement: 'small-team' },
+              { title: 'Team workshop', people: '4–5 people', price: '£1,250', text: 'Practise together around an agreed shared workflow.', placement: 'team-workshop' },
+            ].map(item => <article className={s.packageCard} key={item.title}>
+              <span className={s.packagePeople}>{item.people} · 3 hours</span><h4>{item.title}</h4>
+              <p className={s.packagePrice}>{item.price}<span>per session · no VAT charged</span></p>
+              <p>{item.text}</p>
+              <TrainingEnquiryLink className={s.outline} href="#enquire" placement={`package-${item.placement}`}>Ask about {item.title.toLowerCase()} training <ArrowUpRight size={16} aria-hidden="true" /></TrainingEnquiryLink>
+            </article>)}
+          </div>
+          <div className={s.packageDetails}>
+            <p><strong>Where:</strong> In-person training in Edinburgh and the surrounding area, or online. Travel costs, if applicable, are agreed before booking.</p>
+            <p><strong>Extra time:</strong> Additional training is £250/hour, agreed beforehand.</p>
+            <p><strong>For teams:</strong> We agree a shared workflow and session scope before booking, so everyone gets useful practice.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="time" aria-label="Time savings calculator"><div className={s.shell+" clockgrid"}><div>
+<p className={s.kicker}>Time calculator</p><h2>What could you get back each week?</h2>
+<label htmlFor="minutes">Minutes saved per task <output id="mins">10 min</output></label><input type="range" id="minutes" min="1" max="60" defaultValue="10"/>
+<label htmlFor="repeat">Tasks per week <output id="count">12</output></label><input type="range" id="repeat" min="1" max="50" defaultValue="12"/></div>
+<div className="answer"><p className={s.kicker}>Your weekly estimate</p><strong id="total" aria-live="polite">2 hours</strong><p id="annual">That adds up to 96 hours over 48 working weeks.</p><p style={{marginTop:18}}>Try your own figures. Include time to check the draft when estimating how much you’d save.</p></div></div></section>
+
+
+      <details className="bmExtra"><summary>Estimate the value of your time</summary>      <section id="your-time" className={`${s.shell} ${s.section}`} aria-labelledby="time-value-title">
+        <h2 id="time-value-title">What are those hours worth?</h2>
+        <div data-story-beat><TimeValue /></div>
+      </section>
+
+</details>
+      <details className="bmExtra"><summary>Explore more demos by task, profession and AI tool</summary>      <section id="working-day" className={`${s.shell} ${s.section} ${s.split} ${s.dayScene}`} aria-labelledby="day-title">
         <span id="everyday" className={s.legacyAnchor} aria-hidden="true" />
         <div className={s.chapterIntro} data-story-beat>
           <p className={s.kicker}>A familiar working day</p>
           <h2 id="day-title">It all lands <em>at once.</em></h2>
-          <p>A client changes a meeting. A supplier moves a delivery. The weekly update still needs written.</p>
+          <p>A client changes a meeting. A supplier moves a delivery. The weekly update is still due.</p>
         </div>
         <div className={s.workingVisual} data-story-beat><WorkingDay /></div>
         <div className={s.dayOutro} data-story-beat>
@@ -175,59 +237,13 @@ export default function TrainingPage() {
         <div data-story-beat><ProductPicker /></div><p className={s.note}>Features depend on your plan, connected services, permissions and organisational settings. Review drafts and give approval where required before third-party actions can proceed.</p>
       </section>
 
-      <section id="time" aria-label="Time savings calculator"><div className={s.shell+" clockgrid"}><div>
-<p className={s.kicker}>Time calculator</p><h2>What could you get back each week?</h2>
-<label htmlFor="minutes">Minutes saved per task <output id="mins">10 min</output></label><input type="range" id="minutes" min="1" max="60" defaultValue="10"/>
-<label htmlFor="repeat">Tasks per week <output id="count">12</output></label><input type="range" id="repeat" min="1" max="50" defaultValue="12"/></div>
-<div className="answer"><p className={s.kicker}>Your weekly estimate</p><strong id="total" aria-live="polite">2 hours</strong><p id="annual">That adds up to 96 hours over 48 working weeks.</p><p style={{marginTop:18}}>Try your own figures. Include time to check the draft when estimating how much you’d save.</p></div></div></section>
-
-      <section id="your-time" className={`${s.shell} ${s.section}`} aria-labelledby="time-value-title">
-        <div className={s.chapterIntro} data-story-beat><p className={s.kicker}>A little time back</p><h2 id="time-value-title">Less admin.<br /><em>More time for you.</em></h2><p className={s.lede}>Another client appointment. An earlier finish. A few holes before dinner. Explore what freeing up some time could mean to you.</p></div>
-        <div data-story-beat><TimeValue /></div>
-      </section>
-
-      <section id="training" className={`${s.shell} ${s.section}`} aria-labelledby="training-title">
-        <span id="how" className={s.legacyAnchor} aria-hidden="true" />
-        <div className={s.chapterIntro} data-story-beat>
-          <p className={s.kicker}>How the training works</p><h2 id="training-title">Bring real work. <em>Practise together.</em></h2>
-          <p className={s.lede}>Hands-on AI training for individuals and small business teams. We start with your everyday tasks, practise useful prompts together and learn how to check the results.</p>
-        </div>
-        <ol className={s.steps} data-story-beat>
-          {[
-            ['Find', 'We look for repetitive tasks that take up time and pick a few worth improving.'],
-            ['Set up', 'We explore suitable AI tools, settings and workflows for the way you work.'],
-            ['Use', 'You practise with relevant examples and learn how to check and refine the results.'],
-          ].map(([title, text], index) => <li key={title}><span>0{index + 1}</span><h3>{title}</h3><p>{text}</p></li>)}
-        </ol>
-        <div id="packages" className={s.pricing} aria-labelledby="packages-title" data-story-beat>
-          <h3 id="packages-title">Choose your training session.</h3>
-          <p className={s.lede}>Every package is a three-hour session. Group prices cover the whole group, not each person.</p>
-          <div className={s.packageGrid}>
-            {[
-              { title: 'One-to-one', people: '1 person', price: '£750', text: 'Focused on your own tasks, questions and pace.', placement: 'one-to-one' },
-              { title: 'Small team', people: '2–3 people', price: '£950', text: 'Work through useful examples with a few colleagues.', placement: 'small-team' },
-              { title: 'Team workshop', people: '4–5 people', price: '£1,250', text: 'Practise together around an agreed shared workflow.', placement: 'team-workshop' },
-            ].map(item => <article className={s.packageCard} key={item.title}>
-              <span className={s.packagePeople}>{item.people} · 3 hours</span><h4>{item.title}</h4>
-              <p className={s.packagePrice}>{item.price}<span>per session · no VAT charged</span></p>
-              <p>{item.text}</p>
-              <TrainingEnquiryLink className={s.outline} href="#enquire" placement={`package-${item.placement}`}>Ask about {item.title.toLowerCase()} training <ArrowUpRight size={16} aria-hidden="true" /></TrainingEnquiryLink>
-            </article>)}
-          </div>
-          <div className={s.packageDetails}>
-            <p><strong>Where:</strong> In-person training in Edinburgh and the surrounding area, or online. Travel costs, if applicable, are agreed before booking.</p>
-            <p><strong>Extra time:</strong> Additional training is £250/hour, agreed beforehand.</p>
-            <p><strong>For teams:</strong> We agree a shared workflow and session scope before booking, so everyone gets useful practice.</p>
-          </div>
-        </div>
-      </section>
-
+</details>
       <section id="garry" className={`${s.tinted} ${s.section}`} aria-labelledby="trainer-title">
         <div className={`${s.shell} ${s.trainer}`}>
           <div data-story-beat><p className={s.kicker}>Meet your trainer · West Lothian, Scotland</p><h2 id="trainer-title">Hi, I’m Garry Lynch.</h2></div>
           <div className={s.trainerCopy} data-story-beat>
-            <p>I founded Bear Media to help businesses make practical use of digital tools. I’ve worked hands-on with business clients, helping them get comfortable with the tools they use day to day.</p>
-            <p>In an AI training session, we’ll start with a task you actually do, work through it together and leave time for questions and practice.</p>
+            <p>I use AI in my own business to plan shoots, draft quotes and turn client feedback into a list of changes. I’ll show you the checks I make before anything goes to a client.</p>
+
             <a href="https://www.linkedin.com/in/garrylynch70/" className="profile" target="_blank" rel="noopener noreferrer"><b>Follow me on LinkedIn →</b><span>I share how I use AI at Bear Media and what forward deployed engineering (FDE) looks like in everyday business.</span></a></div>
         </div>
       </section>
