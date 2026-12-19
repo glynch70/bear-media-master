@@ -2031,6 +2031,170 @@ function build(r, t) {
     "Use plain UK English. Use only the information I supply. Flag missing details or conflicting figures instead of guessing. Show your working for any calculations. Keep customer-facing copy separate from internal checks.\n\nMy notes:\n[Paste anonymised details here]"
   );
 }
+const goals = [
+  [
+    "Find where I could save time",
+    "Ask me up to three short questions about the repetitive work I do, the tools I use and what takes longest. Wait for my answers. Then suggest five practical tasks specific to my job, with an example input and a ready-to-copy prompt for each. Start with the easiest one to try this week. Do not guess how much time I will save.",
+  ],
+  [
+    "Reply to an enquiry",
+    "Draft a friendly reply of up to 100 words. Address what was asked and ask only for missing details that would change the next step. Do not promise availability or quote prices I have not supplied. Include a shorter text message version.",
+  ],
+  [
+    "Prepare a quote",
+    "Separate included work, exclusions and optional extras. Create an itemised draft from the quantities and prices I provide. Show calculations and flag unclear tax, travel or materials costs. If costs are missing, give me a checklist of what to price.",
+  ],
+  [
+    "Organise a busy day",
+    "Build a realistic running order around fixed commitments, travel and preparation. Separate urgent work from tasks that can wait. Highlight clashes and tell me what needs confirming. Do not move any appointments.",
+  ],
+  [
+    "Turn notes into actions",
+    "Extract decisions and actions from my notes. Show the owner, due date and any dependencies for each action. Mark gaps as unconfirmed. Finish with a brief follow-up message.",
+  ],
+  [
+    "Write a social post",
+    "Turn one example of my work into a short post for local customers. Open with the problem, explain what I did and finish with one useful question. Include a photo idea. Do not invent results, testimonials or locations.",
+  ],
+  [
+    "Help with my own task",
+    "Help me complete the task below. Ask for essential missing information first. Then give me a usable first draft in the most suitable format for my job and a short checklist for reviewing it.",
+  ],
+];
+function Builder({ initial = "", back }) {
+  const [job, setJob] = useState(initial.slice(0, 80)),
+    [goal, setGoal] = useState(0),
+    [notes, setNotes] = useState(""),
+    [feedback, feedbackSet] = useState("");
+  const output = useRef(null);
+  const valid =
+    job.trim().length > 1 && (goal !== 6 || notes.trim().length > 1);
+  const prompt = valid
+    ? [
+        "My profession: " + job.trim() + ".",
+        goals[goal][1],
+        notes.trim()
+          ? "My task and context: " + notes.trim()
+          : goal
+            ? "Ask me for the details you need before drafting anything."
+            : "",
+        "Use plain UK English and examples that fit my work. Keep facts separate from suggestions. Flag anything I need to verify. Do not request confidential or identifying information.",
+      ]
+        .filter(Boolean)
+        .join("\n\n")
+    : "";
+  function clear() {
+    feedbackSet("");
+    setJob("");
+    setGoal(0);
+    setNotes("");
+  }
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(prompt);
+      feedbackSet("Prompt copied");
+    } catch {
+      const r = document.createRange();
+      r.selectNodeContents(output.current);
+      const s = window.getSelection();
+      s.removeAllRanges();
+      s.addRange(r);
+      feedbackSet("Select the prompt and choose Copy on your device.");
+    }
+  }
+  return (
+    <>
+      <button className="return" onClick={back}>
+        ← Back to the library
+      </button>
+      <section className="maker">
+        <div className="brief">
+          <span className="brow">Your own prompt</span>
+          <h1>
+            What do <em>you do?</em>
+          </h1>
+          <label>
+            Job or profession
+            <input
+              autoComplete="off"
+              type="text"
+              value={job}
+              maxLength={80}
+              placeholder="e.g. Piano tuner"
+              onChange={(e) => {
+                setJob(e.target.value);
+                feedbackSet("");
+              }}
+            />
+          </label>
+          <label>
+            What would you like help with?
+            <select
+              value={goal}
+              onChange={(e) => {
+                setGoal(Number(e.target.value));
+                feedbackSet("");
+              }}
+            >
+              {goals.map(([name], i) => (
+                <option key={name} value={i}>
+                  {name}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label>
+            {goal === 6
+              ? "Describe the task"
+              : "Add a little detail (optional)"}
+            <textarea
+              autoComplete="off"
+              value={notes}
+              maxLength={500}
+              onChange={(e) => {
+                setNotes(e.target.value);
+                feedbackSet("");
+              }}
+              placeholder="e.g. I visit customers at home and spend evenings organising repeat bookings."
+            />
+          </label>
+          <p>Leave out names, addresses and confidential details.</p>
+          <button className="return" onClick={clear}>
+            Start again
+          </button>
+        </div>
+        <div className="draft">
+          <span className="brow">Your prompt</span>
+          <h2>{valid ? goals[goal][0] : "Start with your job title"}</h2>
+          {valid ? (
+            <>
+              <div ref={output} className="draftText">
+                {prompt}
+              </div>
+              <button className="original" onClick={copy}>
+                Copy prompt
+              </button>
+              <div className="notice" role="status">
+                {feedback}
+              </div>
+              <p>
+                Paste this into ChatGPT or Copilot. Check the answer before
+                using it.
+              </p>
+            </>
+          ) : (
+            <p>
+              {goal === 6 && job.trim().length > 1
+                ? "Describe what you want to get done."
+                : "Type your profession and a prompt will appear here. Choose a task to make it more specific."}
+            </p>
+          )}
+        </div>
+      </section>
+    </>
+  );
+}
+
 export default function Library() {
   const [term, search] = useState(""),
     [filter, change] = useState(""),
@@ -2118,6 +2282,10 @@ export default function Library() {
 @media(max-width:1030px){.bmLibrary .sectors{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:780px){.bmLibrary .sectors{grid-template-columns:repeat(2,1fr);gap:12px}.bmLibrary .intro h1{font-size:clamp(40px,8vw,60px)}.bmLibrary .count{gap:9px;flex-wrap:wrap}.bmLibrary .original{font-size:14px;padding:10px 14px}.bmLibrary .legacy{max-height:195px}.bmLibrary .task{font-size:15px;min-height:44px;padding:12px}.bmLibrary .tools{gap:8px}.bmLibrary .tools button{font-size:14px;padding:12px}.bmLibrary header{height:67px}.bmLibrary .intro p{font-size:16px}.bmLibrary .find{margin:14px 0 8px}}
 @media(max-width:550px){.bmLibrary .sectors{grid-template-columns:1fr}.bmLibrary .industry h2{min-height:55px}.bmLibrary .intro{padding:22px 18px}.bmLibrary .intro h1{font-size:clamp(34px,9.6vw,50px)}.bmLibrary .industry button{min-height:47px}.bmLibrary .brow{font-size:11px}}
+
+.bmLibrary .createBar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 23px;background:#e6deff;border-radius:18px;margin:16px 0}.bmLibrary .createBar p{font-size:15px;margin:0}.bmLibrary .createBar strong{font-size:19px;letter-spacing:-.04em}.bmLibrary .createBar button{flex-shrink:0}
+.bmLibrary .maker{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.07fr);gap:20px;align-items:start}.bmLibrary .maker>div{border-radius:24px;padding:clamp(22px,3.2vw,42px)}.bmLibrary .brief{background:#ffe59d}.bmLibrary .maker h1{font-size:clamp(44px,5vw,69px);line-height:1.02;letter-spacing:-.07em;margin:14px 0 28px;font-weight:750}.bmLibrary .maker em{font:italic 1em Georgia;color:#47347a;white-space:nowrap}.bmLibrary .maker label{font-weight:650;display:block;margin:16px 0 0}.bmLibrary .maker :is(input,select,textarea){display:block;border:1px solid #37302a36;width:100%;background:white;border-radius:12px;padding:13px 14px;font:400 16px/1.4 Arial;margin:6px 0}.bmLibrary .maker textarea{resize:vertical;min-height:100px}.bmLibrary .maker p{font-size:15px;margin:12px 0 0}.bmLibrary .draft{background:#caf0dd;overflow-wrap:anywhere}.bmLibrary .draft h2{margin:16px 0;letter-spacing:-.055em;font-size:clamp(30px,3vw,40px);max-width:22ch}.bmLibrary .draftText{background:#fffefa;white-space:pre-line;padding:21px;border-radius:15px;margin-bottom:18px;line-height:1.45}.bmLibrary .notice{margin-top:10px}.bmLibrary .original:hover{background:#4b3886}.bmLibrary .brief .return{margin:10px 0 0}
+@media(max-width:780px){.bmLibrary .maker{grid-template-columns:minmax(0,1fr)}.bmLibrary .createBar{align-items:stretch;flex-direction:column;gap:10px;padding:16px}.bmLibrary .draft button{width:100%}.bmLibrary .maker h1{font-size:39px}.bmLibrary .maker>div{padding:20px}.bmLibrary .maker select{font-size:16px}.bmLibrary .draftText{padding:15px}}
 `}</style>
       <header>
         <a href="/">
@@ -2129,7 +2297,9 @@ export default function Library() {
         <a href="/training">← AI training</a>
       </header>
       <main>
-        {!role ? (
+        {selected === "build" ? (
+          <Builder initial={term} back={reset} />
+        ) : !role ? (
           <>
             <div className="intro">
               <div>
@@ -2151,6 +2321,15 @@ export default function Library() {
             <div className="find">
               <input
                 ref={input}
+                maxLength={80}
+                onKeyDown={(e) => {
+                  if (
+                    e.key === "Enter" &&
+                    !filtered.length &&
+                    !e.nativeEvent.isComposing
+                  )
+                    go("build");
+                }}
                 type="search"
                 aria-label="Search jobs and tasks"
                 placeholder="Try driving instructor, landscaper or quote"
@@ -2168,6 +2347,23 @@ export default function Library() {
                 ))}
               </select>
             </div>
+            <div className="createBar">
+              <div>
+                <strong>
+                  {filtered.length
+                    ? "Can’t see your job?"
+                    : "No matches for this search"}
+                </strong>
+                <p>
+                  {filtered.length
+                    ? "Build a prompt for any profession."
+                    : "Use your own job title or clear the filters."}
+                </p>
+              </div>
+              <button onClick={() => go("build")} className="original">
+                Build my prompt →
+              </button>
+            </div>
             <div className="count">
               <span role="status">
                 {filtered.length}{" "}
@@ -2181,9 +2377,7 @@ export default function Library() {
                 24 everyday prompts →
               </button>
             </div>
-            {!filtered.length && (
-              <p>Try a different job title or clear the industry filter.</p>
-            )}
+
             <div className="sectors">
               {sectors.map((s) => {
                 const rows = filtered.filter((r) => r.sector === s);
