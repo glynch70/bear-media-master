@@ -12,6 +12,7 @@ const links = [
   { href: '/', label: 'Home' },
   { href: '/projects', label: 'Projects' },
   { href: '/property', label: 'Property' },
+  { href: '/insights', label: 'Journal' },
   { href: '/about', label: 'About' },
   { href: '/services', label: 'Services' },
   { href: '/contact', label: 'Contact' },
@@ -26,7 +27,6 @@ const serviceMenuItems = [
   { href: '/business-photography-west-lothian', label: 'Photography' },
   { href: '/video-production-west-lothian', label: 'Video Production' },
   { href: '/drone-photography-west-lothian', label: 'Drone Photography' },
-  { href: '/insights', label: 'The Bear Media Journal' },
 ] as const
 
 function InstagramIcon({ className }: { className?: string }) {
@@ -101,11 +101,10 @@ export default function Navigation() {
 
   const desktopLinks = links.filter((l) => l.href !== '/' && l.href !== '/contact')
   const mobileTopLinks = links.filter((l) => l.href === '/' || l.href === '/projects' || l.href === '/property')
-  const mobileBottomLinks = links.filter((l) => l.href === '/about' || l.href === '/contact')
+  const mobileBottomLinks = links.filter((l) => l.href === '/insights' || l.href === '/about' || l.href === '/contact')
   const servicesActive =
     pathname === '/services' ||
     pathname === '/social-media-pricing' ||
-    pathname === '/insights' ||
     pathname === '/video-production-west-lothian'
 
   return (
@@ -334,7 +333,7 @@ export default function Navigation() {
                   <div className="overflow-hidden">
                     <div className="mt-5 space-y-1 border-l border-foreground/10 pl-5">
                       {serviceMenuItems.map((item) => {
-                        const itemActive = item.href === '/insights' && pathname === '/insights'
+                        const itemActive = item.href === pathname
                         return (
                           <Link
                             key={`mobile-${item.href}-${item.label}`}

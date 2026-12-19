@@ -21,6 +21,7 @@ export function RedesignHeader({ fixed = false, surface = false }: RedesignHeade
         <Link href="/services">Services</Link>
         <Link href="/property">Property</Link>
         <Link href="/training">Training</Link>
+        <Link href="/insights">Journal</Link>
         <Link href="/about">About</Link>
         <Link href="/contact" data-magnetic className={styles.navCta}>
           Let&apos;s talk
