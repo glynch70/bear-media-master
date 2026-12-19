@@ -1,3 +1,4 @@
+import QuickDemos from './quick-demos'
 import Image from 'next/image'
 import { ArrowDown, ArrowUpRight } from 'lucide-react'
 import { BreadcrumbSchema, ServiceSchema } from '@/components/structured-data'
@@ -29,6 +30,65 @@ function StoryStep({ href, children }: { href: string, children: React.ReactNode
 export default function TrainingPage() {
   const deliveryConfigured = !!process.env.RESEND_API_KEY
   return <div className={s.page}>
+    <style>{`.${s.page}{--ink:#181921;--accent:#524388;--muted:#42434c;--gold:#ffda66}
+.${s.hero}{background:#fff;border:0}
+.${s.heroGrid}{background:#fff0b9;border-radius:32px;margin-top:24px;padding:clamp(30px,4vw,62px);gap:4%}
+.${s.hero} h1{letter-spacing:-.078em;font-size:clamp(50px,6.3vw,88px)}
+.${s.hero} h1 em,.${s.section} h2 em{font:italic 1.06em/.99 Georgia,serif;letter-spacing:-.068em;color:#4b397f}
+.${s.hero} .${s.kicker}{color:#4b397f}
+.${s.hero} .${s.lede}{font-size:clamp(17px,1.35vw,20px);line-height:1.45;max-width:42ch}
+.${s.hero} .${s.outline}{border:1px solid #24212a;background:transparent}
+.${s.hero} .${s.outline}:hover{background:white;color:black}
+.${s.darkButton},.${s.outline},.${s.goldButton}{border-radius:40px;padding:13px 19px}
+.${s.hero} [class*="_wrapper"]{position:relative}
+.${s.hero} button[aria-pressed]{box-shadow:9px 9px 0 #c8bcfd}
+.${s.hero} [class*="_hint"]{color:#564d38;margin-top:18px}
+.${s.hero} [class*="_front"] img{animation:portrait 1.15s ease-out both}
+.${s.hero} [class*="_front"]{overflow:hidden}
+.${s.hero} [class*="_back"]{background:#27223b}
+.${s.steps} li,.${s.packageCard}{border:0;border-radius:20px;padding:26px;background:#fff0ba}
+.${s.steps} li:nth-child(2),.${s.packageCard}:nth-child(2){background:#c7f1df}
+.${s.steps} li:nth-child(3),.${s.packageCard}:nth-child(3){background:#e5dcff}
+.${s.packageCard} .${s.outline}{background:white;border:0;color:#191822}
+.${s.packageCard} .${s.outline}:hover{background:#191822;color:white}
+.${s.steps} li span,.${s.packagePeople}{color:#39314b}
+#more{background:#fff;padding:0 0 44px}
+#more>div{background:#252335;border-radius:24px;padding:32px}
+#time{padding:clamp(28px,5vw,72px) 0;background:white}
+.clockgrid{display:grid;grid-template-columns:1.15fr 1fr;gap:15px}
+.clockgrid>div{padding:clamp(22px,4vw,54px);border-radius:26px;background:#e4ddff}
+.clockgrid h2{font-size:clamp(34px,4.4vw,62px);line-height:1;letter-spacing:-.065em;max-width:14ch;margin-bottom:24px}
+.clockgrid .answer{background:#bdf0da;display:flex;flex-direction:column;justify-content:center}
+.answer strong{font-size:clamp(56px,6vw,96px);line-height:1.1;letter-spacing:-.07em;display:block;margin:12px 0}
+.answer p{font-size:15px;max-width:40ch}
+.clockgrid label{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:600}
+.clockgrid input{width:100%;height:35px;accent-color:#332949;cursor:pointer}
+.clockgrid output{font-weight:700;background:white;border-radius:10px;padding:4px 10px;white-space:nowrap}
+#garry{background:#fff0ba}
+@keyframes portrait{from{transform:scale(1.07)}to{transform:scale(1)}}
+@keyframes rise{from{opacity:.25;transform:translateY(16px)}to{opacity:1;transform:none}}
+.rise{animation:rise .46s ease-out both}
+.${s.steps} li:nth-child(2),.${s.packageCard}:nth-child(2){animation-delay:70ms}
+.${s.steps} li:nth-child(3),.${s.packageCard}:nth-child(3){animation-delay:140ms}
+@media(max-width:779px){.${s.heroGrid}{width:calc(100% - 24px);margin-top:8px;gap:26px;padding:28px 19px 15px;border-radius:22px;grid-template-columns:1fr}.${s.hero} h1{font-size:clamp(43px,13.3vw,72px)}.${s.heroCopy} .${s.actions}{margin-top:18px}.${s.hero} .${s.actions} a{font-size:13px;padding:10px 12px}.clockgrid{grid-template-columns:1fr}.${s.hero} [class*="_inner"]{min-height:360px}.${s.hero} [class*="_back"]{padding:22px}.${s.hero} [class*="_benefits"]{gap:12px}.${s.hero} [class*="_title"]{font-size:26px}.${s.hero} [class*="_hint"]{font-size:10px}.clockgrid label{font-size:14px}#more>div{padding:24px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+#quick{display:block;background:#faf9f5;padding-top:36px}
+#time{padding-bottom:0}
+#your-time{padding-top:42px}
+.${s.page} #quick,.${s.page} #time{scroll-margin-top:80px}
+.${s.page} .${s.header}{position:static}
+.${s.scrollTrack}{display:none}
+.${s.heroGrid}{box-sizing:border-box}
+.${s.trainerCopy} .profile{background:#e1eaff;border-radius:16px;padding:20px;display:block;margin-top:18px;color:#142d57}
+.profile b{display:flex;gap:12px;align-items:center;font-size:18px;letter-spacing:-.03em}
+.profile b:before{content:'in';font:bold 21px Arial;letter-spacing:-1px;padding:3px 6px;color:white;background:#0a66c2;border-radius:5px}
+.profile span{display:block;font-size:15px;margin-top:10px;line-height:1.5}
+.profile:hover b{text-decoration:underline}
+#training-main .indexnav{display:flex;justify-content:center;gap:12px;padding:20px;flex-wrap:wrap;background:#252335;color:white}
+.indexnav a{padding:10px 15px;background:#ffffff18;border-radius:24px;font-size:14px;font-weight:600}
+.indexnav a:hover{background:#fff;color:#222}
+`}</style>
     <a className={s.skip} href="#training-main">Skip to training</a>
     <header className={s.header}>
       <div className={s.headerInner}>
@@ -37,7 +97,7 @@ export default function TrainingPage() {
           <small>Practical AI training</small>
         </a>
         <nav aria-label="Training navigation">
-          <a href="#working-day">The working day</a><a href="#examples">The possibilities</a><a href="#training">The training</a>
+          <a href="#quick">Quick demos</a><a href="#time">Time calculator</a><a href="#examples">The possibilities</a><a href="#training">The training</a>
         </nav>
         <TrainingEnquiryLink className={s.headerCTA} href="#enquire" placement="header">Enquire <ArrowUpRight size={16} /></TrainingEnquiryLink>
       </div>
@@ -51,10 +111,10 @@ export default function TrainingPage() {
         <div className={`${s.shell} ${s.heroGrid}`}>
           <div className={s.heroCopy}>
             <p className={s.kicker}>Bear Media · Practical AI training</p>
-            <h1 id="hero-title"><span>Less admin.</span><span>More time for <em>your work.</em></span></h1>
+            <h1 id="hero-title"><span>Less admin.</span><span>More time <em>for you.</em></span></h1>
 
-            <p className={s.lede}>Discover how AI can help with emails, meetings, documents, planning and everyday tasks. Practical, hands-on training built around the way you already work.</p>
-            <div className={s.actions}><a className={s.darkButton} href="#working-day">See AI in Action <ArrowDown size={17} /></a><TrainingEnquiryLink className={s.outline} href="#enquire" placement="hero">Enquire About Training <ArrowUpRight size={17} /></TrainingEnquiryLink></div>
+            <p className={s.lede}>Still answering emails after dinner? I’ll show you how to turn rough notes into replies, quotes and follow-ups while the job’s still fresh in your mind.</p>
+            <div className={s.actions}><a className={s.darkButton} href="#quick">Try a quick demo <ArrowDown size={17} /></a><TrainingEnquiryLink className={s.outline} href="#enquire" placement="hero">Enquire About Training <ArrowUpRight size={17} /></TrainingEnquiryLink></div>
             <a className={s.priceLink} href="#packages">Three-hour sessions from £750 · No VAT charged <ArrowDown size={14} aria-hidden="true" /></a>
           </div>
           <PortraitCard />
@@ -65,6 +125,8 @@ export default function TrainingPage() {
         </div>
       </section>
 
+      <QuickDemos />
+      <nav aria-label="Explore training" className="indexnav"><a href="#working-day">Working day</a><a href="#voice">Voice demo</a><a href="#examples">All tasks</a><a href="#professions">By profession</a><a href="#time">Time calculator</a><a href="#packages">Prices</a></nav>
       <section id="working-day" className={`${s.shell} ${s.section} ${s.split} ${s.dayScene}`} aria-labelledby="day-title">
         <span id="everyday" className={s.legacyAnchor} aria-hidden="true" />
         <div className={s.chapterIntro} data-story-beat>
@@ -113,6 +175,12 @@ export default function TrainingPage() {
         <div data-story-beat><ProductPicker /></div><p className={s.note}>Features depend on your plan, connected services, permissions and organisational settings. Review drafts and give approval where required before third-party actions can proceed.</p>
       </section>
 
+      <section id="time" aria-label="Time savings calculator"><div className={s.shell+" clockgrid"}><div>
+<p className={s.kicker}>Time calculator</p><h2>What could you get back each week?</h2>
+<label htmlFor="minutes">Minutes saved per task <output id="mins">10 min</output></label><input type="range" id="minutes" min="1" max="60" defaultValue="10"/>
+<label htmlFor="repeat">Tasks per week <output id="count">12</output></label><input type="range" id="repeat" min="1" max="50" defaultValue="12"/></div>
+<div className="answer"><p className={s.kicker}>Your weekly estimate</p><strong id="total" aria-live="polite">2 hours</strong><p id="annual">That adds up to 96 hours over 48 working weeks.</p><p style={{marginTop:18}}>Try your own figures. Include time to check the draft when estimating how much you’d save.</p></div></div></section>
+
       <section id="your-time" className={`${s.shell} ${s.section}`} aria-labelledby="time-value-title">
         <div className={s.chapterIntro} data-story-beat><p className={s.kicker}>A little time back</p><h2 id="time-value-title">Less admin.<br /><em>More time for you.</em></h2><p className={s.lede}>Another client appointment. An earlier finish. A few holes before dinner. Explore what freeing up some time could mean to you.</p></div>
         <div data-story-beat><TimeValue /></div>
@@ -159,7 +227,8 @@ export default function TrainingPage() {
           <div data-story-beat><p className={s.kicker}>Meet your trainer · West Lothian, Scotland</p><h2 id="trainer-title">Hi, I’m Garry Lynch.</h2></div>
           <div className={s.trainerCopy} data-story-beat>
             <p>I founded Bear Media to help businesses make practical use of digital tools. I’ve worked hands-on with business clients, helping them get comfortable with the tools they use day to day.</p>
-            <p>In an AI training session, we’ll start with a task you actually do, work through it together and leave time for questions and practice.</p></div>
+            <p>In an AI training session, we’ll start with a task you actually do, work through it together and leave time for questions and practice.</p>
+            <a href="https://www.linkedin.com/in/garrylynch70/" className="profile" target="_blank" rel="noopener noreferrer"><b>Follow me on LinkedIn →</b><span>I share how I use AI at Bear Media and what forward deployed engineering (FDE) looks like in everyday business.</span></a></div>
         </div>
       </section>
 
@@ -181,3 +250,4 @@ export default function TrainingPage() {
     </footer>
   </div>
 }
+
