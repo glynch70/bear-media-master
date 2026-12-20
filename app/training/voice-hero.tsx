@@ -166,7 +166,7 @@ export default function VoiceHero(){
           </div>
           <div className={s.tools}>
             {waiting?<button onClick={()=>{sound.current?.pause();if(sound.current)sound.current.currentTime=0;setElapsed(0);typeReply(sample.reply)}}>Show reply</button>:
-             <button onClick={copy}>{status==='Copied'?<Check/>:<Copy/>}<span role="status">{status||'Copy reply'}</span></button>}
+             <button aria-label="Copy reply" onClick={copy}>{status==='Copied'?<Check/>:<Copy/>}<span role="status">{status||'Copy reply'}</span></button>}
             <button aria-label="Replay demo" onClick={()=>play(true)}><RotateCcw/></button>
           </div>
         </article>
