@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/privacy`, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${baseUrl}/property`, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${baseUrl}/training`, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/training/prompts`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/journal/workspace-setup`, lastModified: '2026-09-29', changeFrequency: 'monthly', priority: 0.7 },
     {
       url: baseUrl,
