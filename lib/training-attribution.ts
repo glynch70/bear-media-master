@@ -15,5 +15,5 @@ export function trainingCampaign(search: string): Record<string, string> {
     }
   }
   const campaign = campaignAttribution(search)
-  return campaign.utm_campaign === 'nov2026_chatgpt_training' ? campaign : {}
+  return ['nov2026_chatgpt_training', 'ai_training_jan_2027'].includes(campaign.utm_campaign) ? campaign : {}
 }

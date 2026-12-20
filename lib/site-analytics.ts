@@ -1,3 +1,5 @@
+import { trainingCampaign } from '@/lib/training-attribution'
+
 // Separate permission from the older, advertising-only preference.
 export const ANALYTICS_KEY = 'bear-media-site-analytics-v1'
 export const gaId = process.env.NEXT_PUBLIC_GA_ID
@@ -53,7 +55,13 @@ export function syncAnalytics() {
     }
     window.gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' })
     window.gtag('js', new Date())
-    window.gtag('config', gaId, { page_location: location.origin + location.pathname, allow_google_signals: false })
+    // Keep private query parameters and fragments out of Analytics.
+    const landing = new URL(location.origin + location.pathname)
+    const campaign = trainingCampaign(location.search)
+    if (campaign.utm_campaign === 'ai_training_jan_2027') {
+      landing.search = new URLSearchParams(campaign).toString()
+    }
+    window.gtag('config', gaId, { page_location: landing.href, allow_google_signals: false })
     loadScript('https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(gaId))
   }
   if (!window.clarity) {

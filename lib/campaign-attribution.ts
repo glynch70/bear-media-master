@@ -20,6 +20,13 @@ export function campaignAttribution(value: unknown): CampaignAttribution {
   const medium = query.utm_medium
   const campaign = query.utm_campaign
   const content = query.utm_content
+  // Keep paid ChatGPT tags tied to the exact campaign and approved artwork.
+  if (source === 'chatgpt' && medium === 'paid' && campaign === 'ai_training_jan_2027') {
+    return {
+      utm_source: source, utm_medium: medium, utm_campaign: campaign,
+      ...(content === 'a_9pm_quotes' ? { utm_content: content } : {}),
+    }
+  }
   if (typeof source !== 'string' || !sources.has(source)
     || typeof medium !== 'string' || !media.has(medium)
     || typeof campaign !== 'string' || !Object.hasOwn(contents, campaign)) return {}
@@ -40,6 +47,12 @@ export function rememberCampaign(search: string): CampaignAttribution {
   if (Object.keys(current).length) {
     try { window.sessionStorage.setItem(storageKey, JSON.stringify(current)) } catch { /* The URL still works without storage. */ }
     return current
+  }
+  // An unrecognised tagged visit must not take credit from an older visit.
+  const query = new URLSearchParams(search)
+  if (['utm_source', 'utm_medium', 'utm_campaign'].some(key => query.has(key))) {
+    try { window.sessionStorage.removeItem(storageKey) } catch { /* Optional storage. */ }
+    return {}
   }
   try { return campaignAttribution(JSON.parse(window.sessionStorage.getItem(storageKey) ?? '{}')) } catch { return {} }
 }

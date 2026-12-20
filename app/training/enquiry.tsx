@@ -18,6 +18,7 @@ export function Enquiry({ deliveryConfigured }: { deliveryConfigured: boolean })
   const [token, setToken] = useState('')
   const [pending, setPending] = useState(false)
   const [sent, setSent] = useState(false)
+  const [verificationError, setVerificationError] = useState('')
   const [error, setError] = useState('')
 
   async function submit(event: FormEvent<HTMLFormElement>) {
@@ -66,7 +67,7 @@ export function Enquiry({ deliveryConfigured }: { deliveryConfigured: boolean })
         measureTrainingLead('training', result.measurementEventId)
         const campaign = trainingCampaign(search)
         trackConversion('generate_lead', { form_name: 'training', method: 'website_form', service: 'training', ...attribution, ...campaign })
-        trackConversion('training_enquiry_submitted', { method: 'website_form', ...campaign })
+        trackConversion('training_enquiry_submitted', { method: 'website_form', ...attribution, ...campaign })
       }
     } catch {
       setError('Your enquiry could not be sent. Please try again or email Bear Media.')
@@ -90,11 +91,11 @@ export function Enquiry({ deliveryConfigured }: { deliveryConfigured: boolean })
         <label>Message<textarea name="message" rows={4} required minLength={MESSAGE_MIN_LENGTH} maxLength={MESSAGE_MAX_LENGTH - 100} /></label>
         <div hidden><label>Website<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
         {deliveryConfigured && siteKey && <Turnstile sitekey={siteKey} theme="light" size="flexible"
-          onVerify={(value, bound) => { widget.current = bound; setToken(value); setError('') }}
+          onVerify={(value, bound) => { widget.current = bound; setToken(value); setVerificationError('') }}
           onExpire={() => setToken('')}
-          onError={() => { setToken(''); setError('The security check could not load. Please retry or email Bear Media.') }}
+          onError={() => { setToken(''); setVerificationError('The security check could not load. Please retry or email Bear Media.') }}
         />}
-        {error && <p role="alert" className={s.error}>{error}</p>}
+        {(error || verificationError) && <p role="alert" className={s.error}>{error || verificationError}</p>}
         <button className={s.darkButton} disabled={pending || Boolean(deliveryConfigured && siteKey && !token)} type="submit">
           {pending ? 'Sending…' : deliveryConfigured ? 'Send training enquiry' : 'Open email draft'}<ArrowUpRight size={17} />
         </button>

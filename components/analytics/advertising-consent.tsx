@@ -3,15 +3,14 @@
 import { useEffect, useRef, useState } from 'react'
 import { AD_CONSENT_KEY, applyMeasurementConsent, readMeasurementConsent } from '@/lib/openai-measurement'
 import { ANALYTICS_KEY, analyticsAllowed, syncAnalytics } from '@/lib/site-analytics'
+import { rememberCampaign } from '@/lib/campaign-attribution'
 import styles from './advertising-consent.module.css'
 
 function applyChoices() {
   const ads = readMeasurementConsent()
   applyMeasurementConsent(ads)
   syncAnalytics()
-  if (ads !== 'accepted') {
-    try { sessionStorage.removeItem('bear-media-enquiry-campaign-v1') } catch { /* Storage may be unavailable. */ }
-  }
+  rememberCampaign(window.location.search)
 }
 
 export function AdvertisingConsent() {

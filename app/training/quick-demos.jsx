@@ -133,7 +133,8 @@ export default function QuickDemos() {
       )[i];
     }
     buttons.forEach((b, i) => (b.onclick = () => choose(i)));
-    choose(0);
+    const demo = new URLSearchParams(window.location.search).get("demo");
+    choose(demo === "quotation" ? 1 : 0);
     el("draft").onclick = () => {
       format(false);
       el("start").hidden = true;
