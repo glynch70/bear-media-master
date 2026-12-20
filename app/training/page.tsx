@@ -1,3 +1,4 @@
+import VoiceHero from './voice-hero'
 import QuickDemos from './quick-demos'
 import Image from 'next/image'
 import { ArrowDown, ArrowUpRight } from 'lucide-react'
@@ -103,40 +104,11 @@ export default function TrainingPage() {
 #training-main .bmExtra .${s.section}{padding-block:32px}
 `}</style>
     <a className={s.skip} href="#training-main">Skip to training</a>
-    <header className={s.header}>
-      <div className={s.headerInner}>
-        <a className={s.brand} href={siteUrl}>
-          <Image src="/assets/brand/training-wordmark-light.webp" alt="Bear Media" width={480} height={301} sizes="76px" />
-          <small>Practical AI training</small>
-        </a>
-        <nav aria-label="Training navigation">
-          <a href="#quick">Quick demos</a><a href="/training/prompts">Prompt library</a><a href="#packages">Prices</a>
-        </nav>
-        <TrainingEnquiryLink className={s.headerCTA} href="#enquire" placement="header">Enquire <ArrowUpRight size={16} /></TrainingEnquiryLink>
-      </div>
-      <div className={s.scrollTrack} aria-hidden="true"><span /></div>
-    </header>
     <main id="training-main" tabIndex={-1}>
       <StoryMotion />
       <BreadcrumbSchema items={[{ name: 'Home', url: siteUrl }, { name: 'AI training', url }]} />
       <ServiceSchema name="Practical AI Training" description={description} serviceType="Practical AI training" areaServed={['United Kingdom', 'Edinburgh', 'West Lothian', 'East Lothian', 'Midlothian']} provider="Bear Media" url={url} />
-      <section className={s.hero} aria-labelledby="hero-title">
-        <div className={`${s.shell} ${s.heroGrid}`}>
-          <div className={s.heroCopy}>
-            <p className={s.kicker}>Bear Media · Practical AI training</p>
-            <h1 id="hero-title"><span>Less admin.</span><span>More time <em>for you.</em></span></h1>
-
-            <p className={s.lede}>Still answering emails after dinner? I’ll show you how to turn rough notes into replies, quotes and follow-ups while the job’s still fresh in your mind.</p>
-            <div className={s.actions}><a className={s.darkButton} href="#quick">Try a quick demo <ArrowDown size={17} /></a><TrainingEnquiryLink className={s.outline} href="#enquire" placement="hero">Enquire About Training <ArrowUpRight size={17} /></TrainingEnquiryLink></div>
-            <a className={s.priceLink} href="#packages">Three-hour sessions from £750 · No VAT charged <ArrowDown size={14} aria-hidden="true" /></a>
-          </div>
-          <PortraitCard />
-        </div>
-        <div className={`${s.shell} ${s.delivery}`}>
-          <span>In person across Edinburgh and the Lothians</span><span>Online across the UK</span>
-          <a href="/training/prompts">Browse free prompts <ArrowDown size={15} /></a>
-        </div>
-      </section>
+      <VoiceHero />
 
       <QuickDemos />
       <div className={s.shell+" bmGuide"}><div><strong>Try a prompt on your own work</strong><p>24 free prompts for quotes, client updates, marketing and more.</p></div><a href="/training/prompts">Open prompt library →</a></div>
@@ -240,7 +212,7 @@ export default function TrainingPage() {
 </details>
       <section id="garry" className={`${s.tinted} ${s.section}`} aria-labelledby="trainer-title">
         <div className={`${s.shell} ${s.trainer}`}>
-          <div data-story-beat><p className={s.kicker}>Meet your trainer · West Lothian, Scotland</p><h2 id="trainer-title">Hi, I’m Garry Lynch.</h2></div>
+          <div data-story-beat><p className={s.kicker}>Meet your trainer · West Lothian, Scotland</p><h2 id="trainer-title">Hi, I’m Garry Lynch.</h2><div style={{maxWidth:320,marginTop:24}}><PortraitCard /></div></div>
           <div className={s.trainerCopy} data-story-beat>
             <p>I use AI in my own business to plan shoots, draft quotes and turn client feedback into a list of changes. I’ll show you the checks I make before anything goes to a client.</p>
 
@@ -259,7 +231,7 @@ export default function TrainingPage() {
     <footer className={s.footer}>
       <div className={s.shell}>
         <a href={siteUrl}><Image src="/assets/brand/training-wordmark-light.webp" alt="Bear Media" width={480} height={301} sizes="88px" /></a>
-        <span>West Lothian, Scotland</span>
+        <span>West Lothian, Scotland · <a href="/voice-cards/credits.txt">Audio credits</a></span>
         <a href="/privacy">Privacy</a>
         <a href="#training-main">Back to top ↑</a>
       </div>
